@@ -1,0 +1,34 @@
+{
+  "name": "daily-game-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed question packs, answer matching and rarity scoring for daily trivia games",
+  "homepage": "https://dailylist.games/",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "!dist/cli.*",
+    "docs/*.svg",
+    "ATTRIBUTION.md",
+    "LICENSE-DATA.md",
+    "SOURCES.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "parity": "npm run build && node tests/parity.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.4",
+    "typescript": "5.9.3"
+  }
+}

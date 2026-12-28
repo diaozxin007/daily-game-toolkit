@@ -1,0 +1,232 @@
+[
+  {
+    "id": "geography-01",
+    "topic": "geography",
+    "question": "Name a country in this South American trio. Hints: B_____, A________, P___.",
+    "answers": [
+      {
+        "id": "geography-brazil",
+        "name": "Brazil",
+        "aliases": [
+          "Brasil"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Brazil"
+      },
+      {
+        "id": "geography-argentina",
+        "name": "Argentina",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Argentina"
+      },
+      {
+        "id": "geography-peru",
+        "name": "Peru",
+        "aliases": [
+          "Perú"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Peru"
+      }
+    ]
+  },
+  {
+    "id": "history-01",
+    "topic": "history",
+    "question": "Name an event in this 19th-century set. Hints: B_____ o_ W_______, M____ R__________, A_______ C____ W__.",
+    "answers": [
+      {
+        "id": "history-battle-of-waterloo",
+        "name": "Battle of Waterloo",
+        "aliases": [
+          "Waterloo"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+      },
+      {
+        "id": "history-meiji-restoration",
+        "name": "Meiji Restoration",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+      },
+      {
+        "id": "history-american-civil-war",
+        "name": "American Civil War",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/American_Civil_War"
+      }
+    ]
+  },
+  {
+    "id": "books-01",
+    "topic": "books",
+    "question": "Name a Jane Austen novel in this collection. Hints: P____ a__ P________, E___, P_________.",
+    "answers": [
+      {
+        "id": "books-pride-and-prejudice",
+        "name": "Pride and Prejudice",
+        "aliases": [
+          "Pride & Prejudice"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+      },
+      {
+        "id": "books-emma",
+        "name": "Emma",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Emma_(novel)"
+      },
+      {
+        "id": "books-persuasion",
+        "name": "Persuasion",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Persuasion_(novel)"
+      }
+    ]
+  },
+  {
+    "id": "movies-01",
+    "topic": "movies",
+    "question": "Name a film directed by Christopher Nolan in this set. Hints: I________, I___________, D______.",
+    "answers": [
+      {
+        "id": "movies-inception",
+        "name": "Inception",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Inception"
+      },
+      {
+        "id": "movies-interstellar",
+        "name": "Interstellar",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Interstellar_(film)"
+      },
+      {
+        "id": "movies-dunkirk",
+        "name": "Dunkirk",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)"
+      }
+    ]
+  },
+  {
+    "id": "soccer-01",
+    "topic": "soccer",
+    "question": "Name a men's World Cup winner in this set. Hints: B_____, G______, A________.",
+    "answers": [
+      {
+        "id": "soccer-brazil",
+        "name": "Brazil",
+        "aliases": [
+          "Brasil"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team"
+      },
+      {
+        "id": "soccer-germany",
+        "name": "Germany",
+        "aliases": [
+          "Deutschland"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Germany_national_football_team"
+      },
+      {
+        "id": "soccer-argentina",
+        "name": "Argentina",
+        "aliases": [],
+        "source": "https://en.wikipedia.org/wiki/Argentina_national_football_team"
+      }
+    ]
+  },
+  {
+    "id": "basketball-01",
+    "topic": "basketball",
+    "question": "Name an NBA team in this set. Hints: B_____ C______, L__ A______ L_____, C______ B____.",
+    "answers": [
+      {
+        "id": "basketball-boston-celtics",
+        "name": "Boston Celtics",
+        "aliases": [
+          "Celtics"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Boston_Celtics"
+      },
+      {
+        "id": "basketball-los-angeles-lakers",
+        "name": "Los Angeles Lakers",
+        "aliases": [
+          "Lakers"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers"
+      },
+      {
+        "id": "basketball-chicago-bulls",
+        "name": "Chicago Bulls",
+        "aliases": [
+          "Bulls"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Chicago_Bulls"
+      }
+    ]
+  },
+  {
+    "id": "baseball-01",
+    "topic": "baseball",
+    "question": "Name an MLB team in this set. Hints: N__ Y___ Y______, B_____ R__ S__, C______ C___.",
+    "answers": [
+      {
+        "id": "baseball-new-york-yankees",
+        "name": "New York Yankees",
+        "aliases": [
+          "Yankees"
+        ],
+        "source": "https://en.wikipedia.org/wiki/New_York_Yankees"
+      },
+      {
+        "id": "baseball-boston-red-sox",
+        "name": "Boston Red Sox",
+        "aliases": [
+          "Red Sox"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Boston_Red_Sox"
+      },
+      {
+        "id": "baseball-chicago-cubs",
+        "name": "Chicago Cubs",
+        "aliases": [
+          "Cubs"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Chicago_Cubs"
+      }
+    ]
+  },
+  {
+    "id": "american-football-01",
+    "topic": "american-football",
+    "question": "Name an NFL team in this set. Hints: D_____ C______, G____ B__ P______, K_____ C___ C_____.",
+    "answers": [
+      {
+        "id": "american-football-dallas-cowboys",
+        "name": "Dallas Cowboys",
+        "aliases": [
+          "Cowboys"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Dallas_Cowboys"
+      },
+      {
+        "id": "american-football-green-bay-packers",
+        "name": "Green Bay Packers",
+        "aliases": [
+          "Packers"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Green_Bay_Packers"
+      },
+      {
+        "id": "american-football-kansas-city-chiefs",
+        "name": "Kansas City Chiefs",
+        "aliases": [
+          "Chiefs"
+        ],
+        "source": "https://en.wikipedia.org/wiki/Kansas_City_Chiefs"
+      }
+    ]
+  }
+]

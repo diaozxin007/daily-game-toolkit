@@ -1,0 +1,52 @@
+{
+  "Q641408": [
+    {
+      "name": "Denver Broncos",
+      "id": "Q223507",
+      "source": "https://en.wikipedia.org/wiki/Brad_William_Henke"
+    }
+  ],
+  "Q2591444": [
+    {
+      "name": "Buffalo Bills",
+      "id": "Q221626",
+      "source": "https://www.buffalobills.com/news/quick-hits-taylor-is-our-starter-19401368"
+    }
+  ],
+  "Q1151194": [
+    {
+      "name": "Atlanta Falcons",
+      "id": "Q272059",
+      "source": "https://www.atlantafalcons.com/news/falcons-agree-to-terms-with-de-dwight-freeney-17403626"
+    }
+  ],
+  "Q604393": [
+    {
+      "name": "New York Jets",
+      "id": "Q219602",
+      "source": "https://www.newyorkjets.com/history/hall-of-fame/ed-reed"
+    }
+  ],
+  "Q984336": [
+    {
+      "name": "Washington Commanders",
+      "id": "Q212654",
+      "source": "https://www.nfl.com/players/desean-jackson/stats/"
+    },
+    {
+      "name": "Los Angeles Rams",
+      "id": "Q337377",
+      "source": "https://www.nfl.com/players/desean-jackson/stats/"
+    },
+    {
+      "name": "Tampa Bay Buccaneers",
+      "id": "Q320476",
+      "source": "https://www.nfl.com/players/desean-jackson/stats/"
+    },
+    {
+      "name": "Las Vegas Raiders",
+      "id": "Q324523",
+      "source": "https://www.nfl.com/players/desean-jackson/stats/"
+    }
+  ]
+}

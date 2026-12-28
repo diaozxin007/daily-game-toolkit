@@ -1,0 +1,259 @@
+{
+  "dataset": "soccer",
+  "version": "0.4",
+  "scope": "FIFA Men's World Cup results and selected Wikidata player affiliations across competitions. No season statistics.",
+  "records": [
+    {
+      "id": "Q665946",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q665946",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q665946"
+      ],
+      "year": 1954,
+      "winner": "Germany",
+      "runner_up": "Hungary",
+      "winner_id": "Q43310",
+      "runner_up_id": "Q170561"
+    },
+    {
+      "id": "Q1078991",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q1078991",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1078991"
+      ],
+      "year": 1958,
+      "winner": "Brazil",
+      "runner_up": "Sweden",
+      "winner_id": "Q83459",
+      "runner_up_id": "Q160826"
+    },
+    {
+      "id": "Q1191064",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q1191064",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1191064"
+      ],
+      "year": 1962,
+      "winner": "Brazil",
+      "runner_up": "Czechoslovakia",
+      "winner_id": "Q83459",
+      "runner_up_id": "Q182072"
+    },
+    {
+      "id": "Q1065912",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q1065912",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1065912"
+      ],
+      "year": 1966,
+      "winner": "England",
+      "runner_up": "Germany",
+      "winner_id": "Q47762",
+      "runner_up_id": "Q43310"
+    },
+    {
+      "id": "Q1069912",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q1069912",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1069912"
+      ],
+      "year": 1970,
+      "winner": "Brazil",
+      "runner_up": "Italy",
+      "winner_id": "Q83459",
+      "runner_up_id": "Q676899"
+    },
+    {
+      "id": "Q945970",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q945970",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q945970"
+      ],
+      "year": 1974,
+      "winner": "Germany",
+      "runner_up": "Netherlands",
+      "winner_id": "Q43310",
+      "runner_up_id": "Q47050"
+    },
+    {
+      "id": "Q858415",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q858415",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q858415"
+      ],
+      "year": 1978,
+      "winner": "Argentina",
+      "runner_up": "Netherlands",
+      "winner_id": "Q79800",
+      "runner_up_id": "Q47050"
+    },
+    {
+      "id": "Q909551",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q909551",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q909551"
+      ],
+      "year": 1982,
+      "winner": "Italy",
+      "runner_up": "Germany",
+      "winner_id": "Q676899",
+      "runner_up_id": "Q43310"
+    },
+    {
+      "id": "Q610156",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q610156",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q610156"
+      ],
+      "year": 1986,
+      "winner": "Argentina",
+      "runner_up": "Germany",
+      "winner_id": "Q79800",
+      "runner_up_id": "Q43310"
+    },
+    {
+      "id": "Q3745599",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q3745599",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q3745599"
+      ],
+      "year": 1990,
+      "winner": "Germany",
+      "runner_up": "Argentina",
+      "winner_id": "Q43310",
+      "runner_up_id": "Q79800"
+    },
+    {
+      "id": "Q389104",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q389104",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q389104"
+      ],
+      "year": 1994,
+      "winner": "Brazil",
+      "runner_up": "Italy",
+      "winner_id": "Q83459",
+      "runner_up_id": "Q676899"
+    },
+    {
+      "id": "Q585295",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q585295",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q585295"
+      ],
+      "year": 1998,
+      "winner": "France",
+      "runner_up": "Brazil",
+      "winner_id": "Q47774",
+      "runner_up_id": "Q83459"
+    },
+    {
+      "id": "Q715021",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q715021",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q715021"
+      ],
+      "year": 2002,
+      "winner": "Brazil",
+      "runner_up": "Germany",
+      "winner_id": "Q83459",
+      "runner_up_id": "Q43310"
+    },
+    {
+      "id": "Q268567",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q268567",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q268567"
+      ],
+      "year": 2006,
+      "winner": "Italy",
+      "runner_up": "France",
+      "winner_id": "Q676899",
+      "runner_up_id": "Q47774"
+    },
+    {
+      "id": "Q208401",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q208401",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q208401"
+      ],
+      "year": 2010,
+      "winner": "Spain",
+      "runner_up": "Netherlands",
+      "winner_id": "Q42267",
+      "runner_up_id": "Q47050"
+    },
+    {
+      "id": "Q15926885",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q15926885",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q15926885"
+      ],
+      "year": 2014,
+      "winner": "Germany",
+      "runner_up": "Argentina",
+      "winner_id": "Q43310",
+      "runner_up_id": "Q79800"
+    },
+    {
+      "id": "Q31043671",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q31043671",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q31043671"
+      ],
+      "year": 2018,
+      "winner": "France",
+      "runner_up": "Croatia",
+      "winner_id": "Q47774",
+      "runner_up_id": "Q134479"
+    },
+    {
+      "id": "Q55620455",
+      "name": "FIFA Men's World Cup",
+      "category": "soccer",
+      "source": "https://www.wikidata.org/wiki/Q55620455",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q55620455"
+      ],
+      "year": 2022,
+      "winner": "Argentina",
+      "runner_up": "France",
+      "winner_id": "Q79800",
+      "runner_up_id": "Q47774"
+    }
+  ]
+}

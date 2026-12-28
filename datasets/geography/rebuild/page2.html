@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>World geography · Country explorer</title>
+<style>body{margin:0;background:#f5f6f0;color:#173d36;font:15px system-ui}main{max-width:1360px;margin:4vh auto;padding:0 3vw}small{letter-spacing:2px;color:#527468}h1{font-size:32px;margin:8px 0}p{line-height:1.7}input,select,button{padding:10px 14px;background:white;border:1px solid #b2c8bf;color:inherit;font:inherit;border-radius:8px;margin:0 5px 7px 0;max-width:100%;box-sizing:border-box}input{width:355px}section{background:white;overflow:auto;border:1px solid #dae4df;border-radius:12px;max-height:61vh}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:13px 15px;border-bottom:1px solid #e4ede7}th{position:sticky;top:0;background:#17483e;color:white;cursor:pointer}tr:hover{background:#def4e8}td:nth-child(n+6){text-align:right}button,tr{cursor:pointer}dialog{max-width:min(670px,85vw);border:0;border-radius:15px;padding:24px;color:inherit}dialog::backdrop{background:#0f342e88}button{float:right}em{font-style:normal;color:#95561b}b{color:#00765b}th:first-child,td:first-child{position:sticky;left:0;background:#f1f6f1;z-index:1}th:first-child{background:#17483e;z-index:3}th{z-index:2}td img{vertical-align:middle;width:32px;margin-right:10px}img{border:1px solid #ccc;border-radius:3px}select{max-width:210px}dialog{width:640px;overflow-wrap:anywhere}dialog p{margin:6px 0 19px}dialog h2{margin:0 0 8px}i{display:inline-block;width:16px;height:16px;border:1px solid #ccc;border-radius:50%;vertical-align:middle}.hero{display:flex;align-items:center;gap:18px;margin-bottom:15px}.hero img{width:86px}dialog::backdrop{backdrop-filter:blur(3px)}@media(max-width:600px){main{margin:16px 0}input{width:100%}select{width:46%;font-size:14px}td,th{padding:10px 9px}dialog{padding:14px}.hero img{width:54px}dialog h2{font-size:18px}}</style>
+<main><button id="switch" lang="zh-CN">简体中文</button><small>GEOGRAPHY  /  03　 ·　2026.12.28</small><h1 id="title"></h1>
+<p id="intro"></p>
+<input id="q"><select id="region"></select><select id="filter"></select><select id="color"></select><select id="language"></select> <b id="count"></b>
+<section><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></section>
+<p id="note"></p></main>
+<dialog id="detail"><button onclick="this.parentNode.close()" id="close"></button><div id="info"></div></dialog>
+<script>
+const data=PAYLOAD,all=Object.values(data),$=id=>document.getElementById(id),fmt=n=>n==null?'—':n.toLocaleString('en-US'),regions={Africa:'非洲',Americas:'美洲',Asia:'亚洲',Europe:'欧洲',Oceania:'大洋洲'},normal=s=>s.toLowerCase().normalize('NFD').replace(/[\p{M}\p{P}\s]/gu,'');
+
+let zh=false, col=0, dir=1, labels;
+const tr=(en,cn)=>zh?cn:en, localized=v=>zh?v.zh:v.en;
+const colors={red:'红',green:'绿',blue:'蓝',white:'白',black:'黑',yellow:'黄',brown:'棕',pink:'粉',purple:'紫',gray:'灰',cyan:'青',orange:'橙'};
+const roles={official:'全国',official_regional:'地区',de_facto_official:'事实通用',capital:'首都',government_seat:'政府所在地',de_facto_seat:'实际政府所在地',constitutional:'法定首都',legislative:'立法',executive:'行政',judicial_traditional:'传统司法',royal_legislative:'王室及立法',economic_center:'经济中心',administrative:'行政中心',executive_commercial:'行政及商业',federal_city:'联邦城市'};
+const role=k=>tr(k.replaceAll('_',' '),roles[k]);
+function menu(id,label,options){
+ const el=$(id),saved=el.value;
+ el.setAttribute('aria-label',label);
+ el.replaceChildren(new Option(label,''),...options.map(([key,value])=>new Option(value,key)));
+ el.value=saved;
+}
+function language(){
+ document.documentElement.lang=tr('en','zh-CN');
+ document.title=$('title').textContent=tr('Country explorer','世界地理 · 国家资料库');
+ $('switch').textContent=tr('简体中文','English');
+ $('switch').lang=tr('zh-CN','en');
+ $('close').textContent=tr('Close ×','关闭 ×');
+ $('intro').textContent=tr('193 UN members · 46 island countries · Select a column to sort or a country to see its data.','193 个联合国会员国 · 46 个岛国 · 点击表头排序，点击国家查看详情。');
+ $('note').textContent=tr('Flag colors cover at least 1% of the 4∶3 icon. The language filter includes national official languages only. Surface area includes inland water. Borders include special overseas cases. Check cities marked ◆ before use. Yemen’s 2023 land area is excluded from comparisons.','旗色按 4∶3 图标中占比至少 1% 的近似色系筛选。语言筛选仅含全国官方语言。总面积含内陆水域。邻国含特殊海外边界。标有 ◆ 的城市需核实。也门 2023 年陆地面积不参与比较。');
+ $('q').placeholder=tr('Country, capital, language, currency or zone','国名、首都、语言、货币或时区');
+ $('q').setAttribute('aria-label',$('q').placeholder);
+ menu('region',tr('All regions','全部区域'),Object.entries(regions).map(([k,t])=>[k,tr(k,t)]));
+ menu('filter',tr('All records','全部记录'),[
+ ['island_country',tr('Island countries','岛国')],['multi',tr('Multiple currencies','多货币')],['flagreview',tr('Flag to check','旗帜待核')],['landlocked',tr('Landlocked','内陆国')],['review_capital',tr('Capital to check','首都需复核')],['special',tr('Special borders','特殊边界')]]);
+ menu('color',tr('All flag colors','全部旗色'),Object.entries(colors).map(([k,t])=>[k,tr(k,t+'色')]));
+ const langs=new Map(all.flatMap(v=>v.languages.filter(x=>x.status==='official').map(x=>[x.code,localized(x)+' · '+x.code])));
+ menu('language',tr('Official language','全国官方语言'),[...langs].sort((a,b)=>a[1].localeCompare(b[1],document.documentElement.lang)));
+ labels=tr(['ISO','Country','Chinese','Region','Currency','Capital and related cities','Population 2025','Surface km² 2023','Land km² 2023','Neighbors'],['ISO','国家','英文','区域','货币','首都及相关城市','人口 2025','总面积 km² 2023','陆地 km² 2023','邻国']);
+ render();
+}
+$('switch').onclick=()=>{zh=!zh;if(col===1||col===2)col=3-col;language()};
+const cells=v=>[v.iso3,localized(v),tr(v.zh,v.en),tr(v.region,regions[v.region]),v.currencies.map(x=>x.code).join(' / '),v.capital_records.map(x=>x.city).join(' / ')+(v.review_capital?' ◆':''),v.population_2025,v.surface_km2_2023,v.land_km2_2023,v.neighbors.length];
+function show(v){
+ const box=$('info');box.replaceChildren();
+ const hero=document.createElement('div');hero.className='hero';
+ const image=new Image();image.src=v.flag.file;image.alt='';
+ const title=document.createElement('h2');title.textContent=localized(v)+' · '+tr(v.zh,v.en);
+ hero.append(image,title);box.append(hero);
+ const part=(label,value)=>{
+  const b=document.createElement('b'),p=document.createElement('p');
+  b.textContent=label;p.textContent=value;p.style.whiteSpace='pre-line';box.append(b,p);return p;
+ };
+ part([v.iso2,v.iso3,v.m49,tr(v.region,regions[v.region]),v.subregion,v.intermediate_region].filter(Boolean).join(' / '),
+  [tr('Reference point','参考点')+' '+v.reference_point.lat+', '+v.reference_point.lon,v.island_country&&tr('Island country','岛国'),v.landlocked&&tr('Landlocked','内陆国')].filter(Boolean).join(' · '));
+ part(tr('Capital and related cities','首都与相关城市')+(v.review_capital?' ◆':''),v.capital_records.map(x=>x.city+' ('+role(x.role)+') · '+x.lat+', '+x.lon).join('\n'));
+ part(tr('Languages','语言地位'),v.languages.map(x=>localized(x)+' ('+x.code+' · '+role(x.status)+')').join(' · '));
+ part(tr('Currencies','货币'),v.currencies.map(x=>x.code+' · '+localized(x)).join(' / '));
+ part(tr('Time zones','时区标识'),v.timezones.join(' · '));
+ const sw=part(tr('Estimated flag colors','旗面估计')+(v.flag.review?tr(' · check version',' · 版本待核'):''),v.flag.hues.map(([h,p])=>tr(h,colors[h])+' '+p+'%').join(' · ')+'\n');
+ for(const [hex,pct] of v.flag.swatches){const dot=document.createElement('i');dot.style.background=hex;sw.append(dot,' '+hex+' '+pct+'%   ')}
+ part(tr('Land neighbors','陆地邻国')+' · '+v.neighbors.length,v.neighbors.map(k=>localized(data[k])+(v.border_notes[k]?' ('+v.border_notes[k]+')':'')).join(' · ')||tr('None in this dataset','范围内无记录'));
+ for(const [k,a] of Object.entries(v.series))part(tr(k.replaceAll('_',' '),{population:'人口',land_km2:'陆地面积 km²',surface_km2:'总面积 km²'}[k]),Object.entries(a).map(([y,n])=>y+' · '+fmt(n)+(v.review_metrics.includes(k+':'+y)?' ⚠':'')).join('\n'));
+ part(tr('Names and aliases · check orange entries','各语言名称与别名 · 橙色待核对'),'');
+ for(const l of new Set(v.names.map(x=>x.lang))){
+  const line=document.createElement('div');line.append(l+' · ');
+  const values=new Map(v.names.filter(x=>x.lang===l).map(x=>[x.value,x.review]));
+  for(const [text,warn] of values){const span=document.createElement(warn?'em':'span');span.textContent=text;line.append(span,'  ')}
+  box.append(line)
+ }
+ $('detail').showModal();$('detail').scrollTop=0;
+}
+function render(){
+ let s=normal($('q').value),r=$('region').value,f=$('filter').value;
+ $('head').innerHTML=labels.map((l,i)=>'<th onclick="sortBy('+i+')">'+l+(i==col?dir==1?' ↑':' ↓':'')+'</th>').join('');
+ let a=all.filter(v=>(!r||r==v.region)&&(!f||(f=='multi'?v.currencies.length>1:f=='flagreview'?v.flag.review:f=='special'?Object.keys(v.border_notes).length:v[f]))&&(!$('color').value||v.flag.hues.some(([h])=>h==$('color').value))&&(!$('language').value||v.languages.some(x=>x.code==$('language').value&&x.status=='official'))&&(!s||[...v.timezones,...[...v.languages,...v.currencies].flatMap(x=>[x.en,x.zh,x.code]),v.iso3,v.iso2,v.m49,...v.names.map(x=>x.value),...v.capital_records.map(x=>x.city)].some(t=>normal(t).includes(s)))).sort((a,b)=>{let x=cells(a)[col],y=cells(b)[col];return x==null?1:y==null?-1:dir*(typeof x=='string'?x.localeCompare(y,document.documentElement.lang):x-y)});
+ $('count').textContent=a.length+' / 193';$('body').innerHTML=a.map(v=>'<tr tabindex="0" onclick="show(data[\''+v.iso3+'\'])" onkeydown="if(event.key===\'Enter\')this.click()">'+cells(v).map((n,i)=>'<td>'+(i===0?'<img alt="" src="'+v.flag.file+'">':'')+fmt(n)+'</td>').join('')+'</tr>').join('')
+}
+function sortBy(i){dir=i==col?-dir:i>=6?-1:1;col=i;render()}
+for(let id of ['q','region','filter','language','color'])$(id).oninput=render;language()
+</script></html>

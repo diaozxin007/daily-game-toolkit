@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-28",
+ "worldbank": {
+  "population": [
+   "SP.POP.TOTL",
+   "2026-12-16"
+  ],
+  "surface_km2": [
+   "AG.SRF.TOTL.K2",
+   "2026-12-16"
+  ],
+  "land_km2": [
+   "AG.LND.TOTL.K2",
+   "2026-12-16"
+  ]
+ },
+ "geonames_countries": "https://download.geonames.org/export/dump/countryInfo.txt",
+ "wikidata": "https://query.wikidata.org/",
+ "cldr_labels": "49.0",
+ "icu": "79.1",
+ "landlocked_additions": [
+  "AD",
+  "AM",
+  "AZ",
+  "LI",
+  "PY",
+  "RW",
+  "UZ"
+ ],
+ "hans_island": "https://www.canada.ca/en/global-affairs/news/2022/06/boundary-dispute.html",
+ "cyprus": "https://treaties.fcdo.gov.uk/data/Library2/pdf/1961-TS0004.pdf",
+ "version": "0.3",
+ "currency_as_of": "2026-12-28",
+ "geoNames": "https://download.geonames.org/export/dump/cities15000.zip",
+ "unicode": "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+ "flags": "https://registry.npmjs.org/flag-icons/-/flag-icons-7.5.0.tgz",
+ "zone": "https://github.com/eggert/tz/blob/main/zone.tab",
+ "USA": "https://www.whitehouse.gov/presidential-actions/2025/03/designating-english-as-the-official-language-of-the-united-states/",
+ "ZAF": "https://www.gov.za/sites/default/files/gcis_document/202307/49041-27-7-consteighteenthamendac32023.pdf",
+ "sha256": {
+  "labels.json": "19b377b32f53cdde186d4e65a4134787add0552d21119285e83e9c949e2b08ce",
+  "countryInfo.txt": "f0693bb94cbc5492d0b68fceb54b04b2addd0a710fb2f34e6e19268d61479512",
+  "AG.LND.TOTL.K2.json": "307c3270464dc73d6d8b29f6e7042a8e7faac2704400e3397351fe28dce0434b",
+  "LICENSE": "3c1daa06f24f8df995f571c2c26010f7d6e334c8d9cfdb153050b66896eff91a",
+  "SP.POP.TOTL.json": "41911e9ac6cbf2b2d00610afcc80278eb91e9dd0b4f1894e5173824748f7eccc",
+  "flag-icons-7.5.0.tgz": "c0b80bf0e08006a60f56621d6bc49f8c7131f4d1fef6737a165a673431f4b518",
+  "native.json": "fe77f80c46712c1c81c7f9ac6076b841cfc44c3040a846c1a046061c4ef60cbb",
+  "palette.json": "36bc25533d12771246d9aaf76d7cf562e4e57efd21da83b23f732f4f182a0774",
+  "points.json": "d03e7a85000fb84d7184936da9fe318334db8edfe87aa2af8428e8111713fb8e",
+  "names.json": "a1aa6f78a1790e9b5f9e2011dc7bf6a5596e852dd628258940034afa53c8a30b",
+  "locked.json": "1dd8021f4c3e43ee6db09b5058102f18767de62e1ca6474f418f159752d94a71",
+  "cities15000.zip": "6c43e3d549b3a91ade2b244a915c6c5d8bd86dff05a5479811ec40e480b7544e",
+  "surf.json": "ffc75d74d797573e35bdb8eff37c3bc6b37610f7ade490eee371152129b49822",
+  "zone.tab": "e2e8e31c4e10f44576c79345e76060591dbb3eef6ce14e006afc8a373caa9593",
+  "supplementalData.xml": "90f77206670e9a2d8819fbe5d97e0b0a803560d4ba6ed810d52d44d8c462fe18",
+  "cities.json": "1119c6399d0b5a318d3c2e879430b8b1476c9e1abd83c6fc157df7ab1557659b"
+ }
+}

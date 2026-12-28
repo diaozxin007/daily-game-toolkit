@@ -1,0 +1,285 @@
+"""Build portable, English question packs from the bundled snapshots."""
+import hashlib
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT/'skills/daily-game-builder/scripts'))
+from quiz import norm, build
+
+DATA = ROOT/'datasets'
+SPORTS = ('soccer','baseball','basketball','american-football')
+PACKS = ('movies','books','history',*SPORTS,'geography')
+
+def read(path):
+    return json.loads(path.read_text(encoding='utf8'))
+
+def key(text):
+    return hashlib.sha256(text.encode()).hexdigest()[:16]
+
+def answer(row, name, ident=None, **facts):
+    sources = row.get('sources', [row['source']])
+    fix = row.get('correction')
+    if fix and fix['field'] in facts:
+        facts['basis'] = fix['note']
+        sources = [fix['source'], *sources]
+    return dict(id=ident or key(name), name=name, source=sources[0], sources=sources,
+                facts=dict(record_id=row['id'], **facts), aliases=[])
+
+def corrected(rows, corrections):
+    for row in rows:
+        fix = corrections.get(row['id'])
+        if not fix:
+            continue
+        field = fix['field']
+        target = row if field == 'year' else row['extra']
+        if target[field] != fix['old']:
+            raise ValueError(f"Recheck correction for {row['id']}")
+        target[field] = fix['value']
+        row['correction'] = fix
+    return rows
+
+
+def extend_credits(answers, credits, role):
+    # Only expand a single-relation group, never a release year or runtime prompt.
+    person = answers[0]['facts'].get(role)
+    if not person or person not in credits:
+        return
+    seen = {norm(t) for a in answers for t in [a['name'], *a['aliases']]}
+    ids = {a['id'] for a in answers}
+    for item in credits[person]:
+        name, rid = item['name'], item['id']
+        if rid in ids or norm(name) in seen:
+            continue
+        facts = {role: person}
+        if item.get('year'):
+            facts['year'] = item['year']
+        entry = answer(item, name, rid, **facts)
+        if 'visibility' in item:
+            entry['visibility'] = item['visibility']
+        ids.add(rid)
+        seen.add(norm(name))
+        answers.append(entry)
+    # Reserve all canonical titles before adding variant spellings.
+    by_id = {a['id']:a for a in answers}
+    for item in credits[person]:
+        entry = by_id.get(item['id'])
+        if entry:
+            variants = list(item['aliases'])
+            if role == 'author' and item['name'].count('"') == 2:
+                variants.append(item['name'].replace('"', ''))
+            for alias in variants:
+                if norm(alias) and norm(alias) not in seen:
+                    entry['aliases'].append(alias)
+                    seen.add(norm(alias))
+
+
+def team_names(a, rules):
+    player = a['facts']['record_id']
+    additions = [(r['alias'], r['source']) for r in rules.get(a['facts']['team_id'], [])
+                 if r.get('player', player) == player]
+    short = re.sub(r"( men's basketball| football| baseball| F[.]C[.])$", "", a['name'])
+    if short and short != a['name'] and 'national' not in a['name']:
+        additions.append((short, a['source']))
+    for alias, source in additions:
+        if norm(alias) not in {norm(t) for t in [a['name'], *a['aliases']]}:
+            a['aliases'].append(alias)
+            a.setdefault('alias_sources', []).append(source)
+
+
+def generate(pack):
+    credits = read(DATA/pack/'credits.json') if pack in ('movies','books') else {}
+    teams = read(DATA/'team-aliases.json').get(pack, {})
+    reviewed = read(DATA/'reviewed.json')
+    visibility = read(DATA/'visibility.json') if pack in (*SPORTS, 'geography') else None
+    country_ids = read(DATA/'geography/countries.json') if pack=='geography' else {}
+    extras = {qid: item for qid, item in reviewed['supplements'].items()
+              if qid.startswith(pack+'-')}
+    aliases = defaultdict(list)
+    for item in reviewed['aliases']:
+        aliases[item['name']].append(item)
+    for q in base_questions(pack, reviewed['corrections'], credits):
+        qid = q['id']
+        extra = extras.pop(qid, None)
+        if extra:
+            if extra['prompt'] != q['question']:
+                raise ValueError(f'Recheck evidence for {qid}')
+            for entry in extra['answers']:
+                facts = entry['facts']
+                ident = (facts['record_id'] if '-group-' in qid else
+                         facts.get('team_id') or facts.get('person') or key(entry['name']))
+                # Preserve published local IDs when a reviewed fact gains a Wikidata ID.
+                match = next((a for a in q['answers'] if norm(a['name'])==norm(entry['name'])), None)
+                if match:
+                    assert pack == 'soccer' and ident.startswith('extra-')
+                    match['sources'].append(entry['source'])
+                    match['id'] = ident
+                else:
+                    q['answers'].append(dict(entry, id=ident, sources=[entry['source']]))
+        if credits and '-group-' in qid:
+            extend_credits(q['answers'], credits, 'actors' if pack=='movies' else 'author')
+            if len(q['answers']) < 3:
+                continue
+        for a in q['answers']:
+            for rule in aliases[a['name']]:
+                if rule['scope'] in (qid, qid.rsplit('-', 1)[0]):
+                    a['aliases'].append(rule['alias'])
+                    a.setdefault('alias_sources', []).append(rule['source'])
+            if '-team-' in qid:
+                team_names(a, teams)
+            if visibility is not None:
+                # Keep answer IDs stable even when several spellings refer to one entity.
+                if pack=='geography':
+                    entity = country_ids[a['id']]['qid']
+                elif '-countries-' in qid:
+                    entity = visibility['countries'][a['name']]
+                elif '-team-' in qid or ('-group-' in qid and 'visibility' not in a):
+                    entity = visibility['local_ids'].get(a['id'],a['id'])
+                else:
+                    continue
+                a['visibility'] = visibility['sitelinks'][entity]
+                a['visibility_qid'] = entity
+        yield q
+    if extras:
+        raise ValueError(f'Orphan supplements: {list(extras)}')
+
+
+def base_questions(pack, corrections, credits):
+    if pack == 'geography':
+        countries = read(DATA/'geography/countries.json')
+        owners = defaultdict(set)
+        for code,country in countries.items():
+            for item in country['names']:
+                owners[norm(item['value'])].add(code)
+            owners[norm(country['en'])].add(code)
+        for q in read(ROOT/'questions/geography/answers.json')['questions']:
+            answers = []
+            for a in q['answers']:
+                e = a['evidence']
+                code = a['iso3']
+                aliases = {norm(item['value']):item['value'] for item in countries[code]['names']
+                           if not item['review'] and len(owners[norm(item['value'])])==1}
+                aliases.pop(norm(a['name']),None)
+                aliases.pop('',None)
+                answers.append(dict(id=a['iso3'],name=a['name'],source=e['sources'][0],
+                                    sources=e['sources'],facts=dict(e['facts'],record_id=code),basis=e['basis'],aliases=sorted(aliases.values()),alias_sources=['https://www.wikidata.org/wiki/'+countries[code]['qid'],
+                                                  'https://cldr.unicode.org/', 'datasets/geography/sources.json']))
+            yield dict(id=q['id'],topic=pack,question=q['question'],answers=answers,rule=q['rule'],scope=q['scope'])
+        return
+    rows = corrected(read(DATA/pack/'records.json')['records'], corrections)
+    groups = defaultdict(dict)
+    def question(kind, token, text, answers):
+        return dict(id=pack+'-'+kind+'-'+key(str(token)),topic=pack,question=text,answers=answers)
+    def add(text, row, **facts):
+        a = answer(row,row['name'],row['id'],**facts)
+        if 'sitelinks' in row['extra']:
+            a['visibility'] = row['extra']['sitelinks']
+        a['aliases'] = list(row.get('aliases',[]))
+        groups[text][row['id']] = a
+    for r in rows:
+        name, year, rid = r['name'], r['year'], r['id']
+        if pack in SPORTS:
+            for role, prompt in [('winner','won'),('runner_up','finished second in')]:
+                yield question(role,rid,f"Which team {prompt} the {year} {name}?",
+                               [answer(r,r[role],r[role+'_id'],year=year,competition=name,role=role,team=r[role])])
+            continue
+        if pack == 'history':
+            r['sources'] = [f"https://www.wikidata.org/w/index.php?title={rid}&oldid={r['revision']}"]
+            yield question('year',rid,f'In what year did this event begin or take place: {name}?',
+                           [answer(r,str(year),event=name,start=r['start'])])
+            add(f"Name an event in the history pack that began or took place in the {year//10*10}s.",r,start=r['start'])
+            for prop,role in [('P607','a participant in'),('P710','a participant in'),('P50','an author of'),('P1891','a signatory to')]:
+                people = []
+                for p in r['relations']:
+                    if p['property'] != prop:
+                        continue
+                    subject = p['id'] if prop=='P607' else rid
+                    src = 'https://www.wikidata.org/wiki/'+subject+'#'+prop
+                    people.append(answer(dict(r,sources=[src,*r['sources']]),p['name'],p['id'],event=name,person=p['id'],property=prop))
+                if people:
+                    title = name.removeprefix('first publication of ').removeprefix('adoption of ')
+                    yield question(prop,rid,f'Who is listed in the history pack as {role} {title}?',people)
+            continue
+        movie = pack == 'movies'
+        noun,role,verb = ('film','director','directed') if movie else ('book','author','written')
+        label = 'release' if movie else 'publication'
+        extra = r['extra']
+        yield question('year',rid,f'What is the earliest listed {label} year for the {noun} “{name}” by {r["people"][0]}?',
+                       [answer(r,str(year),title=name,year=year)])
+        yield question(role,rid,f'Name a credited {role} of the {noun} “{name}” ({year}).',
+                       [answer(r,p,title=name,year=year,**{role:p}) for p in r['people']])
+        add(f'Name a {noun} in this collection with an earliest listed {label} year of {year}.',r,year=year)
+        for person in r['people']:
+            add(f'Name a {noun} in this collection {verb} by {person}.',r,**{role:person})
+            if movie and extra['runtime_minutes']>=120:
+                add(f'Name a film directed by {person} with a listed runtime of at least 120 minutes in this collection.',
+                    r,director=person,minutes=extra['runtime_minutes'])
+        fields = {'actors':'featuring','studios':'with production company'} if movie else {'characters':'featuring the character','settings':'set in'}
+        for field, phrase in fields.items():
+            for value in extra.get(field,[]):
+                add(f'Name a {noun} in this collection {phrase} {value}.',r,**{field:value})
+    if pack in SPORTS:
+        sport = pack.replace('-',' ')
+        affiliations = read(DATA/pack/'affiliations.json')
+        for r in corrected(read(DATA/pack/'players.json'), corrections):
+            extra = r['extra']
+            name, rid = r['name'], r['id']
+            year = extra['birth_year']
+            if year:
+                yield question('born',rid,f'In which year was {sport} player {name} born?',
+                               [answer(r,str(year),player=name,birth_year=year)])
+                add(f'Name a {sport} player in this collection born in {year}.',r,birth_year=year)
+            teams = {t['name']:t for t in extra['teams']}
+            periods = defaultdict(list)
+            for team in affiliations.pop(rid, []):
+                if team.get('start') or team.get('end'):
+                    periods[team['id']].append([team.get('start'),team.get('end')])
+                if team['name'] in teams:
+                    assert teams[team['name']]['id']==team['id']
+                elif not any(t['id']==team['id'] for t in teams.values()):
+                    teams[team['name']] = team
+            choices = []
+            for t, team in teams.items():
+                i = team['id']
+                evidence = dict(r, sources=[team['source'], r['source']]) if 'source' in team else r
+                relation = dict(team=t,team_id=i)
+                if i in periods:
+                    relation['periods'] = periods[i]
+                choices.append(answer(evidence,t,i,player=name,**relation))
+                add(f'Name a {sport} player in this collection affiliated with {t}.',evidence,**relation)
+            yield question('team',rid,f'Name one team listed for {sport} player {name} in this collection.', choices)
+            for field, phrase in [('positions','position'),('countries','country of citizenship')]:
+                values = extra[field]
+                if values:
+                    yield question(field,rid,f'Name a listed {phrase} for {sport} player {name}.',
+                                   [answer(r,v,player=name,**{field:v}) for v in values])
+        if affiliations:
+            raise ValueError(f'Unknown player: {list(affiliations)}')
+    for text, members in sorted(groups.items()):
+        answers = list(members.values())
+        if len(answers)<3 and answers[0]['facts'].get('author') not in credits:
+            continue
+        names = {norm(a['name']) for a in answers}
+        if len(names)!=len(answers):
+            continue
+        seen = set(names)
+        for a in answers:
+            aliases = []
+            for alias in a['aliases']:
+                if norm(alias) and norm(alias) not in seen:
+                    aliases.append(alias)
+                    seen.add(norm(alias))
+            a['aliases'] = aliases
+        yield question('group',text,text,answers)
+
+if __name__ == '__main__':
+    (ROOT/'bank').mkdir(exist_ok=True)
+    for pack in sys.argv[1:] or PACKS:
+        assert pack in PACKS
+        questions = list(generate(pack))
+        build(questions)
+        (ROOT/'bank'/(pack+'.json')).write_text(json.dumps(questions,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
+        print(pack,len(questions),sum(len(q['answers']) for q in questions))

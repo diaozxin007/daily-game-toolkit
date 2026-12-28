@@ -1,0 +1,202 @@
+# Daily Game Toolkit
+
+**English** · [简体中文](README.zh-CN.md)
+
+Build a Krillion-like daily trivia game with the **AI Skill and TypeScript SDK** from [Daily List](https://dailylist.games/). Everyone gets the same seven questions each day and 25 seconds to type each answer. A correct answer earns 10 points, plus a bonus for picking a less familiar answer.
+
+> **Name a soccer player born in 1987.** Our pack accepts 23 players. Lionel Messi earns 10 points. Edinson Cavani earns 30. Both are correct. The difference comes from [how familiar each player is relative to the other 22](#rarity).
+
+### What does the toolkit handle?
+
+| Developer question | What you get |
+|---|---|
+| Where do I get questions and answers? | [Eight packs](#packs) with 17,234 English questions and a source for each accepted answer. 6,661 questions are ready for rare-answer play. |
+| How do I judge free-text answers? | The [matcher](#matching) checks names and aliases first, then Latin accent variants. Players can confirm optional spelling suggestions. |
+| How do I score rarity before anyone plays? | The [scorer](#rarity) compares Wikimedia sitelink counts within each question and awards a 0–100 point bonus. |
+
+You build the interface, save progress and handle sharing. The SDK selects questions by UTC date, checks deadlines, matches answers and totals points.
+
+## 1. Quick start
+
+> Use Node.js 22.18+ or 24+ to run the TypeScript scripts. The SDK has no third-party runtime dependencies.
+
+**Try one question offline.** From a full checkout, run this command and enter `Edinson Cavani`. The CLI prints `matched`, the [source record](https://www.wikidata.org/wiki/Q167790) and `Rarity: 20`. The SDK example in C adds the 10 base points.
+
+```sh
+node skills/daily-game-builder/scripts/cli.ts play bank/soccer.json soccer-group-5101aa10c1492b51
+```
+
+### A. Build with the AI Skill (recommended)
+
+Install the Skill in your project directory.
+
+```sh
+npx skills add diaozxin007/daily-game-toolkit --skill daily-game-builder
+```
+
+Append `-a codex` to install for Codex only. Then give your assistant this prompt.
+
+> Use daily-game-builder to download the soccer pack and build a Krillion-like soccer game. Pick seven distinct English questions per UTC day, the same for everyone. Allow 25 seconds per question. Choose only questions with multiple correct answers and distinct rarity scores. Accept typed answers, award base points for a match, then add a rarity bonus. Show the score and source after each round.
+
+### B. Download packs and play in the terminal
+
+With a project-local Codex install, these commands download soccer and books, then run one soccer question offline. The downloader checks SHA-256 and question counts and stops before overwriting a different local file.
+
+```sh
+node .agents/skills/daily-game-builder/scripts/cli.ts download soccer books
+node .agents/skills/daily-game-builder/scripts/cli.ts play bank/soccer.json
+```
+
+### C. Integrate with TypeScript
+
+Save this as `demo.mts` in the repository root and run `node demo.mts`. The demo fixes the question to “Name a soccer player in this collection born in 1987.”
+
+```ts
+import { readFileSync } from 'node:fs'
+import { build, createDailyGame } from './skills/daily-game-builder/scripts/index.ts'
+
+const pack = build(JSON.parse(readFileSync('bank/soccer.json', 'utf8')))
+const demo = pack.filter(q => q.id === 'soccer-group-5101aa10c1492b51')
+const game = createDailyGame({ pack: demo, questions: 1, timeLimit: 25, typos: true })
+const current = game.currentQuestion()!
+console.log(current.question)
+console.log(game.submit(current.id, 'Edinson Cavani'))
+```
+
+Expect `matched` and 30 points. For seven daily questions, pass the full `pack` and set `questions: 7`. Submit player input on the server and keep the answer key there.
+
+<a id="packs"></a>
+
+## 2. Question packs and how we build them
+
+### Coverage
+
+| Pack | Prompts | Answer links | Scored questions | Rare mode |
+|---|---:|---:|---:| ---: |
+| [movies](bank/movies.json) | 6,794 | 112,400 | 3,738 | 3,737 |
+| [books](bank/books.json) | 3,553 | 9,478 | 505 | 505 |
+| [history](bank/history.json) | 62 | 90 | 0 | 0 |
+| [soccer](bank/soccer.json) | 2,090 | 8,778 | 840 | 840 |
+| [baseball](bank/baseball.json) | 1,518 | 3,877 | 423 | 419 |
+| [basketball](bank/basketball.json) | 1,655 | 5,309 | 564 | 564 |
+| [american-football](bank/american-football.json) | 1,311 | 2,620 | 350 | 345 |
+| [geography](bank/geography.json) | 251 | 2,506 | 251 | 251 |
+| Total | 17,234 | 145,058 | 6,671 | 6,661 |
+
+Profile counts below refer to the core sample. [Supplemental credits and team histories](SOURCES.md#relationship-coverage) expand accepted answers without requiring full profiles.
+
+The collection covers 193 countries, 33 historical records, 1,520 literary works, 1,522 films, 1,434 distinct players and 63 finals. An answer counts once per question it fits. Prompts are in English. Country names include multilingual forms. Some namesakes are excluded.
+
+[Sources and rebuild](SOURCES.md) · [Geography credits](datasets/geography/README.md) · [Verification manifest](manifest.json)
+
+### Which mode should I use?
+
+- **Classic** (`mode: "classic"`) accepts all 17,234 questions and awards 10 points per correct answer. Use it for history.
+- **Rare answer** (`mode: "rare-answer"`, the default) includes all 251 geography questions and 2,168 questions across the four sports packs.
+
+Of 7,116 questions with multiple answers, 445 lack comparable [visibility data](SOURCES.md#visibility-snapshot) for at least one answer. That leaves 6,671 scored questions. On nine team questions and one film question, every answer earns the same bonus. The default selector skips those ten, leaving **6,661 questions** where the choice of answer affects the score.
+
+### How are the packs built?
+
+| Stage | Method |
+|---|---|
+| Collect | Books, films and sports use Wikidata snapshots. History retains dates, relationships and revision IDs. Geography combines CLDR, GeoNames, World Bank indicators and other sources. |
+| Clean | Stable IDs distinguish namesakes. Apply [reviewed corrections](datasets/reviewed.json) to frozen records at build time. Scope aliases to a prompt or question family. |
+| Generate | Group by a property or relationship, such as year of birth. Keep evidence for each answer. A new team affiliation only extends relevant prompts. |
+| Verify | `verify.py` checks rebuilt data, citations and hashes. `npm run parity` compares TypeScript and Python match status, IDs and rarity. |
+
+### How often did the matcher accept an answer?
+
+In Blind 06, Gemini and DeepSeek received 400 English prompts without answer keys. Typo suggestions were off. We counted each non-empty response, including multiple responses to a prompt.
+
+| Test | Matches | Match rate |
+|---|---:|---:|
+| First pass | 1,002 / 1,251 | 80.1% |
+| Same responses replayed after repairs | 1,067 / 1,251 | 85.3% |
+
+We fully reviewed only the 38 misses in the single-answer task. We found 19 coverage gaps, five naming issues, nine differences in answer granularity, two scope issues and three likely model errors. Repairs recovered 65 responses across all tasks. This replay measures compatibility with known inputs. It cannot establish factual accuracy or predict the match rate on new questions.
+
+[Evaluation and error breakdown](EVALUATION.md) · [Contributing](CONTRIBUTING.md)
+
+## 3. How matching and scoring work
+
+<a id="matching"></a>
+
+### Matching typed answers (`matchAnswer`)
+
+`matchAnswer()` scans only the current question’s names and aliases. Each stage stops if it finds a match or multiple identities. These examples use the soccer pack and geography sample.
+
+| Input | Check | Result |
+|---|---|---|
+| `  ＢＲＡＳＩＬ  ` | Normalize width, case, whitespace and curly apostrophes. Check names and aliases. | `matched` → Brazil |
+| `Luis Suarez` | Fold Latin accents after an exact miss. | `matched` → Luis Suárez |
+| `Brazli` | With typos enabled, suggest a transposition and ask for confirmation. | `suggestion` → Brazil |
+| Alias shared by two entities | Ask for a more specific name. | `ambiguous` |
+| No candidate | Award no points and leave open for review. | `unknown` |
+
+Typo suggestions require at least five characters on both sides. Allow one insertion, deletion, substitution or adjacent swap. Preserve numbers and standalone Roman numerals. Only a confirmed match earns points. Suggestions and ambiguities keep the original deadline.
+
+<a id="rarity"></a>
+
+### Rarity formula
+
+Before you have player data, use the number of Wikimedia sitelinks for each candidate as a visibility proxy. Fewer links earn a higher bonus within that question. The score measures neither player response frequency nor question difficulty.
+
+The question about soccer players born in 1987 has 23 players. Here are four, ranked against all 23.
+
+Let H count answers with higher visibility, T count **other** answers tied with this one, and N count all accepted answers. Round exact halves to even.
+
+`rarity = round(100 × (H + 0.5 × T) / (N − 1))`
+
+| Player | Sitelinks | Rarity | With 10 base points |
+|---|---:|---:|---:|
+| Lionel Messi | 228 | 0 | 10 |
+| Luis Suárez | 113 | 5 | 15 |
+| Edinson Cavani | 86 | 20 | 30 |
+| Cesc Fàbregas | 86 | 20 | 30 |
+
+Four players rank above Cavani and one ties him. His bonus is `100 × (4 + 0.5 × 1) ÷ (23 − 1)`, rounded to 20.
+
+A measured `visibility: 0` belongs to the rarest tier. A missing value means there is no observation. The SDK skips the entire question in rare mode if any count is missing or all bonuses tie.
+
+## 4. Architecture and custom packs
+
+![Data to developers and players](docs/architecture.svg)
+
+Start with a published pack or build your own. Both routes produce the same JSON format, so you can reuse the matcher and scoring logic with your own data.
+
+| Module | Input | Output |
+|---|---|---|
+| [Source data](datasets/) | Records, aliases and evidence | Entities with stable IDs and facts |
+| [Question generator](build.py) | Entities and topic rules | English prompts with accepted answers, aliases and sources |
+| [Pack downloader](skills/daily-game-builder/scripts/packs.ts) | Topic names and the published manifest | Local JSON files checked for SHA-256 and question count |
+| [Runtime and rarity](skills/daily-game-builder/scripts/matching.ts) | JSON questions and optional visibility counts | `build()` validates question IDs and computes relative rarity per answer when possible |
+| [Daily selection](skills/daily-game-builder/scripts/daily.ts) | Fixed pack version and UTC date | `selectDailyQuestions()` selects a repeatable set |
+| [Answer matching](skills/daily-game-builder/scripts/matching.ts) | Current question and typed answer | `matchAnswer()` returns a match, a suggestion, an ambiguity or an unknown |
+| [Verification](verify.py) and [evaluation](EVALUATION.md) | Generated packs, source records and separate blind-test answers | Rebuild checks and a report on missed answers |
+
+The SDK checks the deadline on submission and totals points. Your app displays the timer, submits on expiry and saves progress.
+
+### Bring your own data
+
+Copy [example.json](skills/daily-game-builder/scripts/example.json). Give each question a stable ID, scope and accepted answers with IDs, names, aliases and sources. Pass the array to `build()`. To enable rarity, supply comparable `visibility` counts from the same source and time window for every answer.
+
+### Rebuild and test
+
+Maintainers use Python 3.10+ for data and parity checks. The TypeScript runtime has no third-party dependencies.
+
+```sh
+npm ci
+npm test
+npm run parity
+python3 -B verify.py
+python3 -B -m unittest -v
+```
+
+## 5. License and attribution
+
+Code and the AI Skill use [MIT](LICENSE). [CC BY 4.0](LICENSE-DATA.md) covers original questions and compilation rights held by contributors. Third-party material retains [its own terms](SOURCES.md). When sharing covered content publicly, include the following credit in your game, About screen or accompanying documentation. A plain-text domain is fine.
+
+> Question data from dailylist.games
+
+Keep applicable notices, license details and modification history. See [attribution examples](ATTRIBUTION.md).

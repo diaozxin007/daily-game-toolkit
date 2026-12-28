@@ -1,0 +1,217 @@
+{
+  "dataset": "baseball",
+  "version": "0.4",
+  "scope": "MLB World Series results and selected Wikidata player affiliations across competitions. No season statistics.",
+  "records": [
+    {
+      "id": "Q1188429",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q1188429",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1188429"
+      ],
+      "year": 2011,
+      "winner": "St. Louis Cardinals",
+      "runner_up": "Texas Rangers",
+      "winner_id": "Q504309",
+      "runner_up_id": "Q329816"
+    },
+    {
+      "id": "Q1190373",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q1190373",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1190373"
+      ],
+      "year": 2012,
+      "winner": "San Francisco Giants",
+      "runner_up": "Detroit Tigers",
+      "winner_id": "Q308966",
+      "runner_up_id": "Q650855"
+    },
+    {
+      "id": "Q4630084",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q4630084",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4630084"
+      ],
+      "year": 2013,
+      "winner": "Boston Red Sox",
+      "runner_up": "St. Louis Cardinals",
+      "winner_id": "Q213959",
+      "runner_up_id": "Q504309"
+    },
+    {
+      "id": "Q17514457",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q17514457",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q17514457"
+      ],
+      "year": 2014,
+      "winner": "San Francisco Giants",
+      "runner_up": "Kansas City Royals",
+      "winner_id": "Q308966",
+      "runner_up_id": "Q744530"
+    },
+    {
+      "id": "Q20648402",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q20648402",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q20648402"
+      ],
+      "year": 2015,
+      "winner": "Kansas City Royals",
+      "runner_up": "New York Mets",
+      "winner_id": "Q744530",
+      "runner_up_id": "Q692417"
+    },
+    {
+      "id": "Q24906838",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q24906838",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q24906838"
+      ],
+      "year": 2016,
+      "winner": "Chicago Cubs",
+      "runner_up": "Cleveland Guardians",
+      "winner_id": "Q246782",
+      "runner_up_id": "Q642553"
+    },
+    {
+      "id": "Q30632053",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q30632053",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q30632053"
+      ],
+      "year": 2017,
+      "winner": "Houston Astros",
+      "runner_up": "Los Angeles Dodgers",
+      "winner_id": "Q848117",
+      "runner_up_id": "Q334634"
+    },
+    {
+      "id": "Q56692089",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q56692089",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q56692089"
+      ],
+      "year": 2018,
+      "winner": "Boston Red Sox",
+      "runner_up": "Los Angeles Dodgers",
+      "winner_id": "Q213959",
+      "runner_up_id": "Q334634"
+    },
+    {
+      "id": "Q66364576",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q66364576",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q66364576"
+      ],
+      "year": 2019,
+      "winner": "Washington Nationals",
+      "runner_up": "Houston Astros",
+      "winner_id": "Q825838",
+      "runner_up_id": "Q848117"
+    },
+    {
+      "id": "Q79465885",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q79465885",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q79465885"
+      ],
+      "year": 2020,
+      "winner": "Los Angeles Dodgers",
+      "runner_up": "Tampa Bay Rays",
+      "winner_id": "Q334634",
+      "runner_up_id": "Q650865"
+    },
+    {
+      "id": "Q108864102",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q108864102",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q108864102"
+      ],
+      "year": 2021,
+      "winner": "Atlanta Braves",
+      "runner_up": "Houston Astros",
+      "winner_id": "Q461595",
+      "runner_up_id": "Q848117"
+    },
+    {
+      "id": "Q113580778",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q113580778",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q113580778"
+      ],
+      "year": 2022,
+      "winner": "Houston Astros",
+      "runner_up": "Philadelphia Phillies",
+      "winner_id": "Q848117",
+      "runner_up_id": "Q650840"
+    },
+    {
+      "id": "Q122708808",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q122708808",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q122708808"
+      ],
+      "year": 2023,
+      "winner": "Texas Rangers",
+      "runner_up": "Arizona Diamondbacks",
+      "winner_id": "Q329816",
+      "runner_up_id": "Q670376"
+    },
+    {
+      "id": "Q124543265",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q124543265",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q124543265"
+      ],
+      "year": 2024,
+      "winner": "Los Angeles Dodgers",
+      "runner_up": "New York Yankees",
+      "winner_id": "Q334634",
+      "runner_up_id": "Q213417"
+    },
+    {
+      "id": "Q136190733",
+      "name": "MLB World Series",
+      "category": "baseball",
+      "source": "https://www.wikidata.org/wiki/Q136190733",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q136190733"
+      ],
+      "year": 2025,
+      "winner": "Los Angeles Dodgers",
+      "runner_up": "Toronto Blue Jays",
+      "winner_id": "Q334634",
+      "runner_up_id": "Q650829"
+    }
+  ]
+}

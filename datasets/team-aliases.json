@@ -1,0 +1,239 @@
+{
+  "baseball": {
+    "Q246782": [
+      {
+        "player": "Q1527827",
+        "alias": "Chicago White Stockings",
+        "source": "https://baseballhall.org/hall-of-famers/kelly-king"
+      }
+    ],
+    "Q308966": [
+      {
+        "player": "Q726655",
+        "alias": "New York Giants",
+        "source": "https://baseballhall.org/hall-of-famers/ott-mel"
+      }
+    ],
+    "Q504339": [
+      {
+        "player": "Q1185158",
+        "alias": "Oakland Athletics",
+        "source": "https://www.mlb.com/athletics/history/player-awards"
+      },
+      {
+        "alias": "Oakland Athletics",
+        "source": "https://www.mlb.com/amp/news/oakland-athletics-team-name-origin.html",
+        "player": "Q601521"
+      },
+      {
+        "alias": "Oakland Athletics",
+        "source": "https://www.mlb.com/amp/news/oakland-athletics-team-name-origin.html",
+        "player": "Q1145696"
+      }
+    ],
+    "Q743309": [
+      {
+        "alias": "California Angels",
+        "source": "https://www.mlb.com/angels/news/official-caps-angels-history",
+        "player": "Q1131057"
+      }
+    ],
+    "Q334634": [
+      {
+        "alias": "Brooklyn Dodgers",
+        "source": "https://www.mlb.com/dodgers/history/timeline-1950s",
+        "player": "Q735795"
+      }
+    ]
+  },
+  "basketball": {
+    "Q54893": [
+      {
+        "alias": "FC Barcelona",
+        "source": "https://www.wikidata.org/wiki/Q54893"
+      }
+    ],
+    "Q572134": [
+      {
+        "player": "Q313481",
+        "alias": "New Jersey Nets",
+        "source": "https://www.nba.com/news/dikembe-mutombo-passes-away"
+      }
+    ],
+    "Q976396": [
+      {
+        "alias": "San Diego Clippers",
+        "source": "https://www.nba.com/news/history-season-review-1984-85",
+        "player": "Q363246"
+      }
+    ],
+    "Q172339": [
+      {
+        "alias": "New Orleans Hornets",
+        "source": "https://www.nba.com/pelicans/news/new-orleans-pelicans-officially-adopt-new-namesake",
+        "player": "Q316258"
+      }
+    ],
+    "Q163480": [
+      {
+        "alias": "Charlotte Bobcats",
+        "source": "https://www.nba.com/hornets/news/buzz-back-nba-approves-bobcats-name-change-hornets",
+        "player": "Q350464"
+      }
+    ]
+  },
+  "american-football": {
+    "Q324523": [
+      {
+        "player": "Q289923",
+        "alias": "Oakland Raiders",
+        "source": "https://www.mancity.com/news/mens/riyad-mahrez-joins-al-ahli-manchester-city-63826097"
+      }
+    ],
+    "Q212654": [
+      {
+        "player": "Q984336",
+        "alias": "Washington Redskins",
+        "source": "https://www.nfl.com/players/desean-jackson/stats/"
+      }
+    ]
+  },
+  "soccer": {
+    "Q7156": [
+      {
+        "alias": "Barcelona",
+        "source": "https://www.wikidata.org/wiki/Q7156"
+      }
+    ],
+    "Q8682": [
+      {
+        "alias": "Real Madrid",
+        "source": "https://www.wikidata.org/wiki/Q8682"
+      }
+    ],
+    "Q128446": [
+      {
+        "alias": "Porto",
+        "source": "https://www.wikidata.org/wiki/Q128446"
+      }
+    ],
+    "Q134241": [
+      {
+        "alias": "Feyenoord",
+        "source": "https://www.wikidata.org/wiki/Q134241"
+      }
+    ],
+    "Q6601875": [
+      {
+        "alias": "Fenerbahçe",
+        "source": "https://www.wikidata.org/wiki/Q6601875"
+      }
+    ],
+    "Q50602": [
+      {
+        "alias": "Manchester City",
+        "source": "https://www.wikidata.org/wiki/Q50602"
+      }
+    ],
+    "Q1130849": [
+      {
+        "alias": "Liverpool",
+        "source": "https://www.wikidata.org/wiki/Q1130849"
+      }
+    ],
+    "Q19446": [
+      {
+        "alias": "Blackburn Rovers",
+        "source": "https://www.wikidata.org/wiki/Q206641"
+      }
+    ],
+    "Q47762": [
+      {
+        "alias": "England",
+        "source": "https://www.wikidata.org/wiki/Q206641"
+      },
+      {
+        "alias": "England national football team",
+        "source": "https://www.wikidata.org/wiki/Q206641"
+      }
+    ],
+    "Q18656": [
+      {
+        "alias": "Manchester United",
+        "source": "https://www.wikidata.org/wiki/Q206641"
+      }
+    ],
+    "Q9617": [
+      {
+        "alias": "Arsenal",
+        "source": "https://www.wikidata.org/wiki/Q134976"
+      }
+    ],
+    "Q15789": [
+      {
+        "alias": "Bayern Munich",
+        "source": "https://www.wikidata.org/wiki/Q134976"
+      }
+    ],
+    "Q495299": [
+      {
+        "alias": "Galatasaray",
+        "source": "https://www.wikidata.org/wiki/Q134976"
+      }
+    ],
+    "Q249643": [
+      {
+        "alias": "LDU Quito",
+        "source": "https://www.wikidata.org/wiki/Q174486"
+      }
+    ],
+    "Q606210": [
+      {
+        "alias": "Querétaro",
+        "source": "https://www.wikidata.org/wiki/Q174486"
+      }
+    ],
+    "Q12297": [
+      {
+        "alias": "Villarreal",
+        "source": "https://www.wikidata.org/wiki/Q174486"
+      }
+    ],
+    "Q18750": [
+      {
+        "alias": "Wigan Athletic",
+        "source": "https://www.wikidata.org/wiki/Q174486"
+      }
+    ],
+    "Q9616": [
+      {
+        "alias": "Chelsea",
+        "source": "https://www.wikidata.org/wiki/Q19497"
+      }
+    ],
+    "Q38568": [
+      {
+        "alias": "São Paulo",
+        "source": "https://www.wikidata.org/wiki/Q19497"
+      }
+    ],
+    "Q18741": [
+      {
+        "alias": "Tottenham Hotspur",
+        "source": "https://www.wikidata.org/wiki/Q29566"
+      }
+    ],
+    "Q176371": [
+      {
+        "alias": "CSKA Moscow",
+        "source": "https://www.wikidata.org/wiki/Q202054"
+      }
+    ],
+    "Q43310": [
+      {
+        "alias": "Germany",
+        "source": "https://www.wikidata.org/wiki/Q57079"
+      }
+    ]
+  }
+}

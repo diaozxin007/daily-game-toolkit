@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>世界地理 · 国家资料库</title>
+<style>body{margin:0;background:#f5f6f0;color:#173d36;font:15px system-ui}main{max-width:1360px;margin:4vh auto;padding:0 3vw}small{letter-spacing:2px;color:#527468}h1{font-size:32px;margin:8px 0}p{line-height:1.7}input,select,button{padding:10px 14px;background:white;border:1px solid #b2c8bf;color:inherit;font:inherit;border-radius:8px;margin:0 5px 7px 0;max-width:100%;box-sizing:border-box}input{width:355px}section{background:white;overflow:auto;border:1px solid #dae4df;border-radius:12px;max-height:61vh}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:13px 15px;border-bottom:1px solid #e4ede7}th{position:sticky;top:0;background:#17483e;color:white;cursor:pointer}tr:hover{background:#def4e8}td:nth-child(n+6){text-align:right}button,tr{cursor:pointer}dialog{max-width:min(670px,85vw);border:0;border-radius:15px;padding:24px;color:inherit}dialog::backdrop{background:#0f342e88}button{float:right}em{font-style:normal;color:#95561b}b{color:#00765b}</style>
+<main><small>GEOGRAPHY  /  01　 ·　2026.12.28</small><h1>世界地理 · 国家资料库</h1>
+<p>193 个联合国会员国　·　25 种通用名称语言　·　点击表头排序，点击国家查看别名、统计与陆地邻国。</p>
+<input id="q" placeholder="搜索国名、别名、代码或首都" aria-label="搜索"><select id="region" aria-label="区域"><option value="">全部区域</option></select><select id="filter" aria-label="筛选"><option value="">全部记录</option><option value="landlocked">内陆国</option><option value="review_capital">首都需复核</option><option value="special">特殊边界</option></select> <b id="count"></b>
+<section><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></section>
+<p>面积以平方公里计。总面积含内陆水域。邻国含海外领地归属关系，排除海上边界。标有 ◆ 的城市需结合角色或时间核实。也门 2023 年陆地面积异常，暂不用于比较。</p></main>
+<dialog id="detail"><button onclick="this.parentNode.close()">关闭 ×</button><div id="info"></div></dialog>
+<script>
+const data=PAYLOAD,all=Object.values(data),$=id=>document.getElementById(id),fmt=n=>n==null?'—':n.toLocaleString('en-US'),regions={Africa:'非洲',Americas:'美洲',Asia:'亚洲',Europe:'欧洲',Oceania:'大洋洲'},normal=s=>s.toLowerCase().normalize('NFD').replace(/[\p{M}\p{P}\s]/gu,'');
+for(const [k,n] of Object.entries(regions))$('region').add(new Option(n,k));
+let col=0,dir=1;
+const cells=v=>[v.iso3,v.zh,v.en,regions[v.region],v.capital_records.map(x=>x.city).join(' / ')+(v.review_capital?' ◆':''),v.population_2025,v.surface_km2_2023,v.land_km2_2023,v.neighbors.length];
+const labels=['ISO','国家','英文','区域','首都及相关城市','人口 2025','总面积 2023','陆地 2023','邻国'];
+function show(v){
+ $('info').innerHTML='<h2>'+v.zh+' · '+v.en+'</h2><p>'+[v.iso2,v.iso3,v.m49,v.region,v.subregion,v.intermediate_region].filter(Boolean).join(' / ')+'</p><b>城市与角色</b><p>'+v.capital_records.map(x=>x.city+' ('+x.role+')').join(' · ')+'</p><b>陆地邻国 · '+v.neighbors.length+'</b><p>'+ (v.neighbors.map(k=>data[k].zh+(v.border_notes[k]?' ('+v.border_notes[k]+')':'')).join('、')||'范围内无记录')+'</p><b>人口及面积 · 原始值</b><p>'+Object.entries(v.series).map(([k,a])=>k+'<br>'+Object.entries(a).map(([y,n])=>y+' 年 '+fmt(n)+(v.review_metrics.includes(k+':'+y)?' ⚠':'')).join('　')).join('<br>')+'</p><b>各语言名称与别名 · 橙色待核对</b><p>'+[...new Set(v.names.map(x=>x.lang))].map(l=>l+'　'+[...new Set(v.names.filter(x=>x.lang==l).map(x=>x.review?'<em>'+x.value+'</em>':x.value))].join(' / ')).join('<br>')+'</p>';$('detail').showModal()
+}
+function render(){
+ let s=normal($('q').value),r=$('region').value,f=$('filter').value;
+ $('head').innerHTML=labels.map((l,i)=>'<th onclick="sortBy('+i+')">'+l+(i==col?dir==1?' ↑':' ↓':'')+'</th>').join('');
+ let a=all.filter(v=>(!r||r==v.region)&&(!f||(f=='special'?Object.keys(v.border_notes).length:v[f]))&&(!s||[v.iso3,v.iso2,v.m49,...v.names.map(x=>x.value),...v.capital_records.map(x=>x.city)].some(t=>normal(t).includes(s)))).sort((a,b)=>{let x=cells(a)[col],y=cells(b)[col];return x==null?1:y==null?-1:dir*(typeof x=='string'?x.localeCompare(y,'zh'):x-y)});
+ $('count').textContent=a.length+' / 193';$('body').innerHTML=a.map(v=>'<tr tabindex="0" onclick="show(data[\''+v.iso3+'\'])" onkeydown="if(event.key===\'Enter\')this.click()">'+cells(v).map(n=>'<td>'+fmt(n)+'</td>').join('')+'</tr>').join('')
+}
+function sortBy(i){dir=i==col?-dir:i>=5?-1:1;col=i;render()}
+for(let id of ['q','region','filter'])$(id).oninput=render;render()
+</script></html>

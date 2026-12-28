@@ -1,0 +1,217 @@
+{
+  "dataset": "american-football",
+  "version": "0.4",
+  "scope": "NFL Super Bowl results and selected Wikidata player affiliations across competitions. No season statistics.",
+  "records": [
+    {
+      "id": "Q371433",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q371433",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q371433"
+      ],
+      "year": 2011,
+      "winner": "Green Bay Packers",
+      "runner_up": "Pittsburgh Steelers",
+      "winner_id": "Q213837",
+      "runner_up_id": "Q191477"
+    },
+    {
+      "id": "Q849079",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q849079",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q849079"
+      ],
+      "year": 2012,
+      "winner": "New York Giants",
+      "runner_up": "New England Patriots",
+      "winner_id": "Q190618",
+      "runner_up_id": "Q193390"
+    },
+    {
+      "id": "Q126291",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q126291",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q126291"
+      ],
+      "year": 2013,
+      "winner": "Baltimore Ravens",
+      "runner_up": "San Francisco 49ers",
+      "winner_id": "Q276539",
+      "runner_up_id": "Q337758"
+    },
+    {
+      "id": "Q1190093",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q1190093",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1190093"
+      ],
+      "year": 2014,
+      "winner": "Seattle Seahawks",
+      "runner_up": "Denver Broncos",
+      "winner_id": "Q221878",
+      "runner_up_id": "Q223507"
+    },
+    {
+      "id": "Q1710023",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q1710023",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1710023"
+      ],
+      "year": 2015,
+      "winner": "New England Patriots",
+      "runner_up": "Seattle Seahawks",
+      "winner_id": "Q193390",
+      "runner_up_id": "Q221878"
+    },
+    {
+      "id": "Q7642193",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q7642193",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7642193"
+      ],
+      "year": 2016,
+      "winner": "Denver Broncos",
+      "runner_up": "Carolina Panthers",
+      "winner_id": "Q223507",
+      "runner_up_id": "Q330120"
+    },
+    {
+      "id": "Q7642194",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q7642194",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7642194"
+      ],
+      "year": 2017,
+      "winner": "New England Patriots",
+      "runner_up": "Atlanta Falcons",
+      "winner_id": "Q193390",
+      "runner_up_id": "Q272059"
+    },
+    {
+      "id": "Q15633579",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q15633579",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q15633579"
+      ],
+      "year": 2018,
+      "winner": "Philadelphia Eagles",
+      "runner_up": "New England Patriots",
+      "winner_id": "Q219714",
+      "runner_up_id": "Q193390"
+    },
+    {
+      "id": "Q20204362",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q20204362",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q20204362"
+      ],
+      "year": 2019,
+      "winner": "New England Patriots",
+      "runner_up": "Los Angeles Rams",
+      "winner_id": "Q193390",
+      "runner_up_id": "Q337377"
+    },
+    {
+      "id": "Q20204363",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q20204363",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q20204363"
+      ],
+      "year": 2020,
+      "winner": "Kansas City Chiefs",
+      "runner_up": "San Francisco 49ers",
+      "winner_id": "Q223522",
+      "runner_up_id": "Q337758"
+    },
+    {
+      "id": "Q24233824",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q24233824",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q24233824"
+      ],
+      "year": 2021,
+      "winner": "Tampa Bay Buccaneers",
+      "runner_up": "Kansas City Chiefs",
+      "winner_id": "Q320476",
+      "runner_up_id": "Q223522"
+    },
+    {
+      "id": "Q30114464",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q30114464",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q30114464"
+      ],
+      "year": 2022,
+      "winner": "Los Angeles Rams",
+      "runner_up": "Cincinnati Bengals",
+      "winner_id": "Q337377",
+      "runner_up_id": "Q223511"
+    },
+    {
+      "id": "Q54196526",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q54196526",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q54196526"
+      ],
+      "year": 2023,
+      "winner": "Kansas City Chiefs",
+      "runner_up": "Philadelphia Eagles",
+      "winner_id": "Q223522",
+      "runner_up_id": "Q219714"
+    },
+    {
+      "id": "Q54196525",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q54196525",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q54196525"
+      ],
+      "year": 2024,
+      "winner": "Kansas City Chiefs",
+      "runner_up": "San Francisco 49ers",
+      "winner_id": "Q223522",
+      "runner_up_id": "Q337758"
+    },
+    {
+      "id": "Q91157899",
+      "name": "NFL Super Bowl",
+      "category": "american-football",
+      "source": "https://www.wikidata.org/wiki/Q91157899",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q91157899"
+      ],
+      "year": 2025,
+      "winner": "Philadelphia Eagles",
+      "runner_up": "Kansas City Chiefs",
+      "winner_id": "Q219714",
+      "runner_up_id": "Q223522"
+    }
+  ]
+}

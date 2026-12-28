@@ -1,0 +1,187 @@
+{
+  "totals": {
+    "questions": 17234,
+    "answer_links": 145058,
+    "aliases": 52284,
+    "scored": 6671
+  },
+  "unique_players": 1434,
+  "packs": {
+    "movies": {
+      "questions": 6794,
+      "answer_links": 112400,
+      "aliases": 5,
+      "scored": 3738,
+      "hosts": [
+        "catalog.afi.com",
+        "clerks3.movie",
+        "en.wikipedia.org",
+        "whatson.bfi.org.uk",
+        "www.archiviodelcinemaitaliano.it",
+        "www.bfi.org.uk",
+        "www.criterion.com",
+        "www.davidlynch.es",
+        "www.fandango.com",
+        "www.netflix.com",
+        "www.networkisa.org",
+        "www.rottentomatoes.com",
+        "www.wikidata.org"
+      ],
+      "sha256": "03d5c648ec883abc6b87aee64a21b964ffee614e1f8b9a2b23e4ae480405ada9"
+    },
+    "books": {
+      "questions": 3553,
+      "answer_links": 9478,
+      "aliases": 1952,
+      "scored": 505,
+      "hosts": [
+        "cr.middlebury.edu",
+        "en.wikipedia.org",
+        "etc.usf.edu",
+        "ianfleming.com",
+        "shop.roalddahl.com",
+        "www.abc.net.au",
+        "www.betweenthecovers.com",
+        "www.cslewis.com",
+        "www.editionsdelondres.com",
+        "www.glukhovsky.com",
+        "www.lemonysnicket.com",
+        "www.loc.gov",
+        "www.penguinrandomhouse.com",
+        "www.sparknotes.com",
+        "www.thebooktrail.com",
+        "www.themorgan.org",
+        "www.wikidata.org"
+      ],
+      "sha256": "606ecc615e874a23ce89bbf9204470beb4bf1b9b147fbc583e40d35fa4dd4064"
+    },
+    "history": {
+      "questions": 62,
+      "answer_links": 90,
+      "aliases": 3,
+      "scored": 0,
+      "hosts": [
+        "expositions.nlr.ru",
+        "guides.loc.gov",
+        "history.state.gov",
+        "nmaahc.si.edu",
+        "origins.osu.edu",
+        "www.awm.gov.au",
+        "www.cambridge.org",
+        "www.hist.cam.ac.uk",
+        "www.nationalarchives.gov.uk",
+        "www.nps.gov",
+        "www.parks.ca.gov",
+        "www.wikidata.org"
+      ],
+      "sha256": "1dff6f54c895d93f80fb1ea43367eaf795770ae4e92bdaade3d9b49e3289eac0"
+    },
+    "soccer": {
+      "questions": 2090,
+      "answer_links": 8778,
+      "aliases": 942,
+      "scored": 840,
+      "hosts": [
+        "datencenter.dfb.de",
+        "fcbayern.com",
+        "inside.fifa.com",
+        "paseodeleyendas.atleticodemadrid.com",
+        "www.bundesliga.com",
+        "www.figc.it",
+        "www.premierleague.com",
+        "www.uefa.com",
+        "www.vfl-wolfsburg.de",
+        "www.wikidata.org"
+      ],
+      "sha256": "997793433e32476aaa73a30dd316f9afd23a7e09f46c1f73d3142a35104c0259"
+    },
+    "baseball": {
+      "questions": 1518,
+      "answer_links": 3877,
+      "aliases": 145,
+      "scored": 423,
+      "hosts": [
+        "baseballhall.org",
+        "sabr.org",
+        "www.mlb.com",
+        "www.wikidata.org"
+      ],
+      "sha256": "e57f02650f2a92d193a77ba429c3704eeb5c8de210d52a02ef9fdef6d7c2c205"
+    },
+    "basketball": {
+      "questions": 1655,
+      "answer_links": 5309,
+      "aliases": 257,
+      "scored": 564,
+      "hosts": [
+        "en.wikipedia.org",
+        "www.landofbasketball.com",
+        "www.nba.com",
+        "www.wikidata.org"
+      ],
+      "sha256": "bd101274e40d3115e5c0ba54be3899d89d867f71eaf8b090fbf3216a5055aea5"
+    },
+    "american-football": {
+      "questions": 1311,
+      "answer_links": 2620,
+      "aliases": 231,
+      "scored": 350,
+      "hosts": [
+        "en.wikipedia.org",
+        "olemisssports.com",
+        "www.49ers.com",
+        "www.atlantafalcons.com",
+        "www.buffalobills.com",
+        "www.dallascowboys.com",
+        "www.mancity.com",
+        "www.newyorkjets.com",
+        "www.nfl.com",
+        "www.patriots.com",
+        "www.wikidata.org"
+      ],
+      "sha256": "89cf6b2f08d884e32aef5cda7f15a27275495c1c6bdd9cbe568358d1b1f51fbc"
+    },
+    "geography": {
+      "questions": 251,
+      "answer_links": 2506,
+      "aliases": 48749,
+      "scored": 251,
+      "hosts": [
+        "api.worldbank.org",
+        "download.geonames.org",
+        "github.com",
+        "www.canada.ca",
+        "www.wikidata.org"
+      ],
+      "sha256": "d68d22b639f9c914dc4e168da5bae9af3a30e76c71962fdd0b70c20cd860c6cb"
+    }
+  },
+  "inputs": {
+    "datasets/american-football/affiliations.json": "01189c2070ca19b4d5c555e78a5a538170abfba89216f8b68651c730dbff9c4c",
+    "datasets/american-football/players.json": "a4280ffce937308593f72ccaea57b51746e729146e70e12e44c45ec328692ea4",
+    "datasets/american-football/records.json": "029dd7ea28be1742749301acaccb807c94997966c32a721770c8b32b06f439fc",
+    "datasets/baseball/affiliations.json": "892841a7eb9b2a6f78e7fa032bf01c137dcc81f3664e8d20c1924a63336c7a03",
+    "datasets/baseball/players.json": "4ae18704760e30038b35fa25977ee3e4cb23e9e3e9051fcb9b12db827a97eece",
+    "datasets/baseball/records.json": "a875b38b91e84484a34abf38f639c290c1cdc6b2fc38f6b515181a724b749d49",
+    "datasets/basketball/affiliations.json": "6ca3b615aeb036186d8ebc26143b1a8b11871c440b34ec38151a0051d22b225a",
+    "datasets/basketball/players.json": "6de63410abb0d5ba1269c28f21bf7034e7951ddf656d76f08d56774394867ca7",
+    "datasets/basketball/records.json": "1f589881993e1f88ace49452d4dbe6c0527d804510dca4abbb5e4747e8333833",
+    "datasets/books/credits-source.json.gz": "fe94ba1e3b57d71084aa243b5001ace2da01a3c785fd1363ba980240d4c53a2d",
+    "datasets/books/credits.json": "600f6433f68790658fe3c6d805e209a6af8dd385c2a21f194dc292cbd3a1504b",
+    "datasets/books/records.json": "3137a67ce423b998646a5677b1400e4d47576016bb1ed8235bae8267edd8f145",
+    "datasets/books/wikidata.json.gz": "e786ec05d56b39900f83194dc51e5113b8a9cbc9819e85311f1ac95a1e8011a3",
+    "datasets/geography/countries.json": "4d8dbb5bd9d6c38950b30ae238bdb0f2ffaad0df64c58a13e50897238222fdbb",
+    "datasets/geography/sources.json": "df9866a5ee00186f4baf08de9c1f6da8e2853eee3b81640982736ec6dd1a9445",
+    "datasets/history/records.json": "777e54e4ea9374a58ec7f9e4695f55b649b7148be8ba89deb01db993d3f42904",
+    "datasets/imports/sports_wikidata.json.gz": "6d42474cc0d29a975ecca29699d4df65ea2f3d6bf370af1bededd571f1c38dcc",
+    "datasets/movies/credits.json": "d6d5cdf0ed47d8c0a79df571c82699e8d00e1ec361f7369258ff8cce0842d3cf",
+    "datasets/movies/records.json": "a706a943e279631dd28bcee797bd88844deeb8ec9dbd69e1baff30646bc28e47",
+    "datasets/movies/wikidata.json.gz": "df5699ae6d2965eaaafd5628a270215abeea7bc5fb4fa7d7e7bd818ad8a6cfcb",
+    "datasets/reviewed.json": "cc5b648b5ac692bed26c7957c203a435203e49f10d4859bf0e44d7557fed4359",
+    "datasets/soccer/affiliations.json": "02029e711042ddde34c4ead5ca691ba9160d250a1094516b225dc073a83406ee",
+    "datasets/soccer/players.json": "855ee062763498f81afc1a47f66c44bbe7337c03f1c54c80a707b62b0fd91e1e",
+    "datasets/soccer/records.json": "d51068bf54cbbeb223b2122468ed11f43895cd627e21142d55bc7aba35d5985f",
+    "datasets/team-aliases.json": "f0e72b35a6f75eef203e95cc12cc244fa899fe344359ce769abe87e3a0ea5b41",
+    "datasets/visibility.json": "e54f3646eb9c9ed3ae90d81365b15376300d8e5dab6aab2333d41b580d01c544"
+  }
+}

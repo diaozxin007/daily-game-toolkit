@@ -1,0 +1,102 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {build,matchAnswer,calculateRarity,createDailyGame,normalize,loadPack,selectDailyQuestions} from '../dist/index.js'
+const read=file=>JSON.parse(readFileSync(file))
+const sample=read('skills/daily-game-builder/scripts/example.json')
+const pack=build(read('bank/soccer.json'))
+const geo=build(sample).find(q=>q.id==='geography-01')
+test('exact, folded, typo, unknown, collision',()=>{
+  assert.equal(normalize('  ＬＵＩＳ Suárez '),'luis suarez')
+  assert.equal(matchAnswer(geo,' ＢＲＡＳＩＬ ').answer.name,'Brazil')
+  assert.equal(matchAnswer(geo,'Perù').answer.name,'Peru')
+  for(const s of ['Brazli','Brazl','Brazzil','Brazul']) {
+    assert.equal(matchAnswer(geo,s).status,'unknown')
+    assert.equal(matchAnswer(geo,s,true).status,'suggestion')
+  }
+  const q={answers:[{name:'José'},{name:'Jose'}]}
+  assert.equal(matchAnswer(q,'José').answer.name,'José')
+  assert.equal(matchAnswer(q,'Jóse').status,'ambiguous')
+  assert.equal(matchAnswer({answers:[{name:'Rocky II'}]},'Rocky III',true).status,'unknown')
+})
+test('ties, half-even rounding, missing visibility, bad records',()=>{
+  assert.deepEqual(calculateRarity([100,40,40]),[0,75,75])
+  assert.deepEqual(calculateRarity([9,8,7,6,5,4,3,2,1]),[0,12,25,38,50,62,75,88,100])
+  assert.deepEqual(calculateRarity([1,null]),[null,null])
+  assert.throws(()=>build([...sample,...sample]))
+  assert.throws(()=>createDailyGame({pack:[geo],questions:1}))
+})
+test('seven stable questions, timeout, no duplicate score',()=>{
+  const day=new Date('2027-01-01')
+  const list=selectDailyQuestions(pack,7,day)
+  assert.equal(new Set(list.map(q=>q.id)).size,7)
+  assert.deepEqual(selectDailyQuestions([...pack].reverse(),7,day),list)
+  assert.notEqual(selectDailyQuestions(pack,1,day)[0].id,selectDailyQuestions(pack,1,new Date('2027-01-02'))[0].id)
+  let clock=0
+  const game=createDailyGame({pack,day,now:()=>clock})
+  for(let i=0;i<7;i++){
+    const q=game.currentQuestion()
+    assert.equal(q.answers,undefined)
+    const answer=pack.find(item=>item.id===q.id).answers[0]
+    clock+=i===0 ? 25000 : 1000
+    const hit=game.submit(q.id,answer.name)
+    assert.equal(hit.status,i===0?'timeout':'matched')
+    assert.equal(hit.finished,i===6)
+    assert.throws(()=>game.submit(q.id,answer.name))
+  }
+  assert.equal(game.currentQuestion(),null)
+})
+test('same prompt, different bonuses',()=>{
+  const q=pack.find(q=>q.question.endsWith('born in 1987.'))
+  for(const [name,expected] of [['Lionel Messi',10],['Edinson Cavani',30]]) {
+    const game=createDailyGame({pack:[q],questions:1})
+    game.currentQuestion()
+    assert.equal(game.submit(q.id,name).points,expected)
+  }
+})
+test('confirm spelling within original deadline',()=>{
+  let t=0
+  const game=createDailyGame({pack:[geo],questions:1,mode:'classic',typos:true,now:()=>t})
+  const {id}=game.currentQuestion()
+  assert.equal(game.submit(id,'Brazli').status,'suggestion')
+  t=5000
+  assert.equal(game.currentQuestion().remainingMs,20000)
+  assert.equal(game.submit(id,'Brazil').points,10)
+})
+test('download only selected pack, reject bad hash/count and missing files',async t=>{
+  const raw=readFileSync('bank/history.json'), manifest=read('manifest.json')
+  const calls=[]
+  t.mock.method(globalThis,'fetch',async url=>{
+    calls.push(url)
+    if(url.endsWith('manifest.json')) return Response.json(manifest)
+    return url.endsWith('history.json') ? new Response(raw) : new Response(null,{status:404})
+  })
+  assert.equal((await loadPack('history')).length,62)
+  assert.equal(calls.length,2)
+  await assert.rejects(loadPack('books'),/404/)
+  manifest.packs.history.questions++
+  await assert.rejects(loadPack('history'),/count/)
+  manifest.packs.history.sha256='bad'
+  await assert.rejects(loadPack('history'),/SHA/)
+})
+
+test('geography and sports have evidence-backed rare rounds',()=>{
+  const snapshot=read('datasets/visibility.json')
+  for(const topic of ['geography','soccer','basketball','baseball','american-football']){
+    const rows=build(read('bank/'+topic+'.json'))
+    for(const q of rows){
+      if(topic==='geography') assert.ok(new Set(q.answers.map(a=>a.rarity)).size>1)
+      if(q.id.includes('-positions-') || q.answers.length<2) continue
+      for(const a of q.answers){
+        assert.ok(Number.isInteger(a.visibility),q.id)
+        if(a.visibility_qid) assert.equal(a.visibility,snapshot.sitelinks[a.visibility_qid])
+      }
+    }
+    const game=createDailyGame({pack:rows})
+    for(let i=1;i<=7;i++){
+      const {id}=game.currentQuestion()
+      const a=rows.find(q=>q.id===id).answers[0]
+      assert.equal(game.submit(id,a.name).points,10+a.rarity)
+    }
+  }
+})

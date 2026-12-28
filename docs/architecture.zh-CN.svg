@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" font-family="system-ui, sans-serif" role="img">
+<title>Daily Game Toolkit 架构</title>
+<rect x="0" y="0" width="960" height="610" rx="16" fill="#f4f7f7"/>
+<rect x="35" y="22" width="426" height="57" rx="16" fill="#14574c"/>
+<text x="248" y="59" font-size="24" fill="white" font-weight="600" text-anchor="middle">开发者</text>
+<rect x="35" y="110" width="426" height="84" rx="16" fill="#daf4eb"/>
+<text x="248" y="144" font-size="21" fill="#14574c" font-weight="700" text-anchor="middle">你的游戏</text>
+<text x="248" y="172" font-size="16" fill="#38515a" font-weight="400" text-anchor="middle">设计界面、接入交互、发布游戏</text>
+<path d="M248 225v-26m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<rect x="35" y="228" width="426" height="84" rx="16" fill="#daf4eb"/>
+<text x="248" y="262" font-size="21" fill="#14574c" font-weight="700" text-anchor="middle">AI Skill + TypeScript SDK</text>
+<text x="248" y="290" font-size="16" fill="#38515a" font-weight="400" text-anchor="middle">配置每日题数、限时与计分规则</text>
+<path d="M248 343v-26m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<rect x="35" y="346" width="426" height="84" rx="16" fill="#daf4eb"/>
+<text x="248" y="380" font-size="21" fill="#14574c" font-weight="700" text-anchor="middle">选择游戏主题</text>
+<text x="248" y="408" font-size="16" fill="#38515a" font-weight="400" text-anchor="middle">按需下载题包或自建题包</text>
+<path d="M248 461v-26m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<path d="M248 107v-24m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<rect x="499" y="22" width="426" height="57" rx="16" fill="#353f80"/>
+<text x="712" y="59" font-size="24" fill="white" font-weight="600" text-anchor="middle">玩家</text>
+<rect x="499" y="110" width="426" height="84" rx="16" fill="#e5eaff"/>
+<text x="712" y="144" font-size="21" fill="#353f80" font-weight="700" text-anchor="middle">查看本轮结果</text>
+<text x="712" y="172" font-size="16" fill="#38515a" font-weight="400" text-anchor="middle">查看得分、稀有度和答案出处</text>
+<path d="M712 225v-26m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<rect x="499" y="228" width="426" height="84" rx="16" fill="#e5eaff"/>
+<text x="712" y="262" font-size="21" fill="#353f80" font-weight="700" text-anchor="middle">输入答案</text>
+<text x="712" y="290" font-size="16" fill="#38515a" font-weight="400" text-anchor="middle">匹配名称、别名，确认拼写建议</text>
+<path d="M712 343v-26m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<rect x="499" y="346" width="426" height="84" rx="16" fill="#e5eaff"/>
+<text x="712" y="380" font-size="21" fill="#353f80" font-weight="700" text-anchor="middle">进入今日挑战</text>
+<text x="712" y="408" font-size="16" fill="#38515a" font-weight="400" text-anchor="middle">同一天拿到相同的 7 道题，每题 25 秒</text>
+<path d="M712 461v-26m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<path d="M712 107v-24m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<rect x="35" y="466" width="890" height="60" rx="16" fill="#223b44"/>
+<text x="480" y="503" font-size="20" fill="white" font-weight="600" text-anchor="middle">8 个 JSON 题包   ·   题干、答案、别名、可见度数据</text>
+<path d="M480 553v-23m-6 7 6-7 6 7" fill="none" stroke="#58747a" stroke-width="3" stroke-linecap="round"/>
+<rect x="35" y="556" width="890" height="44" rx="16" fill="#ffe4a7"/>
+<text x="480" y="584" font-size="18" fill="#173238" font-weight="600" text-anchor="middle">基础数据与事实来源    →    Python 出题与校验</text>
+</svg>

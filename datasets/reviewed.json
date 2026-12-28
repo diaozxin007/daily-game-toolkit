@@ -1,0 +1,1170 @@
+{
+  "corrections": {
+    "Q163564": {
+      "field": "countries",
+      "old": [
+        "Nemanja Žunić",
+        "Serbia"
+      ],
+      "value": [
+        "Serbia"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q163564#P27",
+      "note": "Exclude Q134481193, a person recorded as a country in the source snapshot."
+    },
+    "Q188538": {
+      "field": "year",
+      "old": 1928,
+      "value": 1966,
+      "source": "https://cr.middlebury.edu/public/russian/bulgakov/public_html/RUeditions.html",
+      "note": "First installment, not completion of serialization."
+    },
+    "Q13865408": {
+      "field": "countries",
+      "old": [
+        "Canda"
+      ],
+      "value": [
+        "Germany"
+      ],
+      "source": "https://fcbayern.com/en/teams/first-team/joshua-kimmich",
+      "note": "Nationality from the club profile."
+    },
+    "Q472194": {
+      "field": "year",
+      "old": 1912,
+      "value": 1911,
+      "source": "https://www.loc.gov/item/11021580/",
+      "note": "First book edition, not magazine serialization."
+    }
+  },
+  "aliases": [
+    {
+      "scope": "soccer-runner_up-d56a1e7fe577f749",
+      "name": "Germany",
+      "alias": "West Germany",
+      "source": "https://inside.fifa.com/en/tournaments/mens/worldcup/1986mexico/news/worldcupathome-argentina-v-west-germany--mexico-1986-3070259"
+    },
+    {
+      "scope": "baseball-positions",
+      "name": "right fielder",
+      "alias": "Right field",
+      "source": "https://www.wikidata.org/wiki/Q1166727"
+    },
+    {
+      "scope": "baseball-positions",
+      "name": "center fielder",
+      "alias": "Center field",
+      "source": "https://www.wikidata.org/wiki/Q3090378"
+    },
+    {
+      "scope": "american-football-positions",
+      "name": "placekicker",
+      "alias": "Kicker",
+      "source": "https://www.wikidata.org/wiki/Q351092"
+    },
+    {
+      "scope": "books-author",
+      "name": "Daniel Handler",
+      "alias": "Lemony Snicket",
+      "source": "https://www.lemonysnicket.com/blog/"
+    },
+    {
+      "scope": "books-author",
+      "name": "François-Auguste-René de Chateaubriand",
+      "alias": "François-René de Chateaubriand",
+      "source": "https://www.editionsdelondres.com/Chateaubriand-Francois-Rene-de"
+    },
+    {
+      "scope": "books-group",
+      "name": "The Lion, the Witch, and the Wardrobe",
+      "alias": "The Lion, the Witch and the Wardrobe",
+      "source": "https://www.wikidata.org/wiki/Q485093"
+    }
+  ],
+  "supplements": {
+    "soccer-team-54d711bbbaafe07a": {
+      "prompt": "Name one team listed for soccer player Radamel Falcao in this collection.",
+      "answers": [
+        {
+          "name": "Atlético Madrid",
+          "source": "https://paseodeleyendas.atleticodemadrid.com/legends/falcao",
+          "facts": {
+            "record_id": "Q138172",
+            "player": "Radamel Falcao",
+            "team": "Atlético Madrid",
+            "team_id": "extra-54f80e3b41c9a7f0"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "basketball-positions-b6e7c51253dfe3fc": {
+      "prompt": "Name a listed position for basketball player Tobias Harris.",
+      "answers": [
+        {
+          "name": "Power forward",
+          "source": "https://www.nba.com/magic/news/harris-more-comfortable-playing-small-forward",
+          "facts": {
+            "record_id": "Q2481543",
+            "player": "Tobias Harris",
+            "positions": "Power forward"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "history-P607-366fbe24a5e8f59e": {
+      "prompt": "Who is listed in the history pack as a participant in Haitian Revolution?",
+      "answers": [
+        {
+          "name": "Toussaint Louverture",
+          "source": "https://nmaahc.si.edu/latinx/toussaint-louverture",
+          "facts": {
+            "record_id": "Q689128",
+            "event": "Haitian Revolution",
+            "person": "extra-26e8434969fbc074",
+            "relation": "participant"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "baseball-countries-cd0b595a33aaafbf": {
+      "prompt": "Name a listed country of citizenship for baseball player Manny Ramirez.",
+      "answers": [
+        {
+          "name": "United States",
+          "source": "https://sabr.org/bioproj/person/manny-ramirez/",
+          "facts": {
+            "record_id": "Q375648",
+            "player": "Manny Ramirez",
+            "countries": "United States"
+          },
+          "aliases": [
+            "USA",
+            "United States of America"
+          ]
+        }
+      ]
+    },
+    "movies-group-23cc276beb2f7bab": {
+      "prompt": "Name a film in this collection featuring Lee Van Cleef.",
+      "answers": [
+        {
+          "name": "Death Rides a Horse",
+          "source": "https://en.wikipedia.org/wiki/Lee_Van_Cleef",
+          "facts": {
+            "record_id": "extra-7cc401cba799940e",
+            "actors": "Lee Van Cleef"
+          },
+          "aliases": []
+        },
+        {
+          "name": "For a Few Dollars More",
+          "source": "https://www.fandango.com/people/lee-van-cleef-695384/film-credits",
+          "facts": {
+            "record_id": "extra-cdbddd687e2908b7",
+            "actors": "Lee Van Cleef"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Sabata",
+          "source": "https://www.netflix.com/title/70039898",
+          "facts": {
+            "record_id": "extra-2bc51bb466c06f15",
+            "actors": "Lee Van Cleef"
+          },
+          "aliases": []
+        },
+        {
+          "name": "The Big Gundown",
+          "source": "https://whatson.bfi.org.uk/lff/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Aarticle_id=B5D6674B-1C6B-4614-BF95-DE3B3A58F38D&doWork%3A%3AWScontent%3A%3AloadArticle=Load",
+          "facts": {
+            "record_id": "extra-3557d0f4b03c945a",
+            "actors": "Lee Van Cleef"
+          },
+          "aliases": []
+        },
+        {
+          "name": "The Good, the Bad and the Ugly",
+          "source": "https://www.fandango.com/people/lee-van-cleef-695384/film-credits",
+          "facts": {
+            "record_id": "extra-3c3cb67612fc3e6d",
+            "actors": "Lee Van Cleef"
+          },
+          "aliases": []
+        },
+        {
+          "name": "The Man Who Shot Liberty Valance",
+          "source": "https://www.rottentomatoes.com/m/man_who_shot_liberty_valance/cast-and-crew",
+          "facts": {
+            "record_id": "extra-1379b8f077b92f6f",
+            "actors": "Lee Van Cleef"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-7e3b72f19623ff9c": {
+      "prompt": "Name a film in this collection featuring Rainn Wilson.",
+      "answers": [
+        {
+          "name": "Galaxy Quest",
+          "source": "https://en.wikipedia.org/wiki/Rainn_Wilson",
+          "facts": {
+            "record_id": "extra-a3da3316a82cb1c3",
+            "actors": "Rainn Wilson"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Hesher",
+          "source": "https://www.rottentomatoes.com/m/hesher/cast-and-crew",
+          "facts": {
+            "record_id": "extra-253bb284bec541f3",
+            "actors": "Rainn Wilson"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Super",
+          "source": "https://www.rottentomatoes.com/m/super-2010/cast-and-crew",
+          "facts": {
+            "record_id": "extra-9cafba297d0c7bdd",
+            "actors": "Rainn Wilson"
+          },
+          "aliases": []
+        },
+        {
+          "name": "The Rocker",
+          "source": "https://www.netflix.com/title/70093220",
+          "facts": {
+            "record_id": "extra-89bd3b576d4aee63",
+            "actors": "Rainn Wilson"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "baseball-group-f6b5dc560bc891ed": {
+      "prompt": "Name a baseball player in this collection affiliated with Detroit Tigers.",
+      "answers": [
+        {
+          "name": "Charlie Gehringer",
+          "source": "https://baseballhall.org/hall-of-famers/gehringer-charlie",
+          "facts": {
+            "record_id": "extra-a8ad8d47020e3f5e",
+            "team": "Detroit Tigers",
+            "team_id": "Q650855"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Hal Newhouser",
+          "source": "https://baseballhall.org/hall-of-famers/newhouser-hal",
+          "facts": {
+            "record_id": "extra-8068366d9568aac5",
+            "team": "Detroit Tigers",
+            "team_id": "Q650855"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "history-group-65878de1c93f60ad": {
+      "prompt": "Name an event in the history pack that began or took place in the 1840s.",
+      "answers": [
+        {
+          "name": "California Gold Rush",
+          "source": "https://www.parks.ca.gov/?page_id=1097",
+          "facts": {
+            "record_id": "extra-ff477fdecaec93e2",
+            "start": "1848"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Great Famine",
+          "source": "https://www.cambridge.org/core/books/abs/great-irish-famine/great-hunger-18451850/1BE973DA497102C537B78C7258CF7728",
+          "facts": {
+            "record_id": "extra-a296d87b0d073611",
+            "start": "1845"
+          },
+          "aliases": [
+            "Irish Great Famine",
+            "Great Irish Famine"
+          ]
+        },
+        {
+          "name": "Mexican-American War",
+          "source": "https://history.state.gov/milestones/1830-1860/texas-annexation",
+          "facts": {
+            "record_id": "extra-769d277377cb1c5d",
+            "start": "1846"
+          },
+          "aliases": [
+            "Mexican–American War"
+          ]
+        },
+        {
+          "name": "Revolutions of 1848",
+          "source": "https://www.hist.cam.ac.uk/1848-revolutions",
+          "facts": {
+            "record_id": "extra-cb4d5a852c9a1f9e",
+            "start": "1848"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "basketball-team-12bf606610ce1eb6": {
+      "prompt": "Name one team listed for basketball player DeAndre Jordan in this collection.",
+      "answers": [
+        {
+          "name": "Brooklyn Nets",
+          "source": "https://en.wikipedia.org/wiki/DeAndre_Jordan",
+          "facts": {
+            "record_id": "Q60478",
+            "player": "DeAndre Jordan",
+            "team": "Brooklyn Nets",
+            "team_id": "extra-db4a4c1588fe9d1a"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Dallas Mavericks",
+          "source": "https://en.wikipedia.org/wiki/DeAndre_Jordan",
+          "facts": {
+            "record_id": "Q60478",
+            "player": "DeAndre Jordan",
+            "team": "Dallas Mavericks",
+            "team_id": "extra-23cb967016e2d642"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "source": "https://en.wikipedia.org/wiki/DeAndre_Jordan",
+          "facts": {
+            "record_id": "Q60478",
+            "player": "DeAndre Jordan",
+            "team": "Los Angeles Lakers",
+            "team_id": "extra-cefcddb606711278"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-d4a3432776e58221": {
+      "prompt": "Name a film in this collection featuring Dick Crockett.",
+      "answers": [
+        {
+          "name": "Batman",
+          "source": "https://catalog.afi.com/Catalog/PersonDetails/38469",
+          "facts": {
+            "record_id": "extra-f640558dd008afe7",
+            "actors": "Dick Crockett",
+            "release_year": 1966
+          },
+          "aliases": [
+            "Batman (1966)"
+          ]
+        }
+      ]
+    },
+    "baseball-group-bba186bb7e1b9689": {
+      "prompt": "Name a baseball player in this collection born in 1954.",
+      "answers": [
+        {
+          "name": "Willie Randolph",
+          "source": "https://www.mlb.com/player/willie-randolph-120927",
+          "facts": {
+            "record_id": "extra-9c2228b3abd9bd9d",
+            "birth_year": 1954
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "soccer-group-75f4362ed46001d5": {
+      "prompt": "Name a soccer player in this collection affiliated with Spain national under-21 association football team.",
+      "answers": [
+        {
+          "name": "David de Gea",
+          "source": "https://www.uefa.com/under21/news/0252-0cd3add5c6c6-33fdf8fdc07a-1000--thiago-leads-all-star-squad-dominated-by-spain/",
+          "facts": {
+            "record_id": "extra-b147a67e71b1ad31",
+            "team": "Spain national under-21 association football team",
+            "team_id": "Q1129595"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Isco",
+          "source": "https://www.uefa.com/under21/news/0252-0cd3add5c6c6-90f59c109811-1000%E2%80%93thiago-treble-helps-spain-retain-under-21-crown/",
+          "facts": {
+            "record_id": "extra-74c8f0eac5fb4c20",
+            "team": "Spain national under-21 association football team",
+            "team_id": "Q1129595"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "soccer-group-efcc9e1ad199bc43": {
+      "prompt": "Name a soccer player in this collection affiliated with Italy national under-16 football team.",
+      "answers": [
+        {
+          "name": "Moise Kean",
+          "source": "https://www.figc.it/it/nazionali/news/under-16-azzurrini-sconfitti-dalla-turchia-a-oderzo-jn2b2xli",
+          "facts": {
+            "record_id": "extra-93909454c835f7f5",
+            "team": "Italy national under-16 football team",
+            "team_id": "Q3873502"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-14ecee2cf4bcdccb": {
+      "prompt": "Name a film in this collection featuring Brad Dourif.",
+      "answers": [
+        {
+          "name": "Dune",
+          "source": "https://www.davidlynch.es/en/peliculas/dune/ficha-tecnica/",
+          "facts": {
+            "record_id": "extra-8ab741200dca1bc8",
+            "actors": "Brad Dourif",
+            "release_year": 1984
+          },
+          "aliases": [
+            "Dune (1984)"
+          ]
+        }
+      ]
+    },
+    "baseball-team-4c8e7d6339d1f127": {
+      "prompt": "Name one team listed for baseball player Tony Lazzeri in this collection.",
+      "answers": [
+        {
+          "name": "Brooklyn Dodgers",
+          "source": "https://baseballhall.org/hall-of-famers/lazzeri-tony",
+          "facts": {
+            "record_id": "Q1355622",
+            "player": "Tony Lazzeri",
+            "team": "Brooklyn Dodgers",
+            "team_id": "extra-93ec76c8e831e270"
+          },
+          "aliases": []
+        },
+        {
+          "name": "New York Giants",
+          "source": "https://baseballhall.org/hall-of-famers/lazzeri-tony",
+          "facts": {
+            "record_id": "Q1355622",
+            "player": "Tony Lazzeri",
+            "team": "New York Giants",
+            "team_id": "extra-e56f0991cbafcfdb"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-54f246417bbd5463": {
+      "prompt": "Name a book in this collection with an earliest listed publication year of 1920.",
+      "answers": [
+        {
+          "name": "Main Street",
+          "source": "https://etc.usf.edu/lit2go/38/main-street/481/foreword/",
+          "facts": {
+            "record_id": "extra-613bbd9643834c88",
+            "year": 1920
+          },
+          "aliases": []
+        },
+        {
+          "name": "Women in Love",
+          "source": "https://www.betweenthecovers.com/btc/reference_library/title/1032643",
+          "facts": {
+            "record_id": "extra-9b48dd1f364720b1",
+            "year": 1920
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "soccer-group-8335f2bb883c18d5": {
+      "prompt": "Name a soccer player in this collection affiliated with AS Saint-Étienne.",
+      "answers": [
+        {
+          "name": "Bafétimbi Gomis",
+          "source": "https://www.uefa.com/uefachampionsleague/news/01db-0e7285d5e806-470425082785-1000--lyon-lure-gomis-from-st-etienne/",
+          "facts": {
+            "record_id": "extra-cdcac8e1a42cbb75",
+            "team": "AS Saint-Étienne",
+            "team_id": "Q19521"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Pierre-Emerick Aubameyang",
+          "source": "https://www.uefa.com/uefaeuropaleague/news/0229-0e931371cfa7-3bc75d7f0d44-1000--how-aubameyang-came-good-at-dortmund/",
+          "facts": {
+            "record_id": "extra-5fc2001e891421e0",
+            "team": "AS Saint-Étienne",
+            "team_id": "Q19521"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-a703c89dda017915": {
+      "prompt": "Name a book in this collection featuring the character Death.",
+      "answers": [
+        {
+          "name": "The Book Thief",
+          "source": "https://www.abc.net.au/education/first-tuesday-book-club-sentencing-the-book-thief/13934360",
+          "facts": {
+            "record_id": "extra-a2a4f84272bbffbc",
+            "characters": "Death"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-649afd6e2929d19f": {
+      "prompt": "Name a book in this collection written by Roald Dahl.",
+      "answers": [
+        {
+          "name": "The Witches",
+          "source": "https://shop.roalddahl.com/products/the-witches-softback-book",
+          "facts": {
+            "record_id": "extra-fd3d366cf81aeec1",
+            "author": "Roald Dahl"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-b04ba350d33ae1b8": {
+      "prompt": "Name a book in this collection written by C. S. Lewis.",
+      "answers": [
+        {
+          "name": "Mere Christianity",
+          "source": "https://www.cslewis.com/mere-christianity-making-righteousness-readable/",
+          "facts": {
+            "record_id": "extra-75380a5b35ea5f3a",
+            "author": "C. S. Lewis"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "soccer-group-0c3370ccb8cc3b85": {
+      "prompt": "Name a soccer player in this collection affiliated with VfL Wolfsburg.",
+      "answers": [
+        {
+          "name": "Diego Benaglio",
+          "source": "https://www.vfl-wolfsburg.de/en/vfl/club/supervisory-board",
+          "facts": {
+            "record_id": "extra-4f8456605fb8c8d3",
+            "team": "VfL Wolfsburg",
+            "team_id": "Q101859"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Edin Džeko",
+          "source": "https://datencenter.dfb.de/en/people/edin-dzeko/player",
+          "facts": {
+            "record_id": "extra-797b9115b80b14f6",
+            "team": "VfL Wolfsburg",
+            "team_id": "Q101859"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Grafite",
+          "source": "https://www.bundesliga.com/de/bundesliga/news/vfl-wolfsburg-abstieg-meisterschaft-37412",
+          "facts": {
+            "record_id": "extra-eae53d69178dbd12",
+            "team": "VfL Wolfsburg",
+            "team_id": "Q101859"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Ivan Perišić",
+          "source": "https://www.bundesliga.com/en/bundesliga/news/5-players-to-play-for-bayern-munich-and-inter-milan-perisic-klinsmann-21170",
+          "facts": {
+            "record_id": "extra-b0153a81c79432fd",
+            "team": "VfL Wolfsburg",
+            "team_id": "Q101859"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "source": "https://www.premierleague.com/en/news/4324097",
+          "facts": {
+            "record_id": "extra-60f4284372db52c6",
+            "team": "VfL Wolfsburg",
+            "team_id": "Q101859"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-0b3f08b0f28227ef": {
+      "prompt": "Name a book in this collection written by Dmitry Glukhovsky.",
+      "answers": [
+        {
+          "name": "Futu.re",
+          "source": "https://www.glukhovsky.com/books",
+          "facts": {
+            "record_id": "extra-876985369c5db9ab",
+            "author": "Dmitry Glukhovsky"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Text",
+          "source": "https://www.glukhovsky.com/books",
+          "facts": {
+            "record_id": "extra-5a191518cd104127",
+            "author": "Dmitry Glukhovsky"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-9c075613cf90b41c": {
+      "prompt": "Name a film in this collection featuring Adrienne Corri.",
+      "answers": [
+        {
+          "name": "Bunny Lake Is Missing",
+          "source": "https://en.wikipedia.org/wiki/Adrienne_Corri",
+          "facts": {
+            "record_id": "extra-cb5143c9b4245921",
+            "actors": "Adrienne Corri"
+          },
+          "aliases": []
+        },
+        {
+          "name": "The River",
+          "source": "https://en.wikipedia.org/wiki/Adrienne_Corri",
+          "facts": {
+            "record_id": "extra-bc1f2444bc8b2f5e",
+            "actors": "Adrienne Corri"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "basketball-team-1f2f16176f8e6096": {
+      "prompt": "Name one team listed for basketball player Shawn Marion in this collection.",
+      "answers": [
+        {
+          "name": "Cleveland Cavaliers",
+          "source": "https://www.nba.com/cavaliers/news/features/growingup-marion-141112",
+          "facts": {
+            "record_id": "Q311869",
+            "player": "Shawn Marion",
+            "team": "Cleveland Cavaliers",
+            "team_id": "extra-6d86bee288c4a27e"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-d0c594d545e676b2": {
+      "prompt": "Name a film in this collection featuring Rosario Dawson.",
+      "answers": [
+        {
+          "name": "Clerks II",
+          "source": "https://en.wikipedia.org/wiki/Clerks_II",
+          "facts": {
+            "record_id": "extra-0edda903db3de8c5",
+            "actors": "Rosario Dawson"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Clerks III",
+          "source": "https://clerks3.movie/",
+          "facts": {
+            "record_id": "extra-f20f72c7047bb512",
+            "actors": "Rosario Dawson"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Kids",
+          "source": "https://en.wikipedia.org/wiki/Rosario_Dawson",
+          "facts": {
+            "record_id": "extra-0b17cbfe757b25c2",
+            "actors": "Rosario Dawson"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Rent",
+          "source": "https://en.wikipedia.org/wiki/Rosario_Dawson",
+          "facts": {
+            "record_id": "extra-66f130e39273ba74",
+            "actors": "Rosario Dawson"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-eed8e54da6a9d332": {
+      "prompt": "Name a book in this collection set in Prince Edward Island.",
+      "answers": [
+        {
+          "name": "Anne of Avonlea",
+          "source": "https://www.penguinrandomhouse.com/books/530273/anne-of-green-gables-by-l-m-montgomery/",
+          "facts": {
+            "record_id": "extra-510a0165b2407282",
+            "settings": "Prince Edward Island"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Rilla of Ingleside",
+          "source": "https://www.thebooktrail.com/book-trails/rilla-of-ingleside-green-gables-8/",
+          "facts": {
+            "record_id": "extra-173c510bf6d135be",
+            "settings": "Prince Edward Island"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "american-football-group-079e6ee3ffa4c825": {
+      "prompt": "Name a american football player in this collection affiliated with San Francisco 49ers.",
+      "answers": [
+        {
+          "name": "Patrick Willis",
+          "source": "https://www.49ers.com/news/patrick-willis-named-to-pro-football-hall-of-fame-class-of-2024",
+          "facts": {
+            "record_id": "extra-36bba58994753816",
+            "team": "San Francisco 49ers",
+            "team_id": "Q337758"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Ronnie Lott",
+          "source": "https://www.49ers.com/news/won-monthly-magazine-may-2022",
+          "facts": {
+            "record_id": "extra-ff4d3dcfa5625ed2",
+            "team": "San Francisco 49ers",
+            "team_id": "Q337758"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-092789a1074f7c77": {
+      "prompt": "Name a book in this collection with an earliest listed publication year of 1964.",
+      "answers": [
+        {
+          "name": "Harriet the Spy",
+          "source": "https://en.wikipedia.org/wiki/Harriet_the_Spy",
+          "facts": {
+            "record_id": "extra-7c0005e54e94fc8d",
+            "year": 1964
+          },
+          "aliases": []
+        },
+        {
+          "name": "Herzog",
+          "source": "https://www.themorgan.org/printed-books/87666",
+          "facts": {
+            "record_id": "extra-776994d74e76f225",
+            "year": 1964
+          },
+          "aliases": []
+        },
+        {
+          "name": "You Only Live Twice",
+          "source": "https://ianfleming.com/book/you-only-live-twice/",
+          "facts": {
+            "record_id": "extra-cb2f0320b29dc2d4",
+            "year": 1964
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-fa4466fd4d812d0c": {
+      "prompt": "Name a film in this collection featuring Mickey Rourke.",
+      "answers": [
+        {
+          "name": "9½ Weeks",
+          "source": "https://en.wikipedia.org/wiki/9%C2%BD_Weeks",
+          "facts": {
+            "record_id": "extra-03a71a66fd081454",
+            "actors": "Mickey Rourke"
+          },
+          "aliases": [
+            "Nine 1/2 Weeks",
+            "9 1/2 Weeks",
+            "Nine and a Half Weeks"
+          ]
+        }
+      ]
+    },
+    "movies-group-63fff069a62833f2": {
+      "prompt": "Name a film in this collection featuring Hawthorne James.",
+      "answers": [
+        {
+          "name": "The Five Heartbeats",
+          "source": "https://en.wikipedia.org/wiki/Hawthorne_James",
+          "facts": {
+            "record_id": "extra-0212e9bd5923cb3a",
+            "actors": "Hawthorne James"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "history-group-62de153a783c7b05": {
+      "prompt": "Name an event in the history pack that began or took place in the 1810s.",
+      "answers": [
+        {
+          "name": "French invasion of Russia",
+          "source": "https://expositions.nlr.ru/ve/RA5851/to-be-napoleon-each-wishes",
+          "facts": {
+            "record_id": "extra-42b146d45ea8c667",
+            "start": "1812"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Peterloo Massacre",
+          "source": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/the-peterloo-massacre/",
+          "facts": {
+            "record_id": "extra-0bf88c1e7efff071",
+            "start": "1819"
+          },
+          "aliases": []
+        },
+        {
+          "name": "War of 1812",
+          "source": "https://history.state.gov/milestones/1801-1829/war-of-1812",
+          "facts": {
+            "record_id": "extra-3a279757d53a58dd",
+            "start": "1812"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "history-group-2f11a948f99db291": {
+      "prompt": "Name an event in the history pack that began or took place in the 1850s.",
+      "answers": [
+        {
+          "name": "Crimean War",
+          "source": "https://www.awm.gov.au/collection/CN500047",
+          "facts": {
+            "record_id": "extra-8fb993caed2b3afd",
+            "start": "1853"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Sepoy Rebellion",
+          "source": "https://www.awm.gov.au/collection/CN500048",
+          "facts": {
+            "record_id": "extra-6fac6132e40a6bfe",
+            "start": "1857"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "basketball-team-54c2ad3ba7bd3ad9": {
+      "prompt": "Name one team listed for basketball player Emeka Okafor in this collection.",
+      "answers": [
+        {
+          "name": "Charlotte Bobcats",
+          "source": "https://www.landofbasketball.com/nba_players/emeka_okafor.htm",
+          "facts": {
+            "record_id": "Q316258",
+            "player": "Emeka Okafor",
+            "team": "Charlotte Bobcats",
+            "team_id": "extra-94b22e9158def800"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "american-football-team-64baea7291cedcf9": {
+      "prompt": "Name one team listed for american football player Andy Dalton in this collection.",
+      "answers": [
+        {
+          "name": "Dallas Cowboys",
+          "source": "https://www.dallascowboys.com/news/game-recap-big-plays-lead-to-37-17-win",
+          "facts": {
+            "record_id": "Q129605",
+            "player": "Andy Dalton",
+            "team": "Dallas Cowboys",
+            "team_id": "extra-7fc9b273ce830fec"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "basketball-team-5167d3054311aa39": {
+      "prompt": "Name one team listed for basketball player Bob McAdoo in this collection.",
+      "answers": [
+        {
+          "name": "Buffalo Braves",
+          "source": "https://www.nba.com/clippers/history/player-file-mcadoo_1.html",
+          "facts": {
+            "record_id": "Q553232",
+            "player": "Bob McAdoo",
+            "team": "Buffalo Braves",
+            "team_id": "extra-d4e6276424789690"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "basketball-group-8c2b3a571461df80": {
+      "prompt": "Name a basketball player in this collection affiliated with Brooklyn Nets.",
+      "answers": [
+        {
+          "name": "Kyrie Irving",
+          "source": "https://www.nba.com/nets/news/2019/07/07/brooklyn-nets-sign-six-time-all-star-and-nba-champion-kyrie-irving",
+          "facts": {
+            "record_id": "extra-6dd5e9b9963ec365",
+            "team": "Brooklyn Nets",
+            "team_id": "Q572134"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "history-group-10919691044d89be": {
+      "prompt": "Name an event in the history pack that began or took place in the 1860s.",
+      "answers": [
+        {
+          "name": "American Civil War",
+          "source": "https://guides.loc.gov/chronicling-america-fort-sumter",
+          "facts": {
+            "record_id": "extra-9abffd9a215c0e4a",
+            "start": "1861"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Meiji Restoration",
+          "source": "https://origins.osu.edu/read/japans-meiji-restoration?language_content_entity=en",
+          "facts": {
+            "record_id": "extra-4426f5a3e2d85e63",
+            "start": "1868"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-c754d21acc5e4c87": {
+      "prompt": "Name a film in this collection featuring Aldo Sambrell.",
+      "answers": [
+        {
+          "name": "The Good, the Bad and the Ugly",
+          "source": "https://www.archiviodelcinemaitaliano.it/risultati/scheda?codice=AG1833",
+          "facts": {
+            "record_id": "extra-3c3cb67612fc3e6d",
+            "actors": "Aldo Sambrell"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "american-football-team-0fc1b01bd6dab4e4": {
+      "prompt": "Name one team listed for american football player Malcolm Butler in this collection.",
+      "answers": [
+        {
+          "name": "New England Patriots",
+          "source": "https://www.patriots.com/news/patriots-sign-cb-malcolm-butler",
+          "facts": {
+            "record_id": "Q17811505",
+            "player": "Malcolm Butler",
+            "team": "New England Patriots",
+            "team_id": "extra-c31a48dda27a55ff"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Tennessee Titans",
+          "source": "https://www.patriots.com/news/patriots-sign-cb-malcolm-butler",
+          "facts": {
+            "record_id": "Q17811505",
+            "player": "Malcolm Butler",
+            "team": "Tennessee Titans",
+            "team_id": "extra-304e32d905429041"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "american-football-team-a445b37f3a1d4f48": {
+      "prompt": "Name one team listed for american football player Fred Williamson in this collection.",
+      "answers": [
+        {
+          "name": "Kansas City Chiefs",
+          "source": "https://www.nfl.com/players/fred-williamson/stats/career",
+          "facts": {
+            "record_id": "Q1452569",
+            "player": "Fred Williamson",
+            "team": "Kansas City Chiefs",
+            "team_id": "extra-f99d935a7cae5816"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Oakland Raiders",
+          "source": "https://www.nfl.com/players/fred-williamson/stats/career",
+          "facts": {
+            "record_id": "Q1452569",
+            "player": "Fred Williamson",
+            "team": "Oakland Raiders",
+            "team_id": "extra-74e8a2a3e82c37ca"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "history-group-52b408cba39597b7": {
+      "prompt": "Name an event in the history pack that began or took place in the 1770s.",
+      "answers": [
+        {
+          "name": "Boston Tea Party",
+          "source": "https://www.nps.gov/places/old-south-meeting-house.htm",
+          "facts": {
+            "record_id": "extra-13f07e126ac82ad2",
+            "start": "1773"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "baseball-group-7780ea2741b31658": {
+      "prompt": "Name a baseball player in this collection affiliated with Houston Astros.",
+      "answers": [
+        {
+          "name": "Jeff Bagwell",
+          "source": "https://baseballhall.org/hall-of-famers/bagwell-jeff",
+          "facts": {
+            "record_id": "extra-78f13a40b22fdf38",
+            "team": "Houston Astros",
+            "team_id": "Q848117"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-5b6fe956524987c4": {
+      "prompt": "Name a film in this collection featuring Ben Barnes.",
+      "answers": [
+        {
+          "name": "Dorian Gray",
+          "source": "https://www.bfi.org.uk/film/a7d41277-bd02-5df1-868e-615ac013004c/dorian-gray",
+          "facts": {
+            "record_id": "extra-855bf2d3b4ed737c",
+            "actors": "Ben Barnes"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-8bf282db0fc3d952": {
+      "prompt": "Name a film in this collection featuring Angourie Rice.",
+      "answers": [
+        {
+          "name": "The Nice Guys",
+          "source": "https://www.networkisa.org/screenwriting-podcasts/view/7085",
+          "facts": {
+            "record_id": "extra-900f1f84f083b09a",
+            "actors": "Angourie Rice"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-c44380957300110f": {
+      "prompt": "Name a book in this collection with an earliest listed publication year of 1942.",
+      "answers": [
+        {
+          "name": "The Myth of Sisyphus",
+          "source": "https://www.sparknotes.com/philosophy/sisyphus/",
+          "facts": {
+            "record_id": "extra-9bfc581c5f47792f",
+            "year": 1942
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "baseball-group-e908ad6c04845d79": {
+      "prompt": "Name a baseball player in this collection affiliated with Athletics.",
+      "answers": [
+        {
+          "name": "Catfish Hunter",
+          "source": "https://baseballhall.org/discover/inside-pitch/catfish-hunter-signs-with-yankees",
+          "facts": {
+            "record_id": "extra-456e7da850669adf",
+            "team": "Athletics",
+            "team_id": "Q504339"
+          },
+          "aliases": []
+        },
+        {
+          "name": "Reggie Jackson",
+          "source": "https://baseballhall.org/discover/inside-pitch/catfish-hunter-signs-with-yankees",
+          "facts": {
+            "record_id": "extra-30789f8b04d4e69d",
+            "team": "Athletics",
+            "team_id": "Q504339"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "movies-group-f17d01785520d3bc": {
+      "prompt": "Name a film in this collection featuring Lawrence Dobkin.",
+      "answers": [
+        {
+          "name": "Sweet Smell of Success",
+          "source": "https://www.criterion.com/films/27542",
+          "facts": {
+            "record_id": "extra-50943eadceb10693",
+            "actors": "Lawrence Dobkin"
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "american-football-group-8ef3344cee68ad23": {
+      "prompt": "Name a american football player in this collection affiliated with Ole Miss Rebels football.",
+      "answers": [
+        {
+          "name": "Patrick Willis",
+          "source": "https://olemisssports.com/news/2024/2/8/patrick-willis-inducted-into-pro-football-hall-of-fame-class-of-2024",
+          "facts": {
+            "record_id": "extra-36bba58994753816",
+            "team": "Ole Miss Rebels football",
+            "team_id": "Q7085897"
+          },
+          "aliases": []
+        }
+      ]
+    }
+  }
+}

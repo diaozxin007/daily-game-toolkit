@@ -1,0 +1,723 @@
+{
+  "dataset": "history",
+  "version": "0.3",
+  "scope": "Selected modern historical events, 1683–1896",
+  "records": [
+    {
+      "id": "Q200855",
+      "name": "Battle of Vienna",
+      "category": "battle",
+      "year": 1683,
+      "start": "1683-09-12",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q200855",
+      "revision": 2586346305,
+      "extra": {
+        "place": "Vienna",
+        "region": "Europe",
+        "theme": "1683 relief of Vienna",
+        "century": 17
+      },
+      "relations": []
+    },
+    {
+      "id": "Q203233",
+      "name": "Battle of Plassey",
+      "category": "battle",
+      "year": 1757,
+      "start": "1757-06-23",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q203233",
+      "revision": 2588809413,
+      "extra": {
+        "place": "Plassey",
+        "region": "Asia",
+        "theme": "Seven Years' War",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q162296",
+          "name": "Robert Clive",
+          "property": "P607"
+        }
+      ]
+    },
+    {
+      "id": "Q171416",
+      "name": "Battle of Trafalgar",
+      "category": "battle",
+      "year": 1805,
+      "start": "1805-10-21",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q171416",
+      "revision": 2586347571,
+      "extra": {
+        "place": "Cape Trafalgar",
+        "region": "Europe",
+        "theme": "Napoleonic Wars",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q83235",
+          "name": "Horatio Nelson",
+          "property": "P607"
+        }
+      ]
+    },
+    {
+      "id": "Q134114",
+      "name": "Battle of Austerlitz",
+      "category": "battle",
+      "year": 1805,
+      "start": "1805-12-02",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q134114",
+      "revision": 2588754745,
+      "extra": {
+        "place": "Austerlitz",
+        "region": "Europe",
+        "theme": "Napoleonic Wars",
+        "century": 19
+      },
+      "relations": []
+    },
+    {
+      "id": "Q48314",
+      "name": "Battle of Waterloo",
+      "category": "battle",
+      "year": 1815,
+      "start": "1815-06-18",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q48314",
+      "revision": 2588348454,
+      "extra": {
+        "place": "Waterloo",
+        "region": "Europe",
+        "theme": "Napoleonic Wars",
+        "century": 19
+      },
+      "relations": []
+    },
+    {
+      "id": "Q1150410",
+      "name": "Battle of Boyacá",
+      "category": "battle",
+      "year": 1819,
+      "start": "1819-08-07",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q1150410",
+      "revision": 2586341686,
+      "extra": {
+        "place": "Boyacá",
+        "region": "South America",
+        "theme": "Spanish American independence",
+        "century": 19
+      },
+      "relations": []
+    },
+    {
+      "id": "Q388210",
+      "name": "Battle of Carabobo",
+      "category": "battle",
+      "year": 1821,
+      "start": "1821-06-24",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q388210",
+      "revision": 2586338811,
+      "extra": {
+        "place": "Carabobo",
+        "region": "South America",
+        "theme": "Spanish American independence",
+        "century": 19
+      },
+      "relations": []
+    },
+    {
+      "id": "Q934157",
+      "name": "Battle of Ayacucho",
+      "category": "battle",
+      "year": 1824,
+      "start": "1824-12-09",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q934157",
+      "revision": 2586340927,
+      "extra": {
+        "place": "Ayacucho",
+        "region": "South America",
+        "theme": "Spanish American independence",
+        "century": 19
+      },
+      "relations": []
+    },
+    {
+      "id": "Q1061228",
+      "name": "Battle of Puebla",
+      "category": "battle",
+      "year": 1862,
+      "start": "1862-05-05",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q1061228",
+      "revision": 2586332828,
+      "extra": {
+        "place": "Puebla",
+        "region": "North America",
+        "theme": "French intervention in Mexico",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q558759",
+          "name": "Ignacio Zaragoza",
+          "property": "P607"
+        }
+      ]
+    },
+    {
+      "id": "Q33132",
+      "name": "Battle of Gettysburg",
+      "category": "battle",
+      "year": 1863,
+      "start": "1863-07-01",
+      "end": "1863-07-03",
+      "source": "https://www.wikidata.org/wiki/Q33132",
+      "revision": 2586351187,
+      "extra": {
+        "place": "Gettysburg",
+        "region": "North America",
+        "theme": "American Civil War",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q297121",
+          "name": "George Meade",
+          "property": "P607"
+        }
+      ]
+    },
+    {
+      "id": "Q302519",
+      "name": "Battle of Adwa",
+      "category": "battle",
+      "year": 1896,
+      "start": "1896-03-01",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q302519",
+      "revision": 2586346559,
+      "extra": {
+        "place": "Adwa",
+        "region": "Africa",
+        "theme": "First Italo-Ethiopian War",
+        "century": 19
+      },
+      "relations": []
+    },
+    {
+      "id": "Q40949",
+      "name": "American Revolutionary War",
+      "category": "revolution",
+      "year": 1775,
+      "start": "1775-04-19",
+      "end": "1783-09-03",
+      "source": "https://www.wikidata.org/wiki/Q40949",
+      "revision": 2588711952,
+      "extra": {
+        "place": "Thirteen Colonies",
+        "region": "North America",
+        "theme": "American independence",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q23",
+          "name": "George Washington",
+          "property": "P607"
+        }
+      ]
+    },
+    {
+      "id": "Q6534",
+      "name": "French Revolution",
+      "category": "revolution",
+      "year": 1789,
+      "start": "1789",
+      "end": "1799",
+      "source": "https://www.wikidata.org/wiki/Q6534",
+      "revision": 2588334067,
+      "extra": {
+        "place": "France",
+        "region": "Europe",
+        "theme": "French Revolution",
+        "century": 18
+      },
+      "relations": []
+    },
+    {
+      "id": "Q689128",
+      "name": "Haitian Revolution",
+      "category": "revolution",
+      "year": 1791,
+      "start": "1791",
+      "end": "1804",
+      "source": "https://www.wikidata.org/wiki/Q689128",
+      "revision": 2589895805,
+      "extra": {
+        "place": "Saint-Domingue",
+        "region": "North America",
+        "theme": "Haitian independence",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q212068",
+          "name": "Jean-Jacques Dessalines",
+          "property": "P607"
+        }
+      ]
+    },
+    {
+      "id": "Q46362",
+      "name": "Congress of Vienna",
+      "category": "diplomacy",
+      "year": 1814,
+      "start": "1814",
+      "end": "1815",
+      "source": "https://www.wikidata.org/wiki/Q46362",
+      "revision": 2588720118,
+      "extra": {
+        "place": "Vienna",
+        "region": "Europe",
+        "theme": "Napoleonic Wars",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q45662",
+          "name": "Klemens von Metternich",
+          "property": "P710"
+        }
+      ]
+    },
+    {
+      "id": "Q238262",
+      "name": "Treaty of Nanjing",
+      "category": "diplomacy",
+      "year": 1842,
+      "start": "1842-08-29",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q238262",
+      "revision": 2588832644,
+      "extra": {
+        "place": "Nanjing",
+        "region": "Asia",
+        "theme": "First Opium War",
+        "century": 19
+      },
+      "relations": []
+    },
+    {
+      "id": "Q269655",
+      "name": "Treaty of Shimonoseki",
+      "category": "diplomacy",
+      "year": 1895,
+      "start": "1895-04-17",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q269655",
+      "revision": 2588839694,
+      "extra": {
+        "place": "Shimonoseki",
+        "region": "Asia",
+        "theme": "First Sino-Japanese War",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q378517",
+          "name": "Li Hongzhang",
+          "property": "P1891"
+        },
+        {
+          "id": "Q6130429",
+          "name": "Li Jingfang",
+          "property": "P1891"
+        }
+      ]
+    },
+    {
+      "id": "Q2736155",
+      "name": "Seneca Falls Convention",
+      "category": "civil rights",
+      "year": 1848,
+      "start": "1848-07-19",
+      "end": "1848-07-20",
+      "source": "https://www.wikidata.org/wiki/Q2736155",
+      "revision": 2514705631,
+      "extra": {
+        "place": "Seneca Falls",
+        "region": "North America",
+        "theme": "Women's rights",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q215562",
+          "name": "Frederick Douglass",
+          "property": "P710"
+        }
+      ]
+    },
+    {
+      "id": "Q391358",
+      "name": "final Emancipation Proclamation",
+      "category": "civil rights",
+      "year": 1863,
+      "start": "1863-01-01",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q391358",
+      "revision": 2588876303,
+      "extra": {
+        "place": "Washington, D.C.",
+        "region": "North America",
+        "theme": "American Civil War",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q91",
+          "name": "Abraham Lincoln",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q214524",
+      "name": "Gettysburg Address",
+      "category": "speech",
+      "year": 1863,
+      "start": "1863-11-19",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q214524",
+      "revision": 2588819324,
+      "extra": {
+        "place": "Gettysburg",
+        "region": "North America",
+        "theme": "American Civil War",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q91",
+          "name": "Abraham Lincoln",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q127912",
+      "name": "adoption of the United States Declaration of Independence",
+      "category": "independence",
+      "year": 1776,
+      "start": "1776-07-04",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q127912",
+      "revision": 2555914801,
+      "extra": {
+        "place": "Philadelphia",
+        "region": "North America",
+        "theme": "American independence",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q11812",
+          "name": "Thomas Jefferson",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q205921",
+      "name": "first publication of Principia Mathematica (natural philosophy)",
+      "category": "publication",
+      "year": 1687,
+      "start": "1687",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q205921",
+      "revision": 2557059473,
+      "extra": {
+        "place": "London",
+        "region": "Europe",
+        "theme": "Science",
+        "century": 17
+      },
+      "relations": [
+        {
+          "id": "Q935",
+          "name": "Isaac Newton",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q190126",
+      "name": "first publication of The Social Contract",
+      "category": "publication",
+      "year": 1762,
+      "start": "1762",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q190126",
+      "revision": 2581539776,
+      "extra": {
+        "place": "Amsterdam",
+        "region": "Europe",
+        "theme": "Political thought",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q6527",
+          "name": "Jean-Jacques Rousseau",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q233562",
+      "name": "first publication of The Wealth of Nations",
+      "category": "publication",
+      "year": 1776,
+      "start": "1776",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q233562",
+      "revision": 2588830229,
+      "extra": {
+        "place": "London",
+        "region": "Europe",
+        "theme": "Economics",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q9381",
+          "name": "Adam Smith",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q843940",
+      "name": "first publication of Common Sense",
+      "category": "publication",
+      "year": 1776,
+      "start": "1776",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q843940",
+      "revision": 2536866817,
+      "extra": {
+        "place": "Philadelphia",
+        "region": "North America",
+        "theme": "American independence",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q126462",
+          "name": "Thomas Paine",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q300646",
+      "name": "first publication of A Vindication of the Rights of Woman",
+      "category": "publication",
+      "year": 1792,
+      "start": "1792",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q300646",
+      "revision": 2581539722,
+      "extra": {
+        "place": "London",
+        "region": "Europe",
+        "theme": "Women's rights",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q101638",
+          "name": "Mary Wollstonecraft",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q40591",
+      "name": "first publication of The Communist Manifesto",
+      "category": "publication",
+      "year": 1848,
+      "start": "1848",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q40591",
+      "revision": 2588345880,
+      "extra": {
+        "place": "London",
+        "region": "Europe",
+        "theme": "Political thought",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q9061",
+          "name": "Karl Marx",
+          "property": "P50"
+        },
+        {
+          "id": "Q34787",
+          "name": "Friedrich Engels",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q20124",
+      "name": "first publication of On the Origin of Species",
+      "category": "publication",
+      "year": 1859,
+      "start": "1859",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q20124",
+      "revision": 2584302397,
+      "extra": {
+        "place": "London",
+        "region": "Europe",
+        "theme": "Science",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q1035",
+          "name": "Charles Darwin",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q514727",
+      "name": "first publication of The Spirit of the Laws",
+      "category": "publication",
+      "year": 1748,
+      "start": "1748",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q514727",
+      "revision": 2589410294,
+      "extra": {
+        "place": "Europe",
+        "region": "Europe",
+        "theme": "Political thought",
+        "century": 18
+      },
+      "relations": [
+        {
+          "id": "Q15975",
+          "name": "Montesquieu",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q2222",
+      "name": "first publication of Uncle Tom's Cabin",
+      "category": "publication",
+      "year": 1852,
+      "start": "1852",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q2222",
+      "revision": 2589071714,
+      "extra": {
+        "place": "North America",
+        "region": "North America",
+        "theme": "Literature",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q102513",
+          "name": "Harriet Beecher Stowe",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q308918",
+      "name": "first publication of A Tale of Two Cities",
+      "category": "publication",
+      "year": 1859,
+      "start": "1859",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q308918",
+      "revision": 2588849965,
+      "extra": {
+        "place": "Europe",
+        "region": "Europe",
+        "theme": "Literature",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q5686",
+          "name": "Charles Dickens",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q326914",
+      "name": "first publication of The Adventures of Tom Sawyer",
+      "category": "publication",
+      "year": 1876,
+      "start": "1876",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q326914",
+      "revision": 2567263626,
+      "extra": {
+        "place": "Europe",
+        "region": "Europe",
+        "theme": "Literature",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q7245",
+          "name": "Mark Twain",
+          "property": "P50"
+        }
+      ]
+    },
+    {
+      "id": "Q180736",
+      "name": "first publication of Les Misérables",
+      "category": "publication",
+      "year": 1862,
+      "start": "1862",
+      "end": null,
+      "source": "https://www.wikidata.org/wiki/Q180736",
+      "revision": 2588531874,
+      "extra": {
+        "place": "Europe",
+        "region": "Europe",
+        "theme": "Literature",
+        "century": 19
+      },
+      "relations": [
+        {
+          "id": "Q535",
+          "name": "Victor Hugo",
+          "property": "P50"
+        }
+      ]
+    }
+  ],
+  "relations_checked": "2026-12-28"
+}

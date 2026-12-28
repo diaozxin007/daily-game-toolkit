@@ -1,0 +1,202 @@
+# Daily Game Toolkit（每日问答游戏开发工具包）
+
+[English](README.md) · **简体中文**
+
+用 [Daily List](https://dailylist.games/) 的 **AI Skill 和 TypeScript SDK** 做一款类似《Krillion》的每日问答游戏。每天所有玩家拿到相同的 7 道题，每题 25 秒，自由填写答案。答对得 10 分，越冷门的答案加分越多。
+
+> **说出一位出生于 1987 年的足球运动员。** 这道题收录了 23 位球员。答 Lionel Messi 得 10 分，答 Edinson Cavani 得 30 分。两人都答对了，差别来自他们在这道题里的[相对知名度](#rarity)。
+
+### 开发一款这样的游戏，要解决哪三个问题？
+
+| 开发问题 | 工具包提供什么 |
+|---|---|
+| 题目从哪里来？ | [8 个题包](#packs)共 17,234 道英文题，每个可接受答案都带来源。其中 6,661 道可直接用于稀有度计分玩法。 |
+| 玩家自由输入，怎样判对？ | [匹配器](#matching)先查名称和别名，再处理重音差异。可选的拼写建议由玩家确认。 |
+| 还没有玩家，怎么知道哪个答案更冷门？ | [计分器](#rarity)比较同一道题里各答案的 Wikimedia 站点链接数，给出 0–100 分奖励。 |
+
+你负责界面、进度保存和分享。SDK 负责按 UTC 日期选题、检查答题时限、匹配答案和累计得分。
+
+## 1. 快速开始
+
+> 运行 TypeScript 脚本需要 Node.js 22.18+ 或 24+。SDK 无第三方运行时依赖。
+
+**先离线试一题。** 如果已下载完整仓库，在根目录运行这条命令，输入 `Edinson Cavani`。终端会显示 `matched`、[球员来源](https://www.wikidata.org/wiki/Q167790) 和 `Rarity: 20`。下方 C 的完整计分示例会再加 10 分基础分。
+
+```sh
+node skills/daily-game-builder/scripts/cli.ts play bank/soccer.json soccer-group-5101aa10c1492b51
+```
+
+### A. 通过 AI Skill 辅助生成（推荐）
+
+在项目根目录安装 Skill。
+
+```sh
+npx skills add diaozxin007/daily-game-toolkit --skill daily-game-builder
+```
+
+只安装到 Codex 可追加 `-a codex`。安装后，把这段话发给 AI。
+
+> 用 daily-game-builder 下载 soccer 题包，做一款 Krillion 式足球问答游戏。每天按 UTC 固定 7 道不同的英文题，每题 25 秒。只选有多个正确答案且稀有度有差异的题。玩家自由输入，答对得基础分，再按稀有度加分。每题结束后展示得分和答案来源。
+
+### B. 手动下载题包与命令行试玩
+
+如果在 Codex 项目中安装了 Skill，可以用下面两条命令下载足球和图书题包，再离线试玩一道足球题。下载器会校验 SHA-256 和题目数，遇到内容不同的本地文件会停止。
+
+```sh
+node .agents/skills/daily-game-builder/scripts/cli.ts download soccer books
+node .agents/skills/daily-game-builder/scripts/cli.ts play bank/soccer.json
+```
+
+### C. 集成 TypeScript SDK
+
+将以下代码保存为完整仓库根目录的 `demo.mts`，执行 `node demo.mts`。示例固定使用“说出一位出生于 1987 年的足球运动员”这道题。
+
+```ts
+import { readFileSync } from 'node:fs'
+import { build, createDailyGame } from './skills/daily-game-builder/scripts/index.ts'
+
+const pack = build(JSON.parse(readFileSync('bank/soccer.json', 'utf8')))
+const demo = pack.filter(q => q.id === 'soccer-group-5101aa10c1492b51')
+const game = createDailyGame({ pack: demo, questions: 1, timeLimit: 25, typos: true })
+const current = game.currentQuestion()!
+console.log(current.question)
+console.log(game.submit(current.id, 'Edinson Cavani'))
+```
+
+预期返回 `matched` 和 30 分。要启用每日七题，将 `pack: demo` 改为 `pack`，并设置 `questions: 7`。线上游戏请在服务端保留答案并执行判题。
+
+<a id="packs"></a>
+
+## 2. 题库概览与构建流程
+
+### 题库覆盖范围
+
+| 题包 | 英文题目 | 答案关联 | 可算稀有度的题 | 冷门模式可用 |
+|---|---:|---:|---:| ---: |
+| [movies](bank/movies.json) | 6,794 | 112,400 | 3,738 | 3,737 |
+| [books](bank/books.json) | 3,553 | 9,478 | 505 | 505 |
+| [history](bank/history.json) | 62 | 90 | 0 | 0 |
+| [soccer](bank/soccer.json) | 2,090 | 8,778 | 840 | 840 |
+| [baseball](bank/baseball.json) | 1,518 | 3,877 | 423 | 419 |
+| [basketball](bank/basketball.json) | 1,655 | 5,309 | 564 | 564 |
+| [american-football](bank/american-football.json) | 1,311 | 2,620 | 350 | 345 |
+| [geography](bank/geography.json) | 251 | 2,506 | 251 | 251 |
+| 合计 | 17,234 | 145,058 | 6,671 | 6,661 |
+
+下列实体数量按核心样本统计。[补充书目、演员片目及球队履历](SOURCES.md#relationship-coverage)用于扩展可接受答案，其中部分作品只有关系记录。
+
+涵盖 193 个国家、33 条历史记录、1,520 部文学作品、1,522 部电影、1,434 位去重运动员和 63 场决赛。同一个答案在不同题目中分别计数。题干为英文，国家名支持多语言。少数实体可能因同名被排除。
+
+[数据来源与重建](SOURCES.md) · [地理署名与许可](datasets/geography/README.zh-CN.md) · [核验清单](manifest.json)
+
+### 怎样选模式？
+
+- **经典模式** `mode: "classic"` 可用全部 17,234 题，答对固定得 10 分。历史题包使用此模式。
+- **稀有度模式** `mode: "rare-answer"` 是默认玩法。全部 251 道地理题和四个体育题包里的 2,168 道题都能用。
+
+7,116 道多答案题中，445 道缺少一项或多项可比较的[可见度记录](SOURCES.md#visibility-snapshot)，剩下 6,671 道可以计分。其中 9 道球队题和 1 道电影题的所有答案奖励相同。换个答案也不会改变得分，所以默认选题会跳过这 10 道，留下 **6,661 道**。
+
+### 数据怎样收集和清洗？
+
+| 环节 | 实际做法 |
+|---|---|
+| 采集 | 图书、电影和体育使用 Wikidata 结构化记录快照。历史保留事件日期、人物关系和记录修订版本。地理整合 CLDR、GeoNames、世界银行等来源。 |
+| 清洗 | 用实体 ID 区分同名项。保留原始快照，构建时应用[已复核修订](datasets/reviewed.json)。别名限定在对应题目或题型内。 |
+| 出题 | 按属性或关系分组，每个答案保留证据。例如按出生年份筛选球员。补充一条球队履历只影响相关题目。 |
+| 校验 | `verify.py` 核对重建结果、来源字段和哈希值。`npm run parity` 单独对比 Python 与 TypeScript 的匹配状态、实体 ID 和稀有度。 |
+
+### 盲测中，有多少回答能直接匹配？
+
+第六轮盲测向 Gemini 和 DeepSeek 提供了 400 道英文题，未提供答案，关闭拼写建议。按非空回答逐条统计，同一题可以有多条回答。
+
+| 测试 | 命中数 | 匹配率 |
+|---|---:|---:|
+| 原题库直接匹配 | 1,002 / 1,251 | 80.1% |
+| 修订后用相同回答回放 | 1,067 / 1,251 | 85.3% |
+
+对单答案任务中未命中的 38 条逐条复核，19 条涉及候选覆盖，5 条涉及名称，9 条涉及答案粒度，2 条涉及题目范围，3 条疑似模型答错。只对这 38 条做了完整归因。回放多命中 65 条，不能据此推算新题命中率或事实准确率。
+
+[评测方法与错误分类](EVALUATION.md) · [贡献指南](CONTRIBUTING.md)
+
+## 3. 核心机制说明
+
+<a id="matching"></a>
+
+### 文本匹配规则 (`matchAnswer`)
+
+`matchAnswer()` 只遍历当前题目的名称和别名，按下表顺序匹配。每一层只要命中多个实体就停止并返回歧义。示例分别来自足球题和地理样题。
+
+| 玩家输入 | 处理 | 返回 |
+|---|---|---|
+| `  ＢＲＡＳＩＬ  ` | 统一全半角、大小写、空白与弯撇号，匹配登记别名 | `matched` → Brazil |
+| `Luis Suarez` | 精确匹配失败后去除拉丁重音 | `matched` → Luis Suárez |
+| `Brazli` | 开启 typos 后建议相邻换位，等玩家确认 | `suggestion` → Brazil |
+| 同一别名指向多个人 | 提示补全名称 | `ambiguous` |
+| 未找到候选 | 不加分，可留待复核 | `unknown` |
+
+容错要求双方至少 5 个字符，只允许一次插入、删除、替换或相邻换位，保护数字和独立罗马数字。只有唯一确认的命中才加分。建议和歧义不会重置倒计时。
+
+<a id="rarity"></a>
+
+### 稀有度计分公式
+
+新游戏没有玩家答题统计。内置题包用同一题中各候选实体的 Wikimedia 站点链接数作为知名度参考。链接越少，答案在这道题里越冷门。分数不代表作答概率，也不衡量题目难度。
+
+以上面的足球题为例，题包收录了 23 位出生于 1987 年的球员。以下展示其中 4 位，按全部 23 人排名。
+
+H 是可见度更高的答案数，T 是与当前答案并列的**其他**答案数，N 是全部正确答案数。恰好位于两个整数中间时取偶数。
+
+`rarity = round(100 × (H + 0.5 × T) / (N − 1))`
+
+| 球员 | 站点链接数 | 稀有度 | 加 10 分基础分后 |
+|---|---:|---:|---:|
+| Lionel Messi | 228 | 0 | 10 |
+| Luis Suárez | 113 | 5 | 15 |
+| Edinson Cavani | 86 | 20 | 30 |
+| Cesc Fàbregas | 86 | 20 | 30 |
+
+卡瓦尼前面有 4 人，另有 1 人与他并列。计算 `100 × (4 + 0.5 × 1) ÷ (23 − 1)` 得 20.45，取整为 20。
+
+实测 `visibility: 0` 属于最冷门的一档。字段缺失表示没有观测值。任一候选缺少数据或所有奖励同分时，冷门模式会跳过这道题。
+
+## 4. 架构与自定义扩展
+
+![从底层数据到开发者与玩家](docs/architecture.zh-CN.svg)
+
+可以直接下载现成题包，也可以用自己的数据生成题包。两条路径输出相同格式的 JSON，后面的判题和计分逻辑可以复用。
+
+| 模块 | 输入 | 输出 |
+|---|---|---|
+| [基础数据](datasets/) | 实体记录、别名、事实来源 | 带稳定 ID 的实体及其属性与关系 |
+| [题目生成](build.py) | 实体和各主题的出题规则 | 英文题干、可接受答案、别名和证据 |
+| [题包下载](skills/daily-game-builder/scripts/packs.ts) | 主题名和发布清单 | 经 SHA-256 和题目数校验的本地 JSON |
+| [加载与稀有度](skills/daily-game-builder/scripts/matching.ts) | JSON 题包和可选的可见度数据 | `build()` 校验题目 ID，数据齐全时计算同题各答案的相对稀有度 |
+| [每日选题](skills/daily-game-builder/scripts/daily.ts) | 固定版本题包和 UTC 日期 | `selectDailyQuestions()` 每天选出固定题组 |
+| [答案匹配](skills/daily-game-builder/scripts/matching.ts) | 当前题目和玩家输入 | `matchAnswer()` 返回命中、拼写建议、歧义或未知 |
+| [数据校验](verify.py)与[覆盖率评测](EVALUATION.md) | 生成的题包、源记录和另行采集的盲测答案 | 重建一致性检查结果和未命中分析报告 |
+
+SDK 在提交时检查是否超时并累计积分。游戏端负责显示倒计时、到时提交和保存进度。
+
+### 接入自定义题库
+
+复制 [example.json](skills/daily-game-builder/scripts/example.json)，为每道题定义稳定 ID、题目范围与答案集合。每条答案附上 ID、标准名、别名和信源。将数组传给 `build()`。如需稀有度计分，请为同题所有答案提供同一来源、同一时间窗口的 `visibility`。
+
+### 重建与测试
+
+维护者用 Python 3.10+ 生产数据并进行对照测试。TypeScript 运行时无第三方依赖。
+
+```sh
+npm ci
+npm test
+npm run parity
+python3 -B verify.py
+python3 -B -m unittest -v
+```
+
+## 5. 许可与署名
+
+代码和 AI Skill 使用 [MIT](LICENSE)。贡献者有权许可的原创题目和编排适用 [CC BY 4.0](LICENSE-DATA.md)。第三方数据遵循[各自条款](SOURCES.md)。公开分享受许可保护的内容时，请在游戏、关于或致谢页面、随附文档中注明来源。纯文本即可，无需反链。
+
+> Question data from dailylist.games
+
+请一并保留相关许可、版权声明和修改说明，详见[署名示例](ATTRIBUTION.md)。

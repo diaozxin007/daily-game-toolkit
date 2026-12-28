@@ -1,0 +1,221 @@
+{
+  "dataset": "basketball",
+  "version": "0.4",
+  "scope": "NBA Finals results and selected Wikidata player affiliations across competitions. No season statistics.",
+  "records": [
+    {
+      "id": "Q1320332",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q1320332",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1320332"
+      ],
+      "year": 2011,
+      "winner": "Dallas Mavericks",
+      "runner_up": "Miami Heat",
+      "winner_id": "Q132893",
+      "runner_up_id": "Q169138"
+    },
+    {
+      "id": "Q2628013",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q2628013",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2628013"
+      ],
+      "year": 2012,
+      "winner": "Miami Heat",
+      "runner_up": "Oklahoma City Thunder",
+      "winner_id": "Q169138",
+      "runner_up_id": "Q180950"
+    },
+    {
+      "id": "Q13405328",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q13405328",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q13405328"
+      ],
+      "year": 2013,
+      "winner": "Miami Heat",
+      "runner_up": "San Antonio Spurs",
+      "winner_id": "Q169138",
+      "runner_up_id": "Q159729"
+    },
+    {
+      "id": "Q16481622",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q16481622",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q16481622"
+      ],
+      "year": 2014,
+      "winner": "San Antonio Spurs",
+      "runner_up": "Miami Heat",
+      "winner_id": "Q159729",
+      "runner_up_id": "Q169138"
+    },
+    {
+      "id": "Q19877916",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q19877916",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q19877916"
+      ],
+      "year": 2015,
+      "winner": "Golden State Warriors",
+      "runner_up": "Cleveland Cavaliers",
+      "winner_id": "Q157376",
+      "runner_up_id": "Q162990"
+    },
+    {
+      "id": "Q24264147",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q24264147",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q24264147",
+        "https://www.wikidata.org/wiki/Q19862716"
+      ],
+      "year": 2016,
+      "winner": "Cleveland Cavaliers",
+      "runner_up": "Golden State Warriors",
+      "winner_id": "Q162990",
+      "runner_up_id": "Q157376"
+    },
+    {
+      "id": "Q29096468",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q29096468",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q29096468",
+        "https://www.wikidata.org/wiki/Q23939796"
+      ],
+      "year": 2017,
+      "winner": "Golden State Warriors",
+      "runner_up": "Cleveland Cavaliers",
+      "winner_id": "Q157376",
+      "runner_up_id": "Q162990"
+    },
+    {
+      "id": "Q54203445",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q54203445",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q54203445",
+        "https://www.wikidata.org/wiki/Q29098111"
+      ],
+      "year": 2018,
+      "winner": "Golden State Warriors",
+      "runner_up": "Cleveland Cavaliers",
+      "winner_id": "Q157376",
+      "runner_up_id": "Q162990"
+    },
+    {
+      "id": "Q63940565",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q63940565",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q63940565",
+        "https://www.wikidata.org/wiki/Q52702755"
+      ],
+      "year": 2019,
+      "winner": "Toronto Raptors",
+      "runner_up": "Golden State Warriors",
+      "winner_id": "Q132880",
+      "runner_up_id": "Q157376"
+    },
+    {
+      "id": "Q99624227",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q99624227",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q99624227"
+      ],
+      "year": 2020,
+      "winner": "Los Angeles Lakers",
+      "runner_up": "Miami Heat",
+      "winner_id": "Q121783",
+      "runner_up_id": "Q169138"
+    },
+    {
+      "id": "Q107377340",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q107377340",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q107377340"
+      ],
+      "year": 2021,
+      "winner": "Milwaukee Bucks",
+      "runner_up": "Phoenix Suns",
+      "winner_id": "Q169637",
+      "runner_up_id": "Q164177"
+    },
+    {
+      "id": "Q112083544",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q112083544",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q112083544"
+      ],
+      "year": 2022,
+      "winner": "Golden State Warriors",
+      "runner_up": "Boston Celtics",
+      "winner_id": "Q157376",
+      "runner_up_id": "Q131371"
+    },
+    {
+      "id": "Q118126592",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q118126592",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q118126592"
+      ],
+      "year": 2023,
+      "winner": "Denver Nuggets",
+      "runner_up": "Miami Heat",
+      "winner_id": "Q162954",
+      "runner_up_id": "Q169138"
+    },
+    {
+      "id": "Q126173660",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q126173660",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q126173660"
+      ],
+      "year": 2024,
+      "winner": "Boston Celtics",
+      "runner_up": "Dallas Mavericks",
+      "winner_id": "Q131371",
+      "runner_up_id": "Q132893"
+    },
+    {
+      "id": "Q134463405",
+      "name": "NBA Finals",
+      "category": "basketball",
+      "source": "https://www.wikidata.org/wiki/Q134463405",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q134463405"
+      ],
+      "year": 2025,
+      "winner": "Oklahoma City Thunder",
+      "runner_up": "Indiana Pacers",
+      "winner_id": "Q180950",
+      "runner_up_id": "Q170329"
+    }
+  ]
+}

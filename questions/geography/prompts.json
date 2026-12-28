@@ -1,0 +1,2389 @@
+[
+  {
+    "id": "geo-de68884d9f",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Central Asia”.",
+    "rule": {
+      "subregion": "Central Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d4ced9bbc8",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Eastern Asia”.",
+    "rule": {
+      "subregion": "Eastern Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d7d63b03d5",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Eastern Europe”.",
+    "rule": {
+      "subregion": "Eastern Europe"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c76bdf70b2",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Latin America and the Caribbean”.",
+    "rule": {
+      "subregion": "Latin America and the Caribbean"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-6151f1df1d",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Melanesia”.",
+    "rule": {
+      "subregion": "Melanesia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-00376b3f53",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Micronesia”.",
+    "rule": {
+      "subregion": "Micronesia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d85b7a4bc3",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Northern Africa”.",
+    "rule": {
+      "subregion": "Northern Africa"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-facdb609bc",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Northern Europe”.",
+    "rule": {
+      "subregion": "Northern Europe"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8ad2368f51",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Polynesia”.",
+    "rule": {
+      "subregion": "Polynesia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d5814a5116",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “South-eastern Asia”.",
+    "rule": {
+      "subregion": "South-eastern Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b5a237b602",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Southern Asia”.",
+    "rule": {
+      "subregion": "Southern Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4274651ce3",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Southern Europe”.",
+    "rule": {
+      "subregion": "Southern Europe"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-be776a4f48",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Sub-Saharan Africa”.",
+    "rule": {
+      "subregion": "Sub-Saharan Africa"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-505ac2fd18",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Western Asia”.",
+    "rule": {
+      "subregion": "Western Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-ceac95229f",
+    "topic": "subregion",
+    "question": "Name a country in the UN M49 subregion “Western Europe”.",
+    "rule": {
+      "subregion": "Western Europe"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-04df8cebd2",
+    "topic": "landlocked",
+    "question": "Name a landlocked country.",
+    "rule": {
+      "landlocked": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f35ffa8294",
+    "topic": "landlocked",
+    "question": "Name a non-landlocked country.",
+    "rule": {
+      "landlocked": false
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8d62297a1a",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with A.",
+    "rule": {
+      "initial": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-78260bfa4e",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in A.",
+    "rule": {
+      "ending": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-545504ab79",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with B.",
+    "rule": {
+      "initial": "B"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-00ef5999a1",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with C.",
+    "rule": {
+      "initial": "C"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-935cb92aec",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with D.",
+    "rule": {
+      "initial": "D"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-7743964145",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in D.",
+    "rule": {
+      "ending": "D"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1568fc3cd5",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with E.",
+    "rule": {
+      "initial": "E"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-7cccd318b2",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in E.",
+    "rule": {
+      "ending": "E"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e052f08162",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with F.",
+    "rule": {
+      "initial": "F"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-6c7f8ae0ff",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with G.",
+    "rule": {
+      "initial": "G"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c81948c863",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with H.",
+    "rule": {
+      "initial": "H"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4dce009a79",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with I.",
+    "rule": {
+      "initial": "I"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c615d44999",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in I.",
+    "rule": {
+      "ending": "I"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-23e1a7997d",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with J.",
+    "rule": {
+      "initial": "J"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-091e16d697",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with K.",
+    "rule": {
+      "initial": "K"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-386deffeb9",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with L.",
+    "rule": {
+      "initial": "L"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-23598c15ca",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in L.",
+    "rule": {
+      "ending": "L"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f5ea56b2fa",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with M.",
+    "rule": {
+      "initial": "M"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-90f89c7e6f",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in M.",
+    "rule": {
+      "ending": "M"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9dc51d7da9",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with N.",
+    "rule": {
+      "initial": "N"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-3ad65caa4d",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in N.",
+    "rule": {
+      "ending": "N"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1e16ebf724",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in O.",
+    "rule": {
+      "ending": "O"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f42066fee9",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with P.",
+    "rule": {
+      "initial": "P"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-3065611b7a",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with R.",
+    "rule": {
+      "initial": "R"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f47ef6b4d6",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in R.",
+    "rule": {
+      "ending": "R"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-28fd14db3b",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with S.",
+    "rule": {
+      "initial": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-cd5440b2f0",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in S.",
+    "rule": {
+      "ending": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-bf16b67da7",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with T.",
+    "rule": {
+      "initial": "T"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1c568e2156",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in T.",
+    "rule": {
+      "ending": "T"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1ae3842908",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with U.",
+    "rule": {
+      "initial": "U"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c27627a63f",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in U.",
+    "rule": {
+      "ending": "U"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-64e2b1c358",
+    "topic": "initial",
+    "question": "Name a country whose game-list name begins with V.",
+    "rule": {
+      "initial": "V"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a7d0ac3b1b",
+    "topic": "ending",
+    "question": "Name a country whose game-list name ends in Y.",
+    "rule": {
+      "ending": "Y"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-7785107283",
+    "topic": "length",
+    "question": "Name a country with exactly 4 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 4
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-7ff7640a72",
+    "topic": "length",
+    "question": "Name a country with exactly 5 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 5
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-3a29e8de53",
+    "topic": "length",
+    "question": "Name a country with exactly 6 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 6
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-3bd2757c46",
+    "topic": "length",
+    "question": "Name a country with exactly 7 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 7
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-292be94baf",
+    "topic": "length",
+    "question": "Name a country with exactly 8 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 8
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f1fc97405c",
+    "topic": "length",
+    "question": "Name a country with exactly 9 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 9
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-5bca33cf4e",
+    "topic": "length",
+    "question": "Name a country with exactly 10 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 10
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d10e466a49",
+    "topic": "length",
+    "question": "Name a country with exactly 11 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 11
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c2503bf990",
+    "topic": "length",
+    "question": "Name a country with exactly 12 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 12
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-887b538821",
+    "topic": "length",
+    "question": "Name a country with exactly 14 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 14
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a97f5242e6",
+    "topic": "length",
+    "question": "Name a country with exactly 17 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "length": 17
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f91f99a402",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “stan”.",
+    "rule": {
+      "suffix": "stan"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-606de90293",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “land”.",
+    "rule": {
+      "suffix": "land"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-3c3da2ca6d",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “ia”.",
+    "rule": {
+      "suffix": "ia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-7870082931",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “an”.",
+    "rule": {
+      "suffix": "an"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-98d829353d",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “na”.",
+    "rule": {
+      "suffix": "na"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-04158eddad",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “da”.",
+    "rule": {
+      "suffix": "da"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b4debd8ae3",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “lia”.",
+    "rule": {
+      "suffix": "lia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9f0fcfdb8b",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “ana”.",
+    "rule": {
+      "suffix": "ana"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-34fd0c1cc1",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “nia”.",
+    "rule": {
+      "suffix": "nia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-53a5d85e56",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “sia”.",
+    "rule": {
+      "suffix": "sia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4bb93422d1",
+    "topic": "suffix",
+    "question": "Name a country whose game-list name ends in “ica”.",
+    "rule": {
+      "suffix": "ica"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-0892ab753a",
+    "topic": "compound",
+    "question": "Name a country with a space in its game-list name.",
+    "rule": {
+      "has_space": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-592c41744e",
+    "topic": "region",
+    "question": "Name a country in Africa.",
+    "rule": {
+      "region": "Africa"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-623379bc47",
+    "topic": "landlocked",
+    "question": "Name a landlocked country in Africa.",
+    "rule": {
+      "region": "Africa",
+      "landlocked": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8e2e601a87",
+    "topic": "landlocked",
+    "question": "Name a non-landlocked country in Africa.",
+    "rule": {
+      "region": "Africa",
+      "landlocked": false
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e65a051310",
+    "topic": "ending",
+    "question": "Name a country in Africa whose game-list name ends in A.",
+    "rule": {
+      "region": "Africa",
+      "ending": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-618b7ba658",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with B.",
+    "rule": {
+      "region": "Africa",
+      "initial": "B"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b29c477183",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with C.",
+    "rule": {
+      "region": "Africa",
+      "initial": "C"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c5c25b9535",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with E.",
+    "rule": {
+      "region": "Africa",
+      "initial": "E"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-fc54e9e48b",
+    "topic": "ending",
+    "question": "Name a country in Africa whose game-list name ends in E.",
+    "rule": {
+      "region": "Africa",
+      "ending": "E"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-dc5340ce04",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with G.",
+    "rule": {
+      "region": "Africa",
+      "initial": "G"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e39a76a6e2",
+    "topic": "ending",
+    "question": "Name a country in Africa whose game-list name ends in I.",
+    "rule": {
+      "region": "Africa",
+      "ending": "I"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-49876a8aab",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with L.",
+    "rule": {
+      "region": "Africa",
+      "initial": "L"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a0999748b5",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with M.",
+    "rule": {
+      "region": "Africa",
+      "initial": "M"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-48665116b4",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with N.",
+    "rule": {
+      "region": "Africa",
+      "initial": "N"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f67c4364fa",
+    "topic": "ending",
+    "question": "Name a country in Africa whose game-list name ends in N.",
+    "rule": {
+      "region": "Africa",
+      "ending": "N"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9115672cc0",
+    "topic": "ending",
+    "question": "Name a country in Africa whose game-list name ends in O.",
+    "rule": {
+      "region": "Africa",
+      "ending": "O"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-abd19975c1",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with S.",
+    "rule": {
+      "region": "Africa",
+      "initial": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a6eb631ce1",
+    "topic": "ending",
+    "question": "Name a country in Africa whose game-list name ends in S.",
+    "rule": {
+      "region": "Africa",
+      "ending": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-14f0a4051c",
+    "topic": "initial",
+    "question": "Name a country in Africa whose game-list name begins with T.",
+    "rule": {
+      "region": "Africa",
+      "initial": "T"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-5ff3ea3df0",
+    "topic": "length",
+    "question": "Name a country in Africa with exactly 4 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Africa",
+      "length": 4
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-2f49c064c9",
+    "topic": "length",
+    "question": "Name a country in Africa with exactly 5 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Africa",
+      "length": 5
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4a2f4acc00",
+    "topic": "length",
+    "question": "Name a country in Africa with exactly 6 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Africa",
+      "length": 6
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e8c985e39e",
+    "topic": "length",
+    "question": "Name a country in Africa with exactly 7 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Africa",
+      "length": 7
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-6bc81fccf3",
+    "topic": "length",
+    "question": "Name a country in Africa with exactly 8 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Africa",
+      "length": 8
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-5cb89a163c",
+    "topic": "length",
+    "question": "Name a country in Africa with exactly 10 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Africa",
+      "length": 10
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-6a8d3c74e6",
+    "topic": "length",
+    "question": "Name a country in Africa with exactly 11 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Africa",
+      "length": 11
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-cf186c93c6",
+    "topic": "suffix",
+    "question": "Name a country in Africa whose game-list name ends in “ia”.",
+    "rule": {
+      "region": "Africa",
+      "suffix": "ia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8d58ebdb2b",
+    "topic": "compound",
+    "question": "Name a country in Africa with a space in its game-list name.",
+    "rule": {
+      "region": "Africa",
+      "has_space": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b4d29ff108",
+    "topic": "region",
+    "question": "Name a country in Asia.",
+    "rule": {
+      "region": "Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9522ff0e97",
+    "topic": "landlocked",
+    "question": "Name a landlocked country in Asia.",
+    "rule": {
+      "region": "Asia",
+      "landlocked": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-09303b5077",
+    "topic": "landlocked",
+    "question": "Name a non-landlocked country in Asia.",
+    "rule": {
+      "region": "Asia",
+      "landlocked": false
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-5c49703549",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with A.",
+    "rule": {
+      "region": "Asia",
+      "initial": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-357519d073",
+    "topic": "ending",
+    "question": "Name a country in Asia whose game-list name ends in A.",
+    "rule": {
+      "region": "Asia",
+      "ending": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-940ebe4840",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with B.",
+    "rule": {
+      "region": "Asia",
+      "initial": "B"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-7876ce8983",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with C.",
+    "rule": {
+      "region": "Asia",
+      "initial": "C"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b5c0b93ac9",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with I.",
+    "rule": {
+      "region": "Asia",
+      "initial": "I"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-55bab3c15e",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with K.",
+    "rule": {
+      "region": "Asia",
+      "initial": "K"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b4ae12e1b3",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with M.",
+    "rule": {
+      "region": "Asia",
+      "initial": "M"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b755a02311",
+    "topic": "ending",
+    "question": "Name a country in Asia whose game-list name ends in N.",
+    "rule": {
+      "region": "Asia",
+      "ending": "N"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-21e428ea11",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with S.",
+    "rule": {
+      "region": "Asia",
+      "initial": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-54b42aa85f",
+    "topic": "ending",
+    "question": "Name a country in Asia whose game-list name ends in S.",
+    "rule": {
+      "region": "Asia",
+      "ending": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-0922021c29",
+    "topic": "initial",
+    "question": "Name a country in Asia whose game-list name begins with T.",
+    "rule": {
+      "region": "Asia",
+      "initial": "T"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-666cf1cf4b",
+    "topic": "length",
+    "question": "Name a country in Asia with exactly 4 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Asia",
+      "length": 4
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d60b67a370",
+    "topic": "length",
+    "question": "Name a country in Asia with exactly 5 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Asia",
+      "length": 5
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-36c4887582",
+    "topic": "length",
+    "question": "Name a country in Asia with exactly 6 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Asia",
+      "length": 6
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-480d71ec01",
+    "topic": "length",
+    "question": "Name a country in Asia with exactly 7 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Asia",
+      "length": 7
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-034174f19e",
+    "topic": "length",
+    "question": "Name a country in Asia with exactly 8 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Asia",
+      "length": 8
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e6f144f641",
+    "topic": "length",
+    "question": "Name a country in Asia with exactly 10 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Asia",
+      "length": 10
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d63d3aae0a",
+    "topic": "length",
+    "question": "Name a country in Asia with exactly 11 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Asia",
+      "length": 11
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-214be3e3af",
+    "topic": "suffix",
+    "question": "Name a country in Asia whose game-list name ends in “ia”.",
+    "rule": {
+      "region": "Asia",
+      "suffix": "ia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9bbd41b153",
+    "topic": "suffix",
+    "question": "Name a country in Asia whose game-list name ends in “an”.",
+    "rule": {
+      "region": "Asia",
+      "suffix": "an"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4c177c1efb",
+    "topic": "compound",
+    "question": "Name a country in Asia with a space in its game-list name.",
+    "rule": {
+      "region": "Asia",
+      "has_space": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-79a3e55ea9",
+    "topic": "region",
+    "question": "Name a country in Europe.",
+    "rule": {
+      "region": "Europe"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1d669f2978",
+    "topic": "landlocked",
+    "question": "Name a landlocked country in Europe.",
+    "rule": {
+      "region": "Europe",
+      "landlocked": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-820f411d21",
+    "topic": "landlocked",
+    "question": "Name a non-landlocked country in Europe.",
+    "rule": {
+      "region": "Europe",
+      "landlocked": false
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-0a84db6b65",
+    "topic": "initial",
+    "question": "Name a country in Europe whose game-list name begins with A.",
+    "rule": {
+      "region": "Europe",
+      "initial": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-46397b1b55",
+    "topic": "ending",
+    "question": "Name a country in Europe whose game-list name ends in A.",
+    "rule": {
+      "region": "Europe",
+      "ending": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4525e56263",
+    "topic": "initial",
+    "question": "Name a country in Europe whose game-list name begins with B.",
+    "rule": {
+      "region": "Europe",
+      "initial": "B"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-2324ee8ca6",
+    "topic": "ending",
+    "question": "Name a country in Europe whose game-list name ends in D.",
+    "rule": {
+      "region": "Europe",
+      "ending": "D"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-50d5cdeb3f",
+    "topic": "ending",
+    "question": "Name a country in Europe whose game-list name ends in E.",
+    "rule": {
+      "region": "Europe",
+      "ending": "E"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-5004bf14e3",
+    "topic": "initial",
+    "question": "Name a country in Europe whose game-list name begins with I.",
+    "rule": {
+      "region": "Europe",
+      "initial": "I"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-665e3b8079",
+    "topic": "initial",
+    "question": "Name a country in Europe whose game-list name begins with L.",
+    "rule": {
+      "region": "Europe",
+      "initial": "L"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-3b7b25e084",
+    "topic": "initial",
+    "question": "Name a country in Europe whose game-list name begins with M.",
+    "rule": {
+      "region": "Europe",
+      "initial": "M"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8c18a92610",
+    "topic": "initial",
+    "question": "Name a country in Europe whose game-list name begins with N.",
+    "rule": {
+      "region": "Europe",
+      "initial": "N"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-26f009e88e",
+    "topic": "ending",
+    "question": "Name a country in Europe whose game-list name ends in N.",
+    "rule": {
+      "region": "Europe",
+      "ending": "N"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-6c8179bcf3",
+    "topic": "ending",
+    "question": "Name a country in Europe whose game-list name ends in O.",
+    "rule": {
+      "region": "Europe",
+      "ending": "O"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a05eb144f4",
+    "topic": "initial",
+    "question": "Name a country in Europe whose game-list name begins with S.",
+    "rule": {
+      "region": "Europe",
+      "initial": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-65763ba2c7",
+    "topic": "ending",
+    "question": "Name a country in Europe whose game-list name ends in Y.",
+    "rule": {
+      "region": "Europe",
+      "ending": "Y"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-916f3b49ae",
+    "topic": "length",
+    "question": "Name a country in Europe with exactly 5 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Europe",
+      "length": 5
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f28656efd6",
+    "topic": "length",
+    "question": "Name a country in Europe with exactly 6 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Europe",
+      "length": 6
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1e14c5c10c",
+    "topic": "length",
+    "question": "Name a country in Europe with exactly 7 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Europe",
+      "length": 7
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-debeb18305",
+    "topic": "length",
+    "question": "Name a country in Europe with exactly 8 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Europe",
+      "length": 8
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8f727ef2b5",
+    "topic": "suffix",
+    "question": "Name a country in Europe whose game-list name ends in “ia”.",
+    "rule": {
+      "region": "Europe",
+      "suffix": "ia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-701348cf12",
+    "topic": "suffix",
+    "question": "Name a country in Europe whose game-list name ends in “nia”.",
+    "rule": {
+      "region": "Europe",
+      "suffix": "nia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4eddf63037",
+    "topic": "compound",
+    "question": "Name a country in Europe with a space in its game-list name.",
+    "rule": {
+      "region": "Europe",
+      "has_space": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-91f24c8e1a",
+    "topic": "region",
+    "question": "Name a country in the Americas.",
+    "rule": {
+      "region": "Americas"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c548903a80",
+    "topic": "landlocked",
+    "question": "Name a non-landlocked country in the Americas.",
+    "rule": {
+      "region": "Americas",
+      "landlocked": false
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a66c299c3e",
+    "topic": "ending",
+    "question": "Name a country in the Americas whose game-list name ends in A.",
+    "rule": {
+      "region": "Americas",
+      "ending": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-283e12474d",
+    "topic": "initial",
+    "question": "Name a country in the Americas whose game-list name begins with B.",
+    "rule": {
+      "region": "Americas",
+      "initial": "B"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-2924a36253",
+    "topic": "initial",
+    "question": "Name a country in the Americas whose game-list name begins with C.",
+    "rule": {
+      "region": "Americas",
+      "initial": "C"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-40c00187f2",
+    "topic": "ending",
+    "question": "Name a country in the Americas whose game-list name ends in E.",
+    "rule": {
+      "region": "Americas",
+      "ending": "E"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-79a2d386f0",
+    "topic": "initial",
+    "question": "Name a country in the Americas whose game-list name begins with G.",
+    "rule": {
+      "region": "Americas",
+      "initial": "G"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8fbfb85047",
+    "topic": "initial",
+    "question": "Name a country in the Americas whose game-list name begins with P.",
+    "rule": {
+      "region": "Americas",
+      "initial": "P"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a171d5291b",
+    "topic": "initial",
+    "question": "Name a country in the Americas whose game-list name begins with S.",
+    "rule": {
+      "region": "Americas",
+      "initial": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-752ed51ccd",
+    "topic": "ending",
+    "question": "Name a country in the Americas whose game-list name ends in S.",
+    "rule": {
+      "region": "Americas",
+      "ending": "S"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8be7738115",
+    "topic": "length",
+    "question": "Name a country in the Americas with exactly 6 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Americas",
+      "length": 6
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d45c2cc470",
+    "topic": "length",
+    "question": "Name a country in the Americas with exactly 7 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Americas",
+      "length": 7
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4e556811fd",
+    "topic": "length",
+    "question": "Name a country in the Americas with exactly 8 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Americas",
+      "length": 8
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-207a82a482",
+    "topic": "length",
+    "question": "Name a country in the Americas with exactly 9 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Americas",
+      "length": 9
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1e4e2b782a",
+    "topic": "suffix",
+    "question": "Name a country in the Americas whose game-list name ends in “ia”.",
+    "rule": {
+      "region": "Americas",
+      "suffix": "ia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1cdb83a6f9",
+    "topic": "suffix",
+    "question": "Name a country in the Americas whose game-list name ends in “da”.",
+    "rule": {
+      "region": "Americas",
+      "suffix": "da"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-3b5388d439",
+    "topic": "suffix",
+    "question": "Name a country in the Americas whose game-list name ends in “ica”.",
+    "rule": {
+      "region": "Americas",
+      "suffix": "ica"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b4a46475e1",
+    "topic": "compound",
+    "question": "Name a country in the Americas with a space in its game-list name.",
+    "rule": {
+      "region": "Americas",
+      "has_space": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-69855604c2",
+    "topic": "region",
+    "question": "Name a country in Oceania.",
+    "rule": {
+      "region": "Oceania"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e2dfb971ce",
+    "topic": "ending",
+    "question": "Name a country in Oceania whose game-list name ends in A.",
+    "rule": {
+      "region": "Oceania",
+      "ending": "A"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-fb6479a329",
+    "topic": "ending",
+    "question": "Name a country in Oceania whose game-list name ends in U.",
+    "rule": {
+      "region": "Oceania",
+      "ending": "U"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-550aa2a9ab",
+    "topic": "length",
+    "question": "Name a country in Oceania with exactly 5 letters in its game-list name. Ignore spaces and punctuation.",
+    "rule": {
+      "region": "Oceania",
+      "length": 5
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b4e8513017",
+    "topic": "compound",
+    "question": "Name a country in Oceania with a space in its game-list name.",
+    "rule": {
+      "region": "Oceania",
+      "has_space": true
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4bd77ae95f",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Germany.",
+    "rule": {
+      "neighbor_of": "DEU"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-55e104e090",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Poland.",
+    "rule": {
+      "neighbor_of": "POL"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-29e245cc0c",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Austria.",
+    "rule": {
+      "neighbor_of": "AUT"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b5c63841ef",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Switzerland.",
+    "rule": {
+      "neighbor_of": "CHE"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f2e62872ef",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Belgium.",
+    "rule": {
+      "neighbor_of": "BEL"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-96cf40a1be",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Luxembourg.",
+    "rule": {
+      "neighbor_of": "LUX"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-07753adde9",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Czechia.",
+    "rule": {
+      "neighbor_of": "CZE"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-0b858b448c",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Brazil (including French Guiana).",
+    "rule": {
+      "neighbor_of": "BRA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-59f05ee0a3",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Argentina.",
+    "rule": {
+      "neighbor_of": "ARG"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9fafe439bf",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Chile.",
+    "rule": {
+      "neighbor_of": "CHL"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-61af7f1f76",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Peru.",
+    "rule": {
+      "neighbor_of": "PER"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-5e9a4a4f9f",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Bolivia.",
+    "rule": {
+      "neighbor_of": "BOL"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-94cb39d0b6",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Colombia.",
+    "rule": {
+      "neighbor_of": "COL"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-259328c3bc",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Mexico.",
+    "rule": {
+      "neighbor_of": "MEX"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b00a033104",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Kenya.",
+    "rule": {
+      "neighbor_of": "KEN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9e285e8cba",
+    "topic": "border",
+    "question": "Name a country sharing a land border with South Africa.",
+    "rule": {
+      "neighbor_of": "ZAF"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-bbe7f35d1e",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Thailand.",
+    "rule": {
+      "neighbor_of": "THA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-6cbf0a285f",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Laos.",
+    "rule": {
+      "neighbor_of": "LAO"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-438822f581",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Vietnam.",
+    "rule": {
+      "neighbor_of": "VNM"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-1d3eddfe4d",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Malaysia.",
+    "rule": {
+      "neighbor_of": "MYS"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d593b18053",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Indonesia.",
+    "rule": {
+      "neighbor_of": "IDN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-ed87e7442d",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Hungary.",
+    "rule": {
+      "neighbor_of": "HUN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-251e203d20",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Romania.",
+    "rule": {
+      "neighbor_of": "ROU"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9b3b43fafe",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Slovakia.",
+    "rule": {
+      "neighbor_of": "SVK"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e19ce35e8a",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Lithuania.",
+    "rule": {
+      "neighbor_of": "LTU"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-06849a75c6",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Latvia.",
+    "rule": {
+      "neighbor_of": "LVA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-83f6bd382e",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Botswana.",
+    "rule": {
+      "neighbor_of": "BWA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d12ed36b6c",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Zambia.",
+    "rule": {
+      "neighbor_of": "ZMB"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a94e61db52",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Tanzania.",
+    "rule": {
+      "neighbor_of": "TZA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a9f6e82ab8",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Paraguay.",
+    "rule": {
+      "neighbor_of": "PRY"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-8cbf7889a3",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Bulgaria.",
+    "rule": {
+      "neighbor_of": "BGR"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-af75f84fe4",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Greece.",
+    "rule": {
+      "neighbor_of": "GRC"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e66b6dca1f",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Belarus.",
+    "rule": {
+      "neighbor_of": "BLR"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-048075c230",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Slovenia.",
+    "rule": {
+      "neighbor_of": "SVN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-64d6ac086e",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Cambodia.",
+    "rule": {
+      "neighbor_of": "KHM"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-38490f7d73",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Uganda.",
+    "rule": {
+      "neighbor_of": "UGA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-83ec205a62",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Zimbabwe.",
+    "rule": {
+      "neighbor_of": "ZWE"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-940149da5f",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Namibia.",
+    "rule": {
+      "neighbor_of": "NAM"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-ba8ea8cc7c",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Rwanda.",
+    "rule": {
+      "neighbor_of": "RWA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-7aac798975",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Malawi.",
+    "rule": {
+      "neighbor_of": "MWI"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-378e59c34e",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Ethiopia.",
+    "rule": {
+      "neighbor_of": "ETH"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-5fb1feed29",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Senegal.",
+    "rule": {
+      "neighbor_of": "SEN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4643ae22d6",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Ghana.",
+    "rule": {
+      "neighbor_of": "GHA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-d6c3c5217e",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Nigeria.",
+    "rule": {
+      "neighbor_of": "NGA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-b8704e69a0",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Benin.",
+    "rule": {
+      "neighbor_of": "BEN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4d535a39e4",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Togo.",
+    "rule": {
+      "neighbor_of": "TGO"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-e7b347c2ca",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Guinea.",
+    "rule": {
+      "neighbor_of": "GIN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-98acac03e3",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Ivory Coast.",
+    "rule": {
+      "neighbor_of": "CIV"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-bdcc8be2c5",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Mali.",
+    "rule": {
+      "neighbor_of": "MLI"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-f2470a3ecc",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Burkina Faso.",
+    "rule": {
+      "neighbor_of": "BFA"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a774f81eeb",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Liberia.",
+    "rule": {
+      "neighbor_of": "LBR"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-9b4525bb63",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Cameroon.",
+    "rule": {
+      "neighbor_of": "CMR"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-96f9f0a180",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Gabon.",
+    "rule": {
+      "neighbor_of": "GAB"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-6a20364de8",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Guatemala.",
+    "rule": {
+      "neighbor_of": "GTM"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c5c82b43ab",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Honduras.",
+    "rule": {
+      "neighbor_of": "HND"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-86182e9223",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Venezuela.",
+    "rule": {
+      "neighbor_of": "VEN"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-a8b1149a6c",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Guyana.",
+    "rule": {
+      "neighbor_of": "GUY"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-971096f6fd",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Suriname.",
+    "rule": {
+      "neighbor_of": "SUR"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-c2e0af0c59",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Tajikistan.",
+    "rule": {
+      "neighbor_of": "TJK"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-42981d38a0",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Kyrgyzstan.",
+    "rule": {
+      "neighbor_of": "KGZ"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-2bf2fa7f85",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Kazakhstan.",
+    "rule": {
+      "neighbor_of": "KAZ"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-4c34b0c47f",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Uzbekistan.",
+    "rule": {
+      "neighbor_of": "UZB"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-2982023f3c",
+    "topic": "border",
+    "question": "Name a country sharing a land border with Turkmenistan.",
+    "rule": {
+      "neighbor_of": "TKM"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-africa-1-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Africa with fewer than 1 million people in 2025.",
+    "rule": {
+      "region": "Africa",
+      "landlocked": false,
+      "population_2025_below": 1000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-africa-10-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Africa with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Africa",
+      "landlocked": false,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-africa-10-1",
+    "topic": "population-region",
+    "question": "Name a landlocked country in Africa with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Africa",
+      "landlocked": true,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-africa-50-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Africa with fewer than 50 million people in 2025.",
+    "rule": {
+      "region": "Africa",
+      "landlocked": false,
+      "population_2025_below": 50000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-africa-50-1",
+    "topic": "population-region",
+    "question": "Name a landlocked country in Africa with fewer than 50 million people in 2025.",
+    "rule": {
+      "region": "Africa",
+      "landlocked": true,
+      "population_2025_below": 50000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-americas-1-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in the Americas with fewer than 1 million people in 2025.",
+    "rule": {
+      "region": "Americas",
+      "landlocked": false,
+      "population_2025_below": 1000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-americas-10-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in the Americas with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Americas",
+      "landlocked": false,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-americas-50-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in the Americas with fewer than 50 million people in 2025.",
+    "rule": {
+      "region": "Americas",
+      "landlocked": false,
+      "population_2025_below": 50000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-asia-10-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Asia with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Asia",
+      "landlocked": false,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-asia-10-1",
+    "topic": "population-region",
+    "question": "Name a landlocked country in Asia with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Asia",
+      "landlocked": true,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-asia-50-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Asia with fewer than 50 million people in 2025.",
+    "rule": {
+      "region": "Asia",
+      "landlocked": false,
+      "population_2025_below": 50000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-europe-1-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Europe with fewer than 1 million people in 2025.",
+    "rule": {
+      "region": "Europe",
+      "landlocked": false,
+      "population_2025_below": 1000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-europe-1-1",
+    "topic": "population-region",
+    "question": "Name a landlocked country in Europe with fewer than 1 million people in 2025.",
+    "rule": {
+      "region": "Europe",
+      "landlocked": true,
+      "population_2025_below": 1000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-europe-10-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Europe with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Europe",
+      "landlocked": false,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-europe-10-1",
+    "topic": "population-region",
+    "question": "Name a landlocked country in Europe with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Europe",
+      "landlocked": true,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-europe-50-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Europe with fewer than 50 million people in 2025.",
+    "rule": {
+      "region": "Europe",
+      "landlocked": false,
+      "population_2025_below": 50000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-oceania-1-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Oceania with fewer than 1 million people in 2025.",
+    "rule": {
+      "region": "Oceania",
+      "landlocked": false,
+      "population_2025_below": 1000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-pop-oceania-10-0",
+    "topic": "population-region",
+    "question": "Name a non-landlocked country in Oceania with fewer than 10 million people in 2025.",
+    "rule": {
+      "region": "Oceania",
+      "landlocked": false,
+      "population_2025_below": 10000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  }
+]
