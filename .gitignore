@@ -7,3 +7,4 @@ bank.json
 node_modules/
 dist/
 *.tgz
+!/datasets/geography/rebuild/source/flag-icons-7.5.0.tgz
