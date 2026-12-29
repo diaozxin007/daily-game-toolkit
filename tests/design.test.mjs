@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {planRounds,createDailyGame} from '../dist/index.js'
+import {planRounds,createDailyGame,matchAnswer} from '../dist/index.js'
 import {rounds,slots,probes,candidates} from '../examples/book-calendar.mjs'
 
 test('book calendar respects order, cooldown, overlap and replay',()=>{
@@ -25,9 +25,9 @@ test('book pilots retain source IDs, reject non-characters and keep the old base
  const {filmBooks,baseline,titleRules}=await import('../examples/book-calendar.mjs')
  const {matchAnswer}=await import('../dist/index.js')
  assert.equal(Object.keys(titleRules).length,30)
- assert.equal(filmBooks.size,242)
- assert.equal([...filmBooks.values()].flat().length,246)
- assert.equal(new Set([...filmBooks.values()].flat()).size,221)
+ assert.equal(filmBooks.size,235)
+ assert.equal([...filmBooks.values()].flat().length,237)
+ assert.equal(new Set([...filmBooks.values()].flat()).size,219)
  const all=rounds.flat()
  assert.equal(new Set(all.filter(q=>q.pattern==='reverse').map(q=>q.id)).size,26)
  for(const q of all.filter(q=>q.pattern==='title'))assert.ok(q.rule)
@@ -136,4 +136,28 @@ test('warmups, distinct mechanics and canonical title replay',async()=>{
   merged.add(a.name)
  }
  assert.deepEqual(merged,new Set(['Midnight Sun','Night Watch','The Years','The Spy','Tales of the Unexpected']))
+})
+
+test('reviewed book calendar preserves work and adaptation boundaries',()=>{
+ const accepts=(id,input)=>matchAnswer(candidates.find(q=>q.id===id),input).status==='matched'
+ for(const [id,words] of Object.entries({
+  'title-weapon':['Shōgun','Shogun'],
+  'title-number':['The Chimes (1905)','The Chimes (1913)'],
+  'title-unit-of-time':['Second Foundation'],
+  'title-word-for-a-group-of-people':['Twenty Thousand Leagues Under the Sea'],
+  'cast-Q43361':['Sirius Black','Charlie Weasley','Arthur Weasley','Narcissa Malfoy'],
+  'adapted-2000':['The Caves of Steel'],'adapted-1990':['The Godfather'],
+  'screen-multiple':['Jumanji','The Wonderful Wizard of Oz']
+ }))for(const input of words)assert.equal(accepts(id,input),false,input)
+ for(const [id,words] of Object.entries({
+  'cast-Q43361':['Quirinus Quirrell','Oliver Wood','Norbert','Fang','Fluffy','Dean Thomas','Seamus Finnigan','Lee Jordan','Firenze'],
+  'cast-Q182961':['Helen Burns','Mrs Fairfax'],
+  'cast-Q170583':['Kitty Bennet','Anne de Bourgh','Louisa Hurst'],
+  'cast-Q74287':['The Elvenking'],'adapted-2000':['I, Robot'],
+  'screen-multiple':['Planet of the Apes','The Godfather']
+ }))for(const input of words)assert.equal(accepts(id,input),true,input)
+ for(const q of candidates){
+  if(q.answers.some(a=>a.facts.mentions))assert.ok(q.answers.every(a=>a.facts.mentions?.count===a.visibility&&a.visibility>0))
+  assert.ok(q.answers.every(a=>!a.name.endsWith('...')||a.name==='And Another Thing...'))
+ }
 })

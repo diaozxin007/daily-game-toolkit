@@ -7,6 +7,8 @@
 
 ## Unreleased · Editorial calendars (repository examples only)
 
+- Review the 154-prompt book calendar. Add missing characters and title variants, filter edition dates and truncated titles, and check adaptations by work and film ID. For Jane Eyre, A Christmas Carol and The Wonderful Wizard of Oz, the example uses within-book name counts for the entire cast. See [source hashes and counts](examples/book-mentions.json). This does not change the SDK or downloadable packs.
+
 - Expand the experimental book calendar with English character variants, reviewed setting regions and additional literary titles. See [Gemini replay](docs/book-gemini-replay.md).
 - Improve English character recall, guard shared names and add ten literary works in the [fourth book calendar review](docs/book-review-4.md).
 - Try four offline sports rounds with [the preview generator](examples/sports-demo.mjs). Sports examples accept roster surnames and initials and group duplicate team names in initial-letter prompts.

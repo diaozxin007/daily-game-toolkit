@@ -1,3 +1,4 @@
+import {review} from './book-review.mjs'
 import {readFileSync} from 'node:fs'
 import {normalize,build,indexBooks,planRounds,matchAnswer,createDailyGame} from '../dist/index.js'
 import assert from 'node:assert/strict'
@@ -116,6 +117,16 @@ for(const [work,name,n,id,title,year,reference] of additions){
  if(!films[work].includes(id))films[work].push(id)
 }
 const editionNames={Q43361:["Harry Potter and the Sorcerer's Stone"],Q150827:['Frankenstein'],Q174596:['Moby Dick']}
+// Require a direct screen adaptation. A franchise sequel alone is insufficient.
+const indirect={
+ Q1262456:['Q21534241'],Q130295:['Q24797403'],Q2052363:['Q206124'],
+ Q2418926:['Q11220194','Q19938437','Q243983'],Q243556:['Q202326'],
+ Q2738156:['Q20762680','Q60501923'],Q482085:['Q200572']
+}
+for(const [work,ids] of Object.entries(indirect))
+ films[work]=films[work].filter(id=>!ids.includes(id))
+movies.set('Q59534',{id:'Q59534',name:'Planet of the Apes',year:1968,reference:'https://www.20thcenturystudios.com/movies/planet-of-the-apes-1968'})
+if(!films.Q2418926.includes('Q59534'))films.Q2418926.push('Q59534')
 export const filmBooks=new Map()
 for(const [work,ids] of Object.entries(films)){
  for(const id of ids){
@@ -134,7 +145,7 @@ for(const decade of [null,1990,2000,2010]){
    source:matches[0].reference??wiki(matches[0].id)+'#P144',sources:[w.source,...matches.map(m=>m.reference??wiki(m.id)+'#P144')],
    facts:{films:matches.map(({id,name,year})=>({id,name,year}))}})
  }
- add({id:'adapted-'+(decade??'any'),question:'Name a literary work that inspired a film'+(decade?' released in the '+decade+'s':'')+'.',answers},decade?'film decade':'adaptation',decade?'challenge':'open')
+ add({id:'adapted-'+(decade??'any'),question:'Name a literary work adapted into a film'+(decade?' released in the '+decade+'s':'')+'.',answers},decade?'film decade':'adaptation',decade?'challenge':'open')
 }
 // Preserve the original probe snapshot. Apply reviewed additions only to the pilot.
 for(const q of pool.filter(q=>q.id.startsWith('title-'))){
@@ -205,9 +216,9 @@ pool.find(q=>q.id==='title-landform').answers.push({
  sources:[hill.source,wiki('Q478538')],facts:{title:hill.name,word:'Down',landform:'Q478538'}
 })
 const adapted=pool.find(q=>q.id==='adapted-any')
-add({id:'screen-multiple',question:'Name a literary work that inspired at least two distinct films.',
+add({id:'screen-multiple',question:'Name a literary work adapted into at least two distinct films.',
  answers:adapted.answers.filter(a=>new Set(a.facts.films.map(f=>f.id)).size>=2)},'adaptation','open')
-add({id:'screen-early',question:'Name a literary work that inspired a film released before 1990.',
+add({id:'screen-early',question:'Name a literary work adapted into a film released before 1990.',
  answers:adapted.answers.flatMap(a=>{
   const films=a.facts.films.filter(f=>Number.isInteger(f.year)&&f.year<1990)
   return films.length?[{...a,source:movies.get(films[0].id).reference??wiki(films[0].id)+'#P144',facts:{films}}]:[]
@@ -332,6 +343,7 @@ for(const q of pool){
     facts:{record_id:w.id,settings:target,location}})
   }
  }
+ review(q,clues)
  for(const a of q.answers){
   const extra=workForms[a.id]
   if(extra)a.aliases=[...new Set([...a.aliases??[],...extra])]

@@ -1,0 +1,180 @@
+{
+  "cast-Q182961": {
+    "source": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+    "sha256": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631",
+    "mentions": {
+      "Mr. Rochester": [
+        "Rochester",
+        366
+      ],
+      "Mary Rivers": [
+        "Mary",
+        96
+      ],
+      "Diana Rivers": [
+        "Diana",
+        76
+      ],
+      "Jane Eyre": [
+        "Jane",
+        347
+      ],
+      "Bertha Mason": [
+        "Bertha",
+        7
+      ],
+      "St. John Rivers": [
+        "St\\. John",
+        131
+      ],
+      "Helen Burns": [
+        "Helen",
+        63
+      ],
+      "Mrs. Fairfax": [
+        "Fairfax",
+        137
+      ]
+    }
+  },
+  "cast-Q62879": {
+    "source": "https://www.gutenberg.org/cache/epub/46/pg46.txt",
+    "sha256": "8c36b93723d454982df045ec0efdf2664e5a48e6b5e2f670e883575f75ad0cc8",
+    "mentions": {
+      "Ghost of Christmas Yet to Come": [
+        "Ghost of Christmas Yet to Come",
+        2
+      ],
+      "Bob Cratchit": [
+        "Bob",
+        53
+      ],
+      "Ghost of Christmas Present": [
+        "Ghost of Christmas Present",
+        6
+      ],
+      "Tiny Tim": [
+        "Tiny Tim",
+        22
+      ],
+      "Mr. Fezziwig": [
+        "Fezziwig",
+        19
+      ],
+      "Ghost of Christmas Past": [
+        "Ghost of Christmas Past",
+        3
+      ],
+      "Ebenezer Scrooge": [
+        "Scrooge",
+        362
+      ],
+      "Jacob Marley": [
+        "Marley",
+        37
+      ],
+      "Fred": [
+        "Fred",
+        9
+      ],
+      "Belle": [
+        "Belle",
+        1
+      ],
+      "Mrs. Cratchit": [
+        "Mrs\\. Cratchit",
+        19
+      ],
+      "Martha Cratchit": [
+        "Martha",
+        10
+      ],
+      "Peter Cratchit": [
+        "Peter",
+        19
+      ],
+      "Fan": [
+        "Fan",
+        2
+      ]
+    }
+  },
+  "cast-Q130295": {
+    "source": "https://www.gutenberg.org/cache/epub/55/pg55.txt",
+    "sha256": "969bffab7740d4d8a0bac332d78bd0152ad4a40a2efc52f06c74a9bb6120be75",
+    "mentions": {
+      "The Tin Man": [
+        "Tin Woodman",
+        117
+      ],
+      "Glinda the Good Witch": [
+        "Glinda",
+        19
+      ],
+      "Toto": [
+        "Toto",
+        93
+      ],
+      "Wizard of Oz": [
+        "Wizard",
+        40
+      ],
+      "The Cowardly Lion": [
+        "Cowardly Lion",
+        22
+      ],
+      "Dorothy Gale": [
+        "Dorothy",
+        369
+      ],
+      "Good Witch of the North": [
+        "Witch of the North",
+        5
+      ],
+      "Wicked Witch of the West": [
+        "Wicked Witch of the West",
+        12
+      ],
+      "Scarecrow": [
+        "Scarecrow",
+        225
+      ],
+      "Munchkin": [
+        "Munchkin",
+        13
+      ],
+      "Winged monkeys": [
+        "Winged Monkeys",
+        30
+      ],
+      "Queen of the Field Mice": [
+        "Queen of the Field Mice",
+        2
+      ],
+      "Guardian of the Gates": [
+        "Guardian of the Gates",
+        12
+      ],
+      "Uncle Henry": [
+        "Uncle Henry",
+        13
+      ],
+      "Aunt Em": [
+        "Aunt Em",
+        24
+      ],
+      "Wicked Witch of the East": [
+        "Wicked Witch of the East",
+        8
+      ],
+      "Boq": [
+        "Boq",
+        5
+      ],
+      "King of the Winged Monkeys": [
+        "Monkey King",
+        4
+      ]
+    }
+  }
+}

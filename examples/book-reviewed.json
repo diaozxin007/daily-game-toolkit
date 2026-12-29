@@ -1,0 +1,394 @@
+{
+  "titles": {
+    "Q723020": [
+      31,
+      "11/22/63"
+    ],
+    "Q2295145": [
+      7,
+      "A Million Little Pieces"
+    ],
+    "Q17098771": [
+      5,
+      "A Thousand Acres"
+    ],
+    "Q622634": [
+      43,
+      "Five Weeks in a Balloon"
+    ],
+    "Q786405": [
+      16,
+      "The Five Love Languages"
+    ],
+    "Q1193379": [
+      30,
+      "The Five Orange Pips"
+    ],
+    "Q2481893": [
+      13,
+      "The Five People You Meet in Heaven"
+    ],
+    "Q11384755": [
+      8,
+      "The Four Agreements"
+    ],
+    "Q1815880": [
+      5,
+      "The Nine Tailors"
+    ],
+    "Q65073040": [
+      3,
+      "The Seven Deaths of Evelyn Hardcastle"
+    ],
+    "Q54488337": [
+      11,
+      "The Seven Husbands of Evelyn Hugo"
+    ],
+    "Q15052515": [
+      3,
+      "The Two Faces of January"
+    ],
+    "Q232042": [
+      53,
+      "The Two Gentlemen of Verona"
+    ],
+    "Q1756253": [
+      10,
+      "Berlin: The Downfall 1945"
+    ],
+    "Q128917": [
+      37,
+      "Goldilocks and the Three Bears"
+    ],
+    "Q17105817": [
+      12,
+      "The Sixth Extinction"
+    ],
+    "Q104871": [
+      83,
+      "A Midsummer Night's Dream"
+    ],
+    "Q10594892": [
+      12,
+      "The Night Circus"
+    ],
+    "Q618430": [
+      27,
+      "Long Day's Journey into Night"
+    ],
+    "Q18787787": [
+      2,
+      "Night Film"
+    ],
+    "Q99469828": [
+      8,
+      "The Evening and the Morning"
+    ],
+    "Q7754104": [
+      1,
+      "The Night She Disappeared"
+    ],
+    "Q38187": [
+      5,
+      "The Night Watch"
+    ],
+    "Q2717053": [
+      13,
+      "A Night to Remember"
+    ],
+    "Q22907050": [
+      3,
+      "Morning Star"
+    ],
+    "Q108907129": [
+      5,
+      "The Night Watchman"
+    ],
+    "Q7370629": [
+      7,
+      "The Night of the Hunter"
+    ],
+    "Q6012286": [
+      2,
+      "In the Heart of the Sea"
+    ],
+    "Q85806607": [
+      5,
+      "The Body Keeps the Score"
+    ],
+    "Q963466": [
+      15,
+      "The Body Snatchers"
+    ],
+    "Q741407": [
+      33,
+      "The Body in the Library"
+    ],
+    "Q17512402": [
+      4,
+      "The Bone Clocks"
+    ],
+    "Q1476619": [
+      11,
+      "Their Eyes Were Watching God"
+    ],
+    "Q7731352": [
+      1,
+      "The Ear, the Eye and the Arm"
+    ],
+    "Q8189271": [
+      8,
+      "The Face of Another"
+    ],
+    "Q7733044": [
+      1,
+      "The Face on the Milk Carton"
+    ],
+    "Q7738710": [
+      1,
+      "The Hand That First Held Mine"
+    ],
+    "Q2657392": [
+      11,
+      "The Hand of Oberon"
+    ],
+    "Q28312032": [
+      2,
+      "The Heart of What Was Lost"
+    ],
+    "Q7739201": [
+      9,
+      "The Heart of a Woman"
+    ],
+    "Q7748043": [
+      3,
+      "The London Eye Mystery"
+    ],
+    "Q3205731": [
+      4,
+      "The Skull Beneath the Skin"
+    ],
+    "Q14755067": [
+      5,
+      "The Bone Season"
+    ],
+    "Q116756083": [
+      3,
+      "The Heart Principle"
+    ],
+    "Q1215095": [
+      12,
+      "Eye of the Needle"
+    ],
+    "Q2518676": [
+      10,
+      "The Bone Collector"
+    ],
+    "Q3820015": [
+      4,
+      "The Man with the Golden Arm"
+    ],
+    "Q785580": [
+      30,
+      "The Nose"
+    ],
+    "Q7721585": [
+      1,
+      "The Castle in the Attic"
+    ],
+    "Q7721586": [
+      2,
+      "The Castle of Adventure"
+    ],
+    "Q7736704": [
+      9,
+      "The Glass Castle"
+    ],
+    "Q1169021": [
+      12,
+      "The Hotel New Hampshire"
+    ],
+    "Q7740560": [
+      1,
+      "The House at Riverton"
+    ],
+    "Q115683373": [
+      4,
+      "The House in the Cerulean Sea"
+    ],
+    "Q283247": [
+      3,
+      "The House of God"
+    ],
+    "Q6474536": [
+      12,
+      "The House of Mirth"
+    ],
+    "Q2614669": [
+      11,
+      "The House of Silk"
+    ],
+    "Q740473": [
+      9,
+      "The House on the Borderland"
+    ],
+    "Q110933581": [
+      2,
+      "The Library Book"
+    ],
+    "Q61747070": [
+      2,
+      "The Library at Mount Char"
+    ],
+    "Q473": [
+      25,
+      "The Library of Babel"
+    ],
+    "Q1195225": [
+      25,
+      "The Lighthouse at the End of the World"
+    ],
+    "Q106814534": [
+      17,
+      "The Midnight Library"
+    ],
+    "Q2700616": [
+      25,
+      "The Old Curiosity Shop"
+    ],
+    "Q578895": [
+      30,
+      "The Restaurant at the End of the Universe"
+    ],
+    "Q3821684": [
+      4,
+      "House of Sand and Fog"
+    ],
+    "Q687432": [
+      16,
+      "Little House on the Prairie"
+    ],
+    "Q85807008": [
+      5,
+      "The Dutch House"
+    ],
+    "Q1214391": [
+      21,
+      "The Body"
+    ],
+    "Q478016": [
+      44,
+      "To the Lighthouse"
+    ]
+  },
+  "cast": {
+    "Q1258661": [
+      31,
+      "Quirinus Quirrell"
+    ],
+    "Q3306068": [
+      21,
+      "Oliver Wood"
+    ],
+    "Q3226215": [
+      26,
+      "Dean Thomas"
+    ],
+    "Q3221958": [
+      27,
+      "Seamus Finnigan"
+    ],
+    "Q4199500": [
+      23,
+      "Lee Jordan"
+    ],
+    "Q6010324": [
+      7,
+      "Fluffy"
+    ],
+    "Q2344630": [
+      8,
+      "Norbert"
+    ],
+    "Q3296719": [
+      14,
+      "Firenze"
+    ],
+    "Q14906576": [
+      5,
+      "Fang"
+    ],
+    "Q3223764": [
+      30,
+      "Argus Filch"
+    ],
+    "Q1256952": [
+      32,
+      "Filius Flitwick"
+    ],
+    "Q10322901": [
+      10,
+      "Mrs. Norris"
+    ],
+    "Q1254860": [
+      32,
+      "Pomona Sprout"
+    ],
+    "Q2350043": [
+      21,
+      "Cuthbert Binns"
+    ],
+    "Q3257000": [
+      26,
+      "Lavender Brown"
+    ],
+    "Q5996771": [
+      7,
+      "Marcus Flint"
+    ],
+    "Q3221667": [
+      24,
+      "Parvati Patil"
+    ],
+    "Q5864615": [
+      11,
+      "The Fat Friar"
+    ],
+    "Q14905943": [
+      10,
+      "Fat Lady"
+    ]
+  },
+  "authors": {
+    "Roald Dahl": {
+      "Q1164830": [
+        19,
+        "Danny the Champion of the World"
+      ],
+      "Q1405786": [
+        10,
+        "Revolting Rhymes"
+      ],
+      "Q2504499": [
+        13,
+        "The Magic Finger"
+      ],
+      "Q3430921": [
+        6,
+        "The Minpins"
+      ]
+    },
+    "Neil Gaiman": {
+      "Q53017202": [
+        5,
+        "Norse Mythology"
+      ]
+    },
+    "Ursula K. Le Guin": {
+      "Q2499675": [
+        12,
+        "Tales from Earthsea"
+      ]
+    }
+  }
+}
