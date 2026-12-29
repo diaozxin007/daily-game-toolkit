@@ -27,6 +27,9 @@ def qualifies(rule, country, name):
         elif key == "population_2025_below":
             population = country["population_2025"]
             ok = population is not None and population < value
+        elif key in ("population_2025_above", "land_km2_2023_above"):
+            metric = country[key.removesuffix("_above")]
+            ok = metric is not None and metric > value
         elif key == "suffix":
             ok = letters.lower().endswith(value)
         else:
@@ -39,6 +42,9 @@ def qualifies(rule, country, name):
             observed["neighbors"] = country["neighbors"]
         elif key == "population_2025_below":
             observed["population_2025"] = country["population_2025"]
+        elif key in ("population_2025_above", "land_km2_2023_above"):
+            field = key.removesuffix("_above")
+            observed[field] = country[field]
         elif key == "suffix":
             observed["suffix"] = letters[-len(value):].lower()
         else:
@@ -52,7 +58,7 @@ def build():
     assert version == "0.3"
     countries = json.loads((DATA / "countries.json").read_text())
     prompts = json.loads((HERE / "prompts.json").read_text())
-    prompts = [p for p in prompts if p["topic"] != "population-region"]
+    prompts = [p for p in prompts if p["topic"] not in ("population-region","large-population","land-area")]
     assert len(countries) == 193 and len(prompts) == 233
     assert len({p["id"] for p in prompts}) == len({p["question"] for p in prompts}) == len(prompts)
     for region in sorted({c["region"] for c in countries.values()}):
@@ -63,6 +69,20 @@ def build():
                     topic="population-region",
                     question=f"Name a {adjective} country in {region if region!='Americas' else 'the Americas'} with fewer than {limit} million people in 2025.",
                     rule=dict(region=region,landlocked=locked,population_2025_below=limit*1000000)))
+    for region in ["", "Africa", "Americas", "Asia", "Europe", "Oceania"]:
+        where = " in the Americas" if region == "Americas" else (" in " + region if region else "")
+        for topic, field, limits in [
+            ("large-population", "population_2025", [50_000_000,100_000_000]),
+            ("land-area", "land_km2_2023", [500_000,1_000_000]),
+        ]:
+            for limit in limits:
+                rule = {field+"_above":limit}
+                if region:
+                    rule["region"] = region
+                condition = (f"over {limit//1000000} million people in 2025" if field == "population_2025"
+                             else f"over {limit:,} km² of land in 2023")
+                prompts.append(dict(id=f"geo-{topic}-{region.lower() or 'world'}-{limit}",
+                    topic=topic,question=f"Name a country{where} with {condition}.",rule=rule))
     answer_sets = set()
     output = []
     for prompt in prompts:
@@ -83,6 +103,8 @@ def build():
                     links.append("https://www.wikidata.org/wiki/" + country["qid"])
                     if country["iso2"] in sources["landlocked_additions"]:
                         facts["landlocked_basis"] = "Editorial classification, no direct P31 claim in this snapshot"
+                if "land_km2_2023" in facts:
+                    links.append(f"https://api.worldbank.org/v2/country/{iso3}/indicator/AG.LND.TOTL.K2?date=2023&format=json")
                 if "population_2025" in facts:
                     links.append(f"https://api.worldbank.org/v2/country/{iso3}/indicator/SP.POP.TOTL?date=2025&format=json")
                 if "neighbors" in facts:
@@ -93,7 +115,7 @@ def build():
                              basis="computed" if set(prompt["rule"])-{"region","subregion","neighbor_of","landlocked"} else "snapshot")
                 answers.append({"iso3": iso3, "iso2": country["iso2"], "name": name, "evidence":proof})
         ids = tuple(a["iso3"] for a in answers)
-        if prompt["topic"] == "population-region" and (len(ids)<3 or ids in answer_sets):
+        if prompt["topic"] in ("population-region","large-population","land-area") and (len(ids)<3 or ids in answer_sets):
             continue
         assert len(ids) >= 3 and ids not in answer_sets, prompt
         answer_sets.add(ids)

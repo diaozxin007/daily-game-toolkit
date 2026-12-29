@@ -2385,5 +2385,181 @@
       "population_2025_below": 10000000
     },
     "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-world-50000000",
+    "topic": "large-population",
+    "question": "Name a country with over 50 million people in 2025.",
+    "rule": {
+      "population_2025_above": 50000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-world-100000000",
+    "topic": "large-population",
+    "question": "Name a country with over 100 million people in 2025.",
+    "rule": {
+      "population_2025_above": 100000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-world-500000",
+    "topic": "land-area",
+    "question": "Name a country with over 500,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 500000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-world-1000000",
+    "topic": "land-area",
+    "question": "Name a country with over 1,000,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 1000000
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-africa-50000000",
+    "topic": "large-population",
+    "question": "Name a country in Africa with over 50 million people in 2025.",
+    "rule": {
+      "population_2025_above": 50000000,
+      "region": "Africa"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-africa-100000000",
+    "topic": "large-population",
+    "question": "Name a country in Africa with over 100 million people in 2025.",
+    "rule": {
+      "population_2025_above": 100000000,
+      "region": "Africa"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-africa-500000",
+    "topic": "land-area",
+    "question": "Name a country in Africa with over 500,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 500000,
+      "region": "Africa"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-africa-1000000",
+    "topic": "land-area",
+    "question": "Name a country in Africa with over 1,000,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 1000000,
+      "region": "Africa"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-americas-50000000",
+    "topic": "large-population",
+    "question": "Name a country in the Americas with over 50 million people in 2025.",
+    "rule": {
+      "population_2025_above": 50000000,
+      "region": "Americas"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-americas-100000000",
+    "topic": "large-population",
+    "question": "Name a country in the Americas with over 100 million people in 2025.",
+    "rule": {
+      "population_2025_above": 100000000,
+      "region": "Americas"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-americas-500000",
+    "topic": "land-area",
+    "question": "Name a country in the Americas with over 500,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 500000,
+      "region": "Americas"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-americas-1000000",
+    "topic": "land-area",
+    "question": "Name a country in the Americas with over 1,000,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 1000000,
+      "region": "Americas"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-asia-50000000",
+    "topic": "large-population",
+    "question": "Name a country in Asia with over 50 million people in 2025.",
+    "rule": {
+      "population_2025_above": 50000000,
+      "region": "Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-asia-100000000",
+    "topic": "large-population",
+    "question": "Name a country in Asia with over 100 million people in 2025.",
+    "rule": {
+      "population_2025_above": 100000000,
+      "region": "Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-asia-500000",
+    "topic": "land-area",
+    "question": "Name a country in Asia with over 500,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 500000,
+      "region": "Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-asia-1000000",
+    "topic": "land-area",
+    "question": "Name a country in Asia with over 1,000,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 1000000,
+      "region": "Asia"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-large-population-europe-50000000",
+    "topic": "large-population",
+    "question": "Name a country in Europe with over 50 million people in 2025.",
+    "rule": {
+      "population_2025_above": 50000000,
+      "region": "Europe"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
+  },
+  {
+    "id": "geo-land-area-europe-500000",
+    "topic": "land-area",
+    "question": "Name a country in Europe with over 500,000 km² of land in 2023.",
+    "rule": {
+      "land_km2_2023_above": 500000,
+      "region": "Europe"
+    },
+    "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025."
   }
 ]

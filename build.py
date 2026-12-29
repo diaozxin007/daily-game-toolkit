@@ -4,6 +4,7 @@ import json
 import re
 import sys
 from collections import defaultdict
+from itertools import combinations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -148,6 +149,10 @@ def generate(pack):
                     continue
                 a['visibility'] = visibility['sitelinks'][entity]
                 a['visibility_qid'] = entity
+        if pack in SPORTS or pack == 'history':
+            q.setdefault('kind',qid[len(pack)+1:].split('-')[0])
+        if pack == 'american-football':
+            q['question'] = q['question'].replace('a american football','an American football').replace('american football','American football')
         yield q
     if extras:
         raise ValueError(f'Orphan supplements: {list(extras)}')
@@ -236,7 +241,7 @@ def base_questions(pack, corrections, credits):
                 answers.append(dict(id=a['iso3'],name=a['name'],source=e['sources'][0],
                                     sources=e['sources'],facts=dict(e['facts'],record_id=code),basis=e['basis'],aliases=sorted(aliases.values()),alias_sources=['https://www.wikidata.org/wiki/'+countries[code]['qid'],
                                                   'https://cldr.unicode.org/', 'datasets/geography/sources.json']))
-            yield dict(id=q['id'],topic=pack,question=q['question'],answers=answers,rule=q['rule'],scope=q['scope'])
+            yield dict(id=q['id'],topic=pack,question=q['question'],answers=answers,rule=q['rule'],scope=q['scope'],kind=q['topic'])
         return
     dataset = pack.removesuffix('-classic')
     rows = corrected(read(DATA/dataset/'records.json')['records'], corrections)
@@ -267,8 +272,24 @@ def base_questions(pack, corrections, credits):
             continue
         if pack == 'history':
             r['sources'] = [f"https://www.wikidata.org/w/index.php?title={rid}&oldid={r['revision']}"]
-            yield question('year',rid,f'In what year did this event begin or take place: {name}?',
-                           [answer(r,str(year),event=name,start=r['start'])])
+            category = r['category']
+            if category == 'battle':
+                short = name.removeprefix('Battle of ')
+                r['aliases'] = [short] if short != name else []
+                for cutoff, phrase in [(1815, 'before Waterloo (1815)'), (1850, 'before 1850')]:
+                    if year < cutoff:
+                        add(f'Name a battle in this collection fought {phrase}.',r,start=r['start'],category=category)
+                if year > 1815:
+                    add('Name a battle in this collection fought after 1815.',r,start=r['start'],category=category)
+            if category == 'publication':
+                title = name.removeprefix('first publication of ')
+                r['aliases'] = [title, title.removeprefix('The '), title.split(' (')[0]]
+                century = (year-1)//100+1
+                add(f'Name a work in this collection first published in the {century}th century.',
+                    r,start=r['start'],category=category,title=title)
+            if category == 'revolution' and 1701 <= year <= 1800:
+                add('Name a revolution or war of independence in this collection that began in the 18th century.',
+                    r,start=r['start'],category=category)
             add(f"Name an event in the history pack that began or took place in the {year//10*10}s.",r,start=r['start'])
             for prop,role in [('P607','a participant in'),('P710','a participant in'),('P50','an author of'),('P1891','a signatory to')]:
                 people = []
@@ -322,9 +343,16 @@ def base_questions(pack, corrections, credits):
             name, rid = r['name'], r['id']
             year = extra['birth_year']
             if year:
-                yield question('born',rid,f'In which year was {sport} player {name} born?',
-                               [answer(r,str(year),player=name,birth_year=year)])
                 add(f'Name a {sport} player in this collection born in {year}.',r,birth_year=year)
+            for position in extra['positions']:
+                add(f'Name a {sport} player in this collection listed at {position}.',r,position=position)
+                if year:
+                    decade = year // 10 * 10
+                    add(f'Name a {sport} player born in the {decade}s and listed at {position} in this collection.',
+                        r,position=position,birth_year=year)
+            for country in extra['countries']:
+                article = 'the ' if country.startswith(('Kingdom of','United ','Dominican Republic','Socialist Federal')) else ''
+                add(f'Name a {sport} player in this collection with listed citizenship in {article}{country}.',r,citizenship=country)
             teams = {t['name']:t for t in extra['teams']}
             periods = defaultdict(list)
             for team in affiliations.pop(rid, []):
@@ -343,6 +371,11 @@ def base_questions(pack, corrections, credits):
                     relation['periods'] = periods[i]
                 choices.append(answer(evidence,t,i,player=name,**relation))
                 add(f'Name a {sport} player in this collection affiliated with {t}.',evidence,**relation)
+            for left,right in combinations(sorted(choices,key=lambda a:a['id']),2):
+                sources = list(dict.fromkeys(left['sources']+right['sources']))
+                add(f"Name a {sport} player in this collection affiliated with both {left['name']} and {right['name']}.",
+                    dict(r,sources=sources),teams=[left['facts']['team'],right['facts']['team']],
+                    team_ids=[left['id'],right['id']])
             yield question('team',rid,f'Name one team listed for {sport} player {name} in this collection.', choices)
             for field, phrase in [('positions','position'),('countries','country of citizenship')]:
                 values = extra[field]
@@ -374,6 +407,17 @@ def base_questions(pack, corrections, credits):
                     seen.add(norm(alias))
             a['aliases'] = aliases
         q = question('group',text,text,answers)
+        if pack in SPORTS:
+            facts = answers[0]['facts']
+            q['kind'] = next(k for k in ('teams','team','position','citizenship','birth_year') if k in facts)
+            if q['kind'] == 'team':
+                q['kind'] = 'player-by-team'
+            if 'position' in facts and 'birth_year' in facts:
+                q['kind'] = 'position-decade'
+            if q['kind'] in ('teams','position','position-decade','citizenship') and len(answers)<5:
+                continue
+        if pack == 'history':
+            q['kind'] = answers[0]['facts'].get('category','decade')
         if pack == 'movies':
             q['question'] = text.removesuffix('..')+'.' if text.endswith('..') else text
             facts = answers[0]['facts']

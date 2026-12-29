@@ -1,9 +1,9 @@
 {
   "totals": {
-    "questions": 14222,
-    "answer_links": 149462,
-    "aliases": 96717,
-    "scored": 6649
+    "questions": 13694,
+    "answer_links": 158359,
+    "aliases": 102218,
+    "scored": 7585
   },
   "unique_players": 1434,
   "packs": {
@@ -71,9 +71,9 @@
       "sha256": "9ca684d36af36f9208cca03e9880c608a7a194f0685cc25d04813d66d8562858"
     },
     "history": {
-      "questions": 62,
-      "answer_links": 90,
-      "aliases": 3,
+      "questions": 35,
+      "answer_links": 89,
+      "aliases": 50,
       "scored": 0,
       "hosts": [
         "expositions.nlr.ru",
@@ -89,13 +89,13 @@
         "www.parks.ca.gov",
         "www.wikidata.org"
       ],
-      "sha256": "1dff6f54c895d93f80fb1ea43367eaf795770ae4e92bdaade3d9b49e3289eac0"
+      "sha256": "c33af263745310c9a9bc9d65bb0587bc0587080036e9320c3764bbb5538df866"
     },
     "soccer": {
-      "questions": 2090,
-      "answer_links": 8778,
+      "questions": 2126,
+      "answer_links": 13037,
       "aliases": 942,
-      "scored": 840,
+      "scored": 1303,
       "hosts": [
         "datencenter.dfb.de",
         "fcbayern.com",
@@ -108,39 +108,39 @@
         "www.vfl-wolfsburg.de",
         "www.wikidata.org"
       ],
-      "sha256": "997793433e32476aaa73a30dd316f9afd23a7e09f46c1f73d3142a35104c0259"
+      "sha256": "2c0e8aece65e8ad0dd9617b213b789bb17458b7df6359cb8820db84e485ec102"
     },
     "baseball": {
-      "questions": 1518,
-      "answer_links": 3877,
+      "questions": 1344,
+      "answer_links": 5416,
       "aliases": 145,
-      "scored": 423,
+      "scored": 596,
       "hosts": [
         "baseballhall.org",
         "sabr.org",
         "www.mlb.com",
         "www.wikidata.org"
       ],
-      "sha256": "e57f02650f2a92d193a77ba429c3704eeb5c8de210d52a02ef9fdef6d7c2c205"
+      "sha256": "b08389466fc2b1a04b50c0edc79c5094f7ba2a80977b03645becace1262c4ed9"
     },
     "basketball": {
-      "questions": 1655,
-      "answer_links": 5309,
+      "questions": 1534,
+      "answer_links": 7721,
       "aliases": 257,
-      "scored": 564,
+      "scored": 814,
       "hosts": [
         "en.wikipedia.org",
         "www.landofbasketball.com",
         "www.nba.com",
         "www.wikidata.org"
       ],
-      "sha256": "bd101274e40d3115e5c0ba54be3899d89d867f71eaf8b090fbf3216a5055aea5"
+      "sha256": "7cf38dd3468fabc2303109ccb401431b9d58f032c4ab19c38a217cefc59898ce"
     },
     "american-football": {
-      "questions": 1311,
-      "answer_links": 2620,
+      "questions": 1051,
+      "answer_links": 3064,
       "aliases": 231,
-      "scored": 350,
+      "scored": 382,
       "hosts": [
         "en.wikipedia.org",
         "olemisssports.com",
@@ -154,13 +154,13 @@
         "www.patriots.com",
         "www.wikidata.org"
       ],
-      "sha256": "89cf6b2f08d884e32aef5cda7f15a27275495c1c6bdd9cbe568358d1b1f51fbc"
+      "sha256": "ed00407be44905d0a32dd69ba0cc04579bc4cf1dd8a04d31fa9a259778080161"
     },
     "geography": {
-      "questions": 251,
-      "answer_links": 2506,
-      "aliases": 48749,
-      "scored": 251,
+      "questions": 269,
+      "answer_links": 2750,
+      "aliases": 54203,
+      "scored": 269,
       "hosts": [
         "api.worldbank.org",
         "download.geonames.org",
@@ -168,7 +168,7 @@
         "www.canada.ca",
         "www.wikidata.org"
       ],
-      "sha256": "d68d22b639f9c914dc4e168da5bae9af3a30e76c71962fdd0b70c20cd860c6cb"
+      "sha256": "5e4bc17b5b72c5a6b72992bc58927865392ab0e97bef75cf790d329620463f6b"
     }
   },
   "inputs": {

@@ -47876,6 +47876,4516 @@
           }
         }
       ]
+    },
+    {
+      "id": "geo-large-population-world-50000000",
+      "topic": "large-population",
+      "question": "Name a country with over 50 million people in 2025.",
+      "rule": {
+        "population_2025_above": 50000000
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 31,
+      "answers": [
+        {
+          "iso3": "BGD",
+          "iso2": "BD",
+          "name": "Bangladesh",
+          "evidence": {
+            "record_id": "BGD",
+            "facts": {
+              "game_name": "Bangladesh",
+              "population_2025": 175686899
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BGD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "population_2025": 212812405
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "population_2025": 1406585000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "population_2025": 112832473,
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COL",
+          "iso2": "CO",
+          "name": "Colombia",
+          "evidence": {
+            "record_id": "COL",
+            "facts": {
+              "game_name": "Colombia",
+              "population_2025": 53425635
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COL/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "DEU",
+          "iso2": "DE",
+          "name": "Germany",
+          "evidence": {
+            "record_id": "DEU",
+            "facts": {
+              "game_name": "Germany",
+              "population_2025": 83522129
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/DEU/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "EGY",
+          "iso2": "EG",
+          "name": "Egypt",
+          "evidence": {
+            "record_id": "EGY",
+            "facts": {
+              "game_name": "Egypt",
+              "population_2025": 118365995
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/EGY/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "population_2025": 135472051
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "FRA",
+          "iso2": "FR",
+          "name": "France",
+          "evidence": {
+            "record_id": "FRA",
+            "facts": {
+              "game_name": "France",
+              "population_2025": 68997455
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/FRA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "GBR",
+          "iso2": "GB",
+          "name": "United Kingdom",
+          "evidence": {
+            "record_id": "GBR",
+            "facts": {
+              "game_name": "United Kingdom",
+              "population_2025": 69502000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/GBR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "population_2025": 285721236
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "population_2025": 1463865525
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IRN",
+          "iso2": "IR",
+          "name": "Iran",
+          "evidence": {
+            "record_id": "IRN",
+            "facts": {
+              "game_name": "Iran",
+              "population_2025": 92417681
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IRN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ITA",
+          "iso2": "IT",
+          "name": "Italy",
+          "evidence": {
+            "record_id": "ITA",
+            "facts": {
+              "game_name": "Italy",
+              "population_2025": 58943146
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ITA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "JPN",
+          "iso2": "JP",
+          "name": "Japan",
+          "evidence": {
+            "record_id": "JPN",
+            "facts": {
+              "game_name": "Japan",
+              "population_2025": 123366734
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KEN",
+          "iso2": "KE",
+          "name": "Kenya",
+          "evidence": {
+            "record_id": "KEN",
+            "facts": {
+              "game_name": "Kenya",
+              "population_2025": 57532493
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KEN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KOR",
+          "iso2": "KR",
+          "name": "South Korea",
+          "evidence": {
+            "record_id": "KOR",
+            "facts": {
+              "game_name": "South Korea",
+              "population_2025": 51684564
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KOR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "population_2025": 131946900
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MMR",
+          "iso2": "MM",
+          "name": "Myanmar",
+          "evidence": {
+            "record_id": "MMR",
+            "facts": {
+              "game_name": "Myanmar",
+              "population_2025": 54850648
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MMR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NGA",
+          "iso2": "NG",
+          "name": "Nigeria",
+          "evidence": {
+            "record_id": "NGA",
+            "facts": {
+              "game_name": "Nigeria",
+              "population_2025": 237527782
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NGA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PAK",
+          "iso2": "PK",
+          "name": "Pakistan",
+          "evidence": {
+            "record_id": "PAK",
+            "facts": {
+              "game_name": "Pakistan",
+              "population_2025": 255219554
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PAK/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PHL",
+          "iso2": "PH",
+          "name": "Philippines",
+          "evidence": {
+            "record_id": "PHL",
+            "facts": {
+              "game_name": "Philippines",
+              "population_2025": 116786962
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PHL/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "RUS",
+          "iso2": "RU",
+          "name": "Russia",
+          "evidence": {
+            "record_id": "RUS",
+            "facts": {
+              "game_name": "Russia",
+              "population_2025": 143513328
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/RUS/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SDN",
+          "iso2": "SD",
+          "name": "Sudan",
+          "evidence": {
+            "record_id": "SDN",
+            "facts": {
+              "game_name": "Sudan",
+              "population_2025": 51662147
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SDN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "THA",
+          "iso2": "TH",
+          "name": "Thailand",
+          "evidence": {
+            "record_id": "THA",
+            "facts": {
+              "game_name": "Thailand",
+              "population_2025": 71619863
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/THA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TUR",
+          "iso2": "TR",
+          "name": "Turkey",
+          "evidence": {
+            "record_id": "TUR",
+            "facts": {
+              "game_name": "Turkey",
+              "population_2025": 85878556,
+              "source_name": "Türkiye"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TUR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TZA",
+          "iso2": "TZ",
+          "name": "Tanzania",
+          "evidence": {
+            "record_id": "TZA",
+            "facts": {
+              "game_name": "Tanzania",
+              "population_2025": 70545865
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TZA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "UGA",
+          "iso2": "UG",
+          "name": "Uganda",
+          "evidence": {
+            "record_id": "UGA",
+            "facts": {
+              "game_name": "Uganda",
+              "population_2025": 51384894
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/UGA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "population_2025": 341784857
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "VNM",
+          "iso2": "VN",
+          "name": "Vietnam",
+          "evidence": {
+            "record_id": "VNM",
+            "facts": {
+              "game_name": "Vietnam",
+              "population_2025": 101598527
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/VNM/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZAF",
+          "iso2": "ZA",
+          "name": "South Africa",
+          "evidence": {
+            "record_id": "ZAF",
+            "facts": {
+              "game_name": "South Africa",
+              "population_2025": 64747319
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZAF/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-world-100000000",
+      "topic": "large-population",
+      "question": "Name a country with over 100 million people in 2025.",
+      "rule": {
+        "population_2025_above": 100000000
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 16,
+      "answers": [
+        {
+          "iso3": "BGD",
+          "iso2": "BD",
+          "name": "Bangladesh",
+          "evidence": {
+            "record_id": "BGD",
+            "facts": {
+              "game_name": "Bangladesh",
+              "population_2025": 175686899
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BGD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "population_2025": 212812405
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "population_2025": 1406585000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "population_2025": 112832473,
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "EGY",
+          "iso2": "EG",
+          "name": "Egypt",
+          "evidence": {
+            "record_id": "EGY",
+            "facts": {
+              "game_name": "Egypt",
+              "population_2025": 118365995
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/EGY/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "population_2025": 135472051
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "population_2025": 285721236
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "population_2025": 1463865525
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "JPN",
+          "iso2": "JP",
+          "name": "Japan",
+          "evidence": {
+            "record_id": "JPN",
+            "facts": {
+              "game_name": "Japan",
+              "population_2025": 123366734
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "population_2025": 131946900
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NGA",
+          "iso2": "NG",
+          "name": "Nigeria",
+          "evidence": {
+            "record_id": "NGA",
+            "facts": {
+              "game_name": "Nigeria",
+              "population_2025": 237527782
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NGA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PAK",
+          "iso2": "PK",
+          "name": "Pakistan",
+          "evidence": {
+            "record_id": "PAK",
+            "facts": {
+              "game_name": "Pakistan",
+              "population_2025": 255219554
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PAK/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PHL",
+          "iso2": "PH",
+          "name": "Philippines",
+          "evidence": {
+            "record_id": "PHL",
+            "facts": {
+              "game_name": "Philippines",
+              "population_2025": 116786962
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PHL/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "RUS",
+          "iso2": "RU",
+          "name": "Russia",
+          "evidence": {
+            "record_id": "RUS",
+            "facts": {
+              "game_name": "Russia",
+              "population_2025": 143513328
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/RUS/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "population_2025": 341784857
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "VNM",
+          "iso2": "VN",
+          "name": "Vietnam",
+          "evidence": {
+            "record_id": "VNM",
+            "facts": {
+              "game_name": "Vietnam",
+              "population_2025": 101598527
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/VNM/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-world-500000",
+      "topic": "land-area",
+      "question": "Name a country with over 500,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 500000
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 49,
+      "answers": [
+        {
+          "iso3": "AFG",
+          "iso2": "AF",
+          "name": "Afghanistan",
+          "evidence": {
+            "record_id": "AFG",
+            "facts": {
+              "game_name": "Afghanistan",
+              "land_km2_2023": 652230
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AFG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "AGO",
+          "iso2": "AO",
+          "name": "Angola",
+          "evidence": {
+            "record_id": "AGO",
+            "facts": {
+              "game_name": "Angola",
+              "land_km2_2023": 1246700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AGO/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ARG",
+          "iso2": "AR",
+          "name": "Argentina",
+          "evidence": {
+            "record_id": "ARG",
+            "facts": {
+              "game_name": "Argentina",
+              "land_km2_2023": 2736690
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ARG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "AUS",
+          "iso2": "AU",
+          "name": "Australia",
+          "evidence": {
+            "record_id": "AUS",
+            "facts": {
+              "game_name": "Australia",
+              "land_km2_2023": 7692020
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AUS/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BOL",
+          "iso2": "BO",
+          "name": "Bolivia",
+          "evidence": {
+            "record_id": "BOL",
+            "facts": {
+              "game_name": "Bolivia",
+              "land_km2_2023": 1087959.02
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BOL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "land_km2_2023": 8358140
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BWA",
+          "iso2": "BW",
+          "name": "Botswana",
+          "evidence": {
+            "record_id": "BWA",
+            "facts": {
+              "game_name": "Botswana",
+              "land_km2_2023": 566730
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BWA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CAF",
+          "iso2": "CF",
+          "name": "Central African Republic",
+          "evidence": {
+            "record_id": "CAF",
+            "facts": {
+              "game_name": "Central African Republic",
+              "land_km2_2023": 622980
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CAF/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CAN",
+          "iso2": "CA",
+          "name": "Canada",
+          "evidence": {
+            "record_id": "CAN",
+            "facts": {
+              "game_name": "Canada",
+              "land_km2_2023": 8788700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CAN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHL",
+          "iso2": "CL",
+          "name": "Chile",
+          "evidence": {
+            "record_id": "CHL",
+            "facts": {
+              "game_name": "Chile",
+              "land_km2_2023": 742831.64
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "land_km2_2023": 9388210
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "land_km2_2023": 2267050,
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COL",
+          "iso2": "CO",
+          "name": "Colombia",
+          "evidence": {
+            "record_id": "COL",
+            "facts": {
+              "game_name": "Colombia",
+              "land_km2_2023": 1109500
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "DZA",
+          "iso2": "DZ",
+          "name": "Algeria",
+          "evidence": {
+            "record_id": "DZA",
+            "facts": {
+              "game_name": "Algeria",
+              "land_km2_2023": 2381740
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/DZA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "EGY",
+          "iso2": "EG",
+          "name": "Egypt",
+          "evidence": {
+            "record_id": "EGY",
+            "facts": {
+              "game_name": "Egypt",
+              "land_km2_2023": 995450
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/EGY/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "land_km2_2023": 1122134.8
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "FRA",
+          "iso2": "FR",
+          "name": "France",
+          "evidence": {
+            "record_id": "FRA",
+            "facts": {
+              "game_name": "France",
+              "land_km2_2023": 538950
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/FRA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "land_km2_2023": 1892410.09
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "land_km2_2023": 2973190
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IRN",
+          "iso2": "IR",
+          "name": "Iran",
+          "evidence": {
+            "record_id": "IRN",
+            "facts": {
+              "game_name": "Iran",
+              "land_km2_2023": 1622500
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IRN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KAZ",
+          "iso2": "KZ",
+          "name": "Kazakhstan",
+          "evidence": {
+            "record_id": "KAZ",
+            "facts": {
+              "game_name": "Kazakhstan",
+              "land_km2_2023": 2699700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KAZ/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KEN",
+          "iso2": "KE",
+          "name": "Kenya",
+          "evidence": {
+            "record_id": "KEN",
+            "facts": {
+              "game_name": "Kenya",
+              "land_km2_2023": 580876.3
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KEN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "LBY",
+          "iso2": "LY",
+          "name": "Libya",
+          "evidence": {
+            "record_id": "LBY",
+            "facts": {
+              "game_name": "Libya",
+              "land_km2_2023": 1759540
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/LBY/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MDG",
+          "iso2": "MG",
+          "name": "Madagascar",
+          "evidence": {
+            "record_id": "MDG",
+            "facts": {
+              "game_name": "Madagascar",
+              "land_km2_2023": 581800
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MDG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "land_km2_2023": 1943950
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MLI",
+          "iso2": "ML",
+          "name": "Mali",
+          "evidence": {
+            "record_id": "MLI",
+            "facts": {
+              "game_name": "Mali",
+              "land_km2_2023": 1220190
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MLI/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MMR",
+          "iso2": "MM",
+          "name": "Myanmar",
+          "evidence": {
+            "record_id": "MMR",
+            "facts": {
+              "game_name": "Myanmar",
+              "land_km2_2023": 652670
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MMR/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MNG",
+          "iso2": "MN",
+          "name": "Mongolia",
+          "evidence": {
+            "record_id": "MNG",
+            "facts": {
+              "game_name": "Mongolia",
+              "land_km2_2023": 1558499.786
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MNG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MOZ",
+          "iso2": "MZ",
+          "name": "Mozambique",
+          "evidence": {
+            "record_id": "MOZ",
+            "facts": {
+              "game_name": "Mozambique",
+              "land_km2_2023": 786380
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MOZ/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MRT",
+          "iso2": "MR",
+          "name": "Mauritania",
+          "evidence": {
+            "record_id": "MRT",
+            "facts": {
+              "game_name": "Mauritania",
+              "land_km2_2023": 1030700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MRT/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NAM",
+          "iso2": "NA",
+          "name": "Namibia",
+          "evidence": {
+            "record_id": "NAM",
+            "facts": {
+              "game_name": "Namibia",
+              "land_km2_2023": 823290
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NAM/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NER",
+          "iso2": "NE",
+          "name": "Niger",
+          "evidence": {
+            "record_id": "NER",
+            "facts": {
+              "game_name": "Niger",
+              "land_km2_2023": 1266700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NGA",
+          "iso2": "NG",
+          "name": "Nigeria",
+          "evidence": {
+            "record_id": "NGA",
+            "facts": {
+              "game_name": "Nigeria",
+              "land_km2_2023": 910770
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NGA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PAK",
+          "iso2": "PK",
+          "name": "Pakistan",
+          "evidence": {
+            "record_id": "PAK",
+            "facts": {
+              "game_name": "Pakistan",
+              "land_km2_2023": 770880
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PAK/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PER",
+          "iso2": "PE",
+          "name": "Peru",
+          "evidence": {
+            "record_id": "PER",
+            "facts": {
+              "game_name": "Peru",
+              "land_km2_2023": 1280000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "RUS",
+          "iso2": "RU",
+          "name": "Russia",
+          "evidence": {
+            "record_id": "RUS",
+            "facts": {
+              "game_name": "Russia",
+              "land_km2_2023": 16376870
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/RUS/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SAU",
+          "iso2": "SA",
+          "name": "Saudi Arabia",
+          "evidence": {
+            "record_id": "SAU",
+            "facts": {
+              "game_name": "Saudi Arabia",
+              "land_km2_2023": 2149690
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SAU/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SDN",
+          "iso2": "SD",
+          "name": "Sudan",
+          "evidence": {
+            "record_id": "SDN",
+            "facts": {
+              "game_name": "Sudan",
+              "land_km2_2023": 1868000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SOM",
+          "iso2": "SO",
+          "name": "Somalia",
+          "evidence": {
+            "record_id": "SOM",
+            "facts": {
+              "game_name": "Somalia",
+              "land_km2_2023": 627340
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SOM/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SSD",
+          "iso2": "SS",
+          "name": "South Sudan",
+          "evidence": {
+            "record_id": "SSD",
+            "facts": {
+              "game_name": "South Sudan",
+              "land_km2_2023": 631930
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SSD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TCD",
+          "iso2": "TD",
+          "name": "Chad",
+          "evidence": {
+            "record_id": "TCD",
+            "facts": {
+              "game_name": "Chad",
+              "land_km2_2023": 1259200
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TCD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "THA",
+          "iso2": "TH",
+          "name": "Thailand",
+          "evidence": {
+            "record_id": "THA",
+            "facts": {
+              "game_name": "Thailand",
+              "land_km2_2023": 510890
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/THA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TUR",
+          "iso2": "TR",
+          "name": "Turkey",
+          "evidence": {
+            "record_id": "TUR",
+            "facts": {
+              "game_name": "Turkey",
+              "land_km2_2023": 769630,
+              "source_name": "Türkiye"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TUR/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TZA",
+          "iso2": "TZ",
+          "name": "Tanzania",
+          "evidence": {
+            "record_id": "TZA",
+            "facts": {
+              "game_name": "Tanzania",
+              "land_km2_2023": 884000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TZA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "UKR",
+          "iso2": "UA",
+          "name": "Ukraine",
+          "evidence": {
+            "record_id": "UKR",
+            "facts": {
+              "game_name": "Ukraine",
+              "land_km2_2023": 579400
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/UKR/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "land_km2_2023": 9147420
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "VEN",
+          "iso2": "VE",
+          "name": "Venezuela",
+          "evidence": {
+            "record_id": "VEN",
+            "facts": {
+              "game_name": "Venezuela",
+              "land_km2_2023": 882050
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/VEN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZAF",
+          "iso2": "ZA",
+          "name": "South Africa",
+          "evidence": {
+            "record_id": "ZAF",
+            "facts": {
+              "game_name": "South Africa",
+              "land_km2_2023": 1213090
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZAF/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZMB",
+          "iso2": "ZM",
+          "name": "Zambia",
+          "evidence": {
+            "record_id": "ZMB",
+            "facts": {
+              "game_name": "Zambia",
+              "land_km2_2023": 743390
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZMB/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-world-1000000",
+      "topic": "land-area",
+      "question": "Name a country with over 1,000,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 1000000
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 28,
+      "answers": [
+        {
+          "iso3": "AGO",
+          "iso2": "AO",
+          "name": "Angola",
+          "evidence": {
+            "record_id": "AGO",
+            "facts": {
+              "game_name": "Angola",
+              "land_km2_2023": 1246700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AGO/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ARG",
+          "iso2": "AR",
+          "name": "Argentina",
+          "evidence": {
+            "record_id": "ARG",
+            "facts": {
+              "game_name": "Argentina",
+              "land_km2_2023": 2736690
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ARG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "AUS",
+          "iso2": "AU",
+          "name": "Australia",
+          "evidence": {
+            "record_id": "AUS",
+            "facts": {
+              "game_name": "Australia",
+              "land_km2_2023": 7692020
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AUS/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BOL",
+          "iso2": "BO",
+          "name": "Bolivia",
+          "evidence": {
+            "record_id": "BOL",
+            "facts": {
+              "game_name": "Bolivia",
+              "land_km2_2023": 1087959.02
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BOL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "land_km2_2023": 8358140
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CAN",
+          "iso2": "CA",
+          "name": "Canada",
+          "evidence": {
+            "record_id": "CAN",
+            "facts": {
+              "game_name": "Canada",
+              "land_km2_2023": 8788700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CAN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "land_km2_2023": 9388210
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "land_km2_2023": 2267050,
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COL",
+          "iso2": "CO",
+          "name": "Colombia",
+          "evidence": {
+            "record_id": "COL",
+            "facts": {
+              "game_name": "Colombia",
+              "land_km2_2023": 1109500
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "DZA",
+          "iso2": "DZ",
+          "name": "Algeria",
+          "evidence": {
+            "record_id": "DZA",
+            "facts": {
+              "game_name": "Algeria",
+              "land_km2_2023": 2381740
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/DZA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "land_km2_2023": 1122134.8
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "land_km2_2023": 1892410.09
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "land_km2_2023": 2973190
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IRN",
+          "iso2": "IR",
+          "name": "Iran",
+          "evidence": {
+            "record_id": "IRN",
+            "facts": {
+              "game_name": "Iran",
+              "land_km2_2023": 1622500
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IRN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KAZ",
+          "iso2": "KZ",
+          "name": "Kazakhstan",
+          "evidence": {
+            "record_id": "KAZ",
+            "facts": {
+              "game_name": "Kazakhstan",
+              "land_km2_2023": 2699700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KAZ/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "LBY",
+          "iso2": "LY",
+          "name": "Libya",
+          "evidence": {
+            "record_id": "LBY",
+            "facts": {
+              "game_name": "Libya",
+              "land_km2_2023": 1759540
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/LBY/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "land_km2_2023": 1943950
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MLI",
+          "iso2": "ML",
+          "name": "Mali",
+          "evidence": {
+            "record_id": "MLI",
+            "facts": {
+              "game_name": "Mali",
+              "land_km2_2023": 1220190
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MLI/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MNG",
+          "iso2": "MN",
+          "name": "Mongolia",
+          "evidence": {
+            "record_id": "MNG",
+            "facts": {
+              "game_name": "Mongolia",
+              "land_km2_2023": 1558499.786
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MNG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MRT",
+          "iso2": "MR",
+          "name": "Mauritania",
+          "evidence": {
+            "record_id": "MRT",
+            "facts": {
+              "game_name": "Mauritania",
+              "land_km2_2023": 1030700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MRT/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NER",
+          "iso2": "NE",
+          "name": "Niger",
+          "evidence": {
+            "record_id": "NER",
+            "facts": {
+              "game_name": "Niger",
+              "land_km2_2023": 1266700
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PER",
+          "iso2": "PE",
+          "name": "Peru",
+          "evidence": {
+            "record_id": "PER",
+            "facts": {
+              "game_name": "Peru",
+              "land_km2_2023": 1280000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "RUS",
+          "iso2": "RU",
+          "name": "Russia",
+          "evidence": {
+            "record_id": "RUS",
+            "facts": {
+              "game_name": "Russia",
+              "land_km2_2023": 16376870
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/RUS/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SAU",
+          "iso2": "SA",
+          "name": "Saudi Arabia",
+          "evidence": {
+            "record_id": "SAU",
+            "facts": {
+              "game_name": "Saudi Arabia",
+              "land_km2_2023": 2149690
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SAU/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SDN",
+          "iso2": "SD",
+          "name": "Sudan",
+          "evidence": {
+            "record_id": "SDN",
+            "facts": {
+              "game_name": "Sudan",
+              "land_km2_2023": 1868000
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TCD",
+          "iso2": "TD",
+          "name": "Chad",
+          "evidence": {
+            "record_id": "TCD",
+            "facts": {
+              "game_name": "Chad",
+              "land_km2_2023": 1259200
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TCD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "land_km2_2023": 9147420
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZAF",
+          "iso2": "ZA",
+          "name": "South Africa",
+          "evidence": {
+            "record_id": "ZAF",
+            "facts": {
+              "game_name": "South Africa",
+              "land_km2_2023": 1213090
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZAF/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-africa-50000000",
+      "topic": "large-population",
+      "question": "Name a country in Africa with over 50 million people in 2025.",
+      "rule": {
+        "population_2025_above": 50000000,
+        "region": "Africa"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 9,
+      "answers": [
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "population_2025": 112832473,
+              "region": "Africa",
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "EGY",
+          "iso2": "EG",
+          "name": "Egypt",
+          "evidence": {
+            "record_id": "EGY",
+            "facts": {
+              "game_name": "Egypt",
+              "population_2025": 118365995,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/EGY/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "population_2025": 135472051,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KEN",
+          "iso2": "KE",
+          "name": "Kenya",
+          "evidence": {
+            "record_id": "KEN",
+            "facts": {
+              "game_name": "Kenya",
+              "population_2025": 57532493,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KEN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NGA",
+          "iso2": "NG",
+          "name": "Nigeria",
+          "evidence": {
+            "record_id": "NGA",
+            "facts": {
+              "game_name": "Nigeria",
+              "population_2025": 237527782,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NGA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SDN",
+          "iso2": "SD",
+          "name": "Sudan",
+          "evidence": {
+            "record_id": "SDN",
+            "facts": {
+              "game_name": "Sudan",
+              "population_2025": 51662147,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SDN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TZA",
+          "iso2": "TZ",
+          "name": "Tanzania",
+          "evidence": {
+            "record_id": "TZA",
+            "facts": {
+              "game_name": "Tanzania",
+              "population_2025": 70545865,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TZA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "UGA",
+          "iso2": "UG",
+          "name": "Uganda",
+          "evidence": {
+            "record_id": "UGA",
+            "facts": {
+              "game_name": "Uganda",
+              "population_2025": 51384894,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/UGA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZAF",
+          "iso2": "ZA",
+          "name": "South Africa",
+          "evidence": {
+            "record_id": "ZAF",
+            "facts": {
+              "game_name": "South Africa",
+              "population_2025": 64747319,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZAF/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-africa-100000000",
+      "topic": "large-population",
+      "question": "Name a country in Africa with over 100 million people in 2025.",
+      "rule": {
+        "population_2025_above": 100000000,
+        "region": "Africa"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 4,
+      "answers": [
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "population_2025": 112832473,
+              "region": "Africa",
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "EGY",
+          "iso2": "EG",
+          "name": "Egypt",
+          "evidence": {
+            "record_id": "EGY",
+            "facts": {
+              "game_name": "Egypt",
+              "population_2025": 118365995,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/EGY/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "population_2025": 135472051,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NGA",
+          "iso2": "NG",
+          "name": "Nigeria",
+          "evidence": {
+            "record_id": "NGA",
+            "facts": {
+              "game_name": "Nigeria",
+              "population_2025": 237527782,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NGA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-africa-500000",
+      "topic": "land-area",
+      "question": "Name a country in Africa with over 500,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 500000,
+        "region": "Africa"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 23,
+      "answers": [
+        {
+          "iso3": "AGO",
+          "iso2": "AO",
+          "name": "Angola",
+          "evidence": {
+            "record_id": "AGO",
+            "facts": {
+              "game_name": "Angola",
+              "land_km2_2023": 1246700,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AGO/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BWA",
+          "iso2": "BW",
+          "name": "Botswana",
+          "evidence": {
+            "record_id": "BWA",
+            "facts": {
+              "game_name": "Botswana",
+              "land_km2_2023": 566730,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BWA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CAF",
+          "iso2": "CF",
+          "name": "Central African Republic",
+          "evidence": {
+            "record_id": "CAF",
+            "facts": {
+              "game_name": "Central African Republic",
+              "land_km2_2023": 622980,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CAF/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "land_km2_2023": 2267050,
+              "region": "Africa",
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "DZA",
+          "iso2": "DZ",
+          "name": "Algeria",
+          "evidence": {
+            "record_id": "DZA",
+            "facts": {
+              "game_name": "Algeria",
+              "land_km2_2023": 2381740,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/DZA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "EGY",
+          "iso2": "EG",
+          "name": "Egypt",
+          "evidence": {
+            "record_id": "EGY",
+            "facts": {
+              "game_name": "Egypt",
+              "land_km2_2023": 995450,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/EGY/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "land_km2_2023": 1122134.8,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KEN",
+          "iso2": "KE",
+          "name": "Kenya",
+          "evidence": {
+            "record_id": "KEN",
+            "facts": {
+              "game_name": "Kenya",
+              "land_km2_2023": 580876.3,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KEN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "LBY",
+          "iso2": "LY",
+          "name": "Libya",
+          "evidence": {
+            "record_id": "LBY",
+            "facts": {
+              "game_name": "Libya",
+              "land_km2_2023": 1759540,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/LBY/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MDG",
+          "iso2": "MG",
+          "name": "Madagascar",
+          "evidence": {
+            "record_id": "MDG",
+            "facts": {
+              "game_name": "Madagascar",
+              "land_km2_2023": 581800,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MDG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MLI",
+          "iso2": "ML",
+          "name": "Mali",
+          "evidence": {
+            "record_id": "MLI",
+            "facts": {
+              "game_name": "Mali",
+              "land_km2_2023": 1220190,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MLI/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MOZ",
+          "iso2": "MZ",
+          "name": "Mozambique",
+          "evidence": {
+            "record_id": "MOZ",
+            "facts": {
+              "game_name": "Mozambique",
+              "land_km2_2023": 786380,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MOZ/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MRT",
+          "iso2": "MR",
+          "name": "Mauritania",
+          "evidence": {
+            "record_id": "MRT",
+            "facts": {
+              "game_name": "Mauritania",
+              "land_km2_2023": 1030700,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MRT/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NAM",
+          "iso2": "NA",
+          "name": "Namibia",
+          "evidence": {
+            "record_id": "NAM",
+            "facts": {
+              "game_name": "Namibia",
+              "land_km2_2023": 823290,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NAM/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NER",
+          "iso2": "NE",
+          "name": "Niger",
+          "evidence": {
+            "record_id": "NER",
+            "facts": {
+              "game_name": "Niger",
+              "land_km2_2023": 1266700,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NGA",
+          "iso2": "NG",
+          "name": "Nigeria",
+          "evidence": {
+            "record_id": "NGA",
+            "facts": {
+              "game_name": "Nigeria",
+              "land_km2_2023": 910770,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NGA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SDN",
+          "iso2": "SD",
+          "name": "Sudan",
+          "evidence": {
+            "record_id": "SDN",
+            "facts": {
+              "game_name": "Sudan",
+              "land_km2_2023": 1868000,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SOM",
+          "iso2": "SO",
+          "name": "Somalia",
+          "evidence": {
+            "record_id": "SOM",
+            "facts": {
+              "game_name": "Somalia",
+              "land_km2_2023": 627340,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SOM/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SSD",
+          "iso2": "SS",
+          "name": "South Sudan",
+          "evidence": {
+            "record_id": "SSD",
+            "facts": {
+              "game_name": "South Sudan",
+              "land_km2_2023": 631930,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SSD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TCD",
+          "iso2": "TD",
+          "name": "Chad",
+          "evidence": {
+            "record_id": "TCD",
+            "facts": {
+              "game_name": "Chad",
+              "land_km2_2023": 1259200,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TCD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TZA",
+          "iso2": "TZ",
+          "name": "Tanzania",
+          "evidence": {
+            "record_id": "TZA",
+            "facts": {
+              "game_name": "Tanzania",
+              "land_km2_2023": 884000,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TZA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZAF",
+          "iso2": "ZA",
+          "name": "South Africa",
+          "evidence": {
+            "record_id": "ZAF",
+            "facts": {
+              "game_name": "South Africa",
+              "land_km2_2023": 1213090,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZAF/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZMB",
+          "iso2": "ZM",
+          "name": "Zambia",
+          "evidence": {
+            "record_id": "ZMB",
+            "facts": {
+              "game_name": "Zambia",
+              "land_km2_2023": 743390,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZMB/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-africa-1000000",
+      "topic": "land-area",
+      "question": "Name a country in Africa with over 1,000,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 1000000,
+        "region": "Africa"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 11,
+      "answers": [
+        {
+          "iso3": "AGO",
+          "iso2": "AO",
+          "name": "Angola",
+          "evidence": {
+            "record_id": "AGO",
+            "facts": {
+              "game_name": "Angola",
+              "land_km2_2023": 1246700,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AGO/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COD",
+          "iso2": "CD",
+          "name": "Democratic Republic of the Congo",
+          "evidence": {
+            "record_id": "COD",
+            "facts": {
+              "game_name": "Democratic Republic of the Congo",
+              "land_km2_2023": 2267050,
+              "region": "Africa",
+              "source_name": "DR Congo"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "DZA",
+          "iso2": "DZ",
+          "name": "Algeria",
+          "evidence": {
+            "record_id": "DZA",
+            "facts": {
+              "game_name": "Algeria",
+              "land_km2_2023": 2381740,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/DZA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ETH",
+          "iso2": "ET",
+          "name": "Ethiopia",
+          "evidence": {
+            "record_id": "ETH",
+            "facts": {
+              "game_name": "Ethiopia",
+              "land_km2_2023": 1122134.8,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ETH/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "LBY",
+          "iso2": "LY",
+          "name": "Libya",
+          "evidence": {
+            "record_id": "LBY",
+            "facts": {
+              "game_name": "Libya",
+              "land_km2_2023": 1759540,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/LBY/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MLI",
+          "iso2": "ML",
+          "name": "Mali",
+          "evidence": {
+            "record_id": "MLI",
+            "facts": {
+              "game_name": "Mali",
+              "land_km2_2023": 1220190,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MLI/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MRT",
+          "iso2": "MR",
+          "name": "Mauritania",
+          "evidence": {
+            "record_id": "MRT",
+            "facts": {
+              "game_name": "Mauritania",
+              "land_km2_2023": 1030700,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MRT/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "NER",
+          "iso2": "NE",
+          "name": "Niger",
+          "evidence": {
+            "record_id": "NER",
+            "facts": {
+              "game_name": "Niger",
+              "land_km2_2023": 1266700,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/NER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SDN",
+          "iso2": "SD",
+          "name": "Sudan",
+          "evidence": {
+            "record_id": "SDN",
+            "facts": {
+              "game_name": "Sudan",
+              "land_km2_2023": 1868000,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TCD",
+          "iso2": "TD",
+          "name": "Chad",
+          "evidence": {
+            "record_id": "TCD",
+            "facts": {
+              "game_name": "Chad",
+              "land_km2_2023": 1259200,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TCD/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ZAF",
+          "iso2": "ZA",
+          "name": "South Africa",
+          "evidence": {
+            "record_id": "ZAF",
+            "facts": {
+              "game_name": "South Africa",
+              "land_km2_2023": 1213090,
+              "region": "Africa"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ZAF/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-americas-50000000",
+      "topic": "large-population",
+      "question": "Name a country in the Americas with over 50 million people in 2025.",
+      "rule": {
+        "population_2025_above": 50000000,
+        "region": "Americas"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 4,
+      "answers": [
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "population_2025": 212812405,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COL",
+          "iso2": "CO",
+          "name": "Colombia",
+          "evidence": {
+            "record_id": "COL",
+            "facts": {
+              "game_name": "Colombia",
+              "population_2025": 53425635,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COL/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "population_2025": 131946900,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "population_2025": 341784857,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-americas-100000000",
+      "topic": "large-population",
+      "question": "Name a country in the Americas with over 100 million people in 2025.",
+      "rule": {
+        "population_2025_above": 100000000,
+        "region": "Americas"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 3,
+      "answers": [
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "population_2025": 212812405,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "population_2025": 131946900,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "population_2025": 341784857,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-americas-500000",
+      "topic": "land-area",
+      "question": "Name a country in the Americas with over 500,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 500000,
+        "region": "Americas"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 10,
+      "answers": [
+        {
+          "iso3": "ARG",
+          "iso2": "AR",
+          "name": "Argentina",
+          "evidence": {
+            "record_id": "ARG",
+            "facts": {
+              "game_name": "Argentina",
+              "land_km2_2023": 2736690,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ARG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BOL",
+          "iso2": "BO",
+          "name": "Bolivia",
+          "evidence": {
+            "record_id": "BOL",
+            "facts": {
+              "game_name": "Bolivia",
+              "land_km2_2023": 1087959.02,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BOL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "land_km2_2023": 8358140,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CAN",
+          "iso2": "CA",
+          "name": "Canada",
+          "evidence": {
+            "record_id": "CAN",
+            "facts": {
+              "game_name": "Canada",
+              "land_km2_2023": 8788700,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CAN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHL",
+          "iso2": "CL",
+          "name": "Chile",
+          "evidence": {
+            "record_id": "CHL",
+            "facts": {
+              "game_name": "Chile",
+              "land_km2_2023": 742831.64,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COL",
+          "iso2": "CO",
+          "name": "Colombia",
+          "evidence": {
+            "record_id": "COL",
+            "facts": {
+              "game_name": "Colombia",
+              "land_km2_2023": 1109500,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "land_km2_2023": 1943950,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PER",
+          "iso2": "PE",
+          "name": "Peru",
+          "evidence": {
+            "record_id": "PER",
+            "facts": {
+              "game_name": "Peru",
+              "land_km2_2023": 1280000,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "land_km2_2023": 9147420,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "VEN",
+          "iso2": "VE",
+          "name": "Venezuela",
+          "evidence": {
+            "record_id": "VEN",
+            "facts": {
+              "game_name": "Venezuela",
+              "land_km2_2023": 882050,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/VEN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-americas-1000000",
+      "topic": "land-area",
+      "question": "Name a country in the Americas with over 1,000,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 1000000,
+        "region": "Americas"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 8,
+      "answers": [
+        {
+          "iso3": "ARG",
+          "iso2": "AR",
+          "name": "Argentina",
+          "evidence": {
+            "record_id": "ARG",
+            "facts": {
+              "game_name": "Argentina",
+              "land_km2_2023": 2736690,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ARG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BOL",
+          "iso2": "BO",
+          "name": "Bolivia",
+          "evidence": {
+            "record_id": "BOL",
+            "facts": {
+              "game_name": "Bolivia",
+              "land_km2_2023": 1087959.02,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BOL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "BRA",
+          "iso2": "BR",
+          "name": "Brazil",
+          "evidence": {
+            "record_id": "BRA",
+            "facts": {
+              "game_name": "Brazil",
+              "land_km2_2023": 8358140,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BRA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CAN",
+          "iso2": "CA",
+          "name": "Canada",
+          "evidence": {
+            "record_id": "CAN",
+            "facts": {
+              "game_name": "Canada",
+              "land_km2_2023": 8788700,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CAN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "COL",
+          "iso2": "CO",
+          "name": "Colombia",
+          "evidence": {
+            "record_id": "COL",
+            "facts": {
+              "game_name": "Colombia",
+              "land_km2_2023": 1109500,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/COL/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MEX",
+          "iso2": "MX",
+          "name": "Mexico",
+          "evidence": {
+            "record_id": "MEX",
+            "facts": {
+              "game_name": "Mexico",
+              "land_km2_2023": 1943950,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MEX/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PER",
+          "iso2": "PE",
+          "name": "Peru",
+          "evidence": {
+            "record_id": "PER",
+            "facts": {
+              "game_name": "Peru",
+              "land_km2_2023": 1280000,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PER/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "USA",
+          "iso2": "US",
+          "name": "United States",
+          "evidence": {
+            "record_id": "USA",
+            "facts": {
+              "game_name": "United States",
+              "land_km2_2023": 9147420,
+              "region": "Americas"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-asia-50000000",
+      "topic": "large-population",
+      "question": "Name a country in Asia with over 50 million people in 2025.",
+      "rule": {
+        "population_2025_above": 50000000,
+        "region": "Asia"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 13,
+      "answers": [
+        {
+          "iso3": "BGD",
+          "iso2": "BD",
+          "name": "Bangladesh",
+          "evidence": {
+            "record_id": "BGD",
+            "facts": {
+              "game_name": "Bangladesh",
+              "population_2025": 175686899,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BGD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "population_2025": 1406585000,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "population_2025": 285721236,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "population_2025": 1463865525,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IRN",
+          "iso2": "IR",
+          "name": "Iran",
+          "evidence": {
+            "record_id": "IRN",
+            "facts": {
+              "game_name": "Iran",
+              "population_2025": 92417681,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IRN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "JPN",
+          "iso2": "JP",
+          "name": "Japan",
+          "evidence": {
+            "record_id": "JPN",
+            "facts": {
+              "game_name": "Japan",
+              "population_2025": 123366734,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KOR",
+          "iso2": "KR",
+          "name": "South Korea",
+          "evidence": {
+            "record_id": "KOR",
+            "facts": {
+              "game_name": "South Korea",
+              "population_2025": 51684564,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KOR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MMR",
+          "iso2": "MM",
+          "name": "Myanmar",
+          "evidence": {
+            "record_id": "MMR",
+            "facts": {
+              "game_name": "Myanmar",
+              "population_2025": 54850648,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MMR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PAK",
+          "iso2": "PK",
+          "name": "Pakistan",
+          "evidence": {
+            "record_id": "PAK",
+            "facts": {
+              "game_name": "Pakistan",
+              "population_2025": 255219554,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PAK/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PHL",
+          "iso2": "PH",
+          "name": "Philippines",
+          "evidence": {
+            "record_id": "PHL",
+            "facts": {
+              "game_name": "Philippines",
+              "population_2025": 116786962,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PHL/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "THA",
+          "iso2": "TH",
+          "name": "Thailand",
+          "evidence": {
+            "record_id": "THA",
+            "facts": {
+              "game_name": "Thailand",
+              "population_2025": 71619863,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/THA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TUR",
+          "iso2": "TR",
+          "name": "Turkey",
+          "evidence": {
+            "record_id": "TUR",
+            "facts": {
+              "game_name": "Turkey",
+              "population_2025": 85878556,
+              "region": "Asia",
+              "source_name": "Türkiye"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TUR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "VNM",
+          "iso2": "VN",
+          "name": "Vietnam",
+          "evidence": {
+            "record_id": "VNM",
+            "facts": {
+              "game_name": "Vietnam",
+              "population_2025": 101598527,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/VNM/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-asia-100000000",
+      "topic": "large-population",
+      "question": "Name a country in Asia with over 100 million people in 2025.",
+      "rule": {
+        "population_2025_above": 100000000,
+        "region": "Asia"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 8,
+      "answers": [
+        {
+          "iso3": "BGD",
+          "iso2": "BD",
+          "name": "Bangladesh",
+          "evidence": {
+            "record_id": "BGD",
+            "facts": {
+              "game_name": "Bangladesh",
+              "population_2025": 175686899,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/BGD/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "population_2025": 1406585000,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "population_2025": 285721236,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "population_2025": 1463865525,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "JPN",
+          "iso2": "JP",
+          "name": "Japan",
+          "evidence": {
+            "record_id": "JPN",
+            "facts": {
+              "game_name": "Japan",
+              "population_2025": 123366734,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PAK",
+          "iso2": "PK",
+          "name": "Pakistan",
+          "evidence": {
+            "record_id": "PAK",
+            "facts": {
+              "game_name": "Pakistan",
+              "population_2025": 255219554,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PAK/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PHL",
+          "iso2": "PH",
+          "name": "Philippines",
+          "evidence": {
+            "record_id": "PHL",
+            "facts": {
+              "game_name": "Philippines",
+              "population_2025": 116786962,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PHL/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "VNM",
+          "iso2": "VN",
+          "name": "Vietnam",
+          "evidence": {
+            "record_id": "VNM",
+            "facts": {
+              "game_name": "Vietnam",
+              "population_2025": 101598527,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/VNM/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-asia-500000",
+      "topic": "land-area",
+      "question": "Name a country in Asia with over 500,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 500000,
+        "region": "Asia"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 12,
+      "answers": [
+        {
+          "iso3": "AFG",
+          "iso2": "AF",
+          "name": "Afghanistan",
+          "evidence": {
+            "record_id": "AFG",
+            "facts": {
+              "game_name": "Afghanistan",
+              "land_km2_2023": 652230,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/AFG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "land_km2_2023": 9388210,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "land_km2_2023": 1892410.09,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "land_km2_2023": 2973190,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IRN",
+          "iso2": "IR",
+          "name": "Iran",
+          "evidence": {
+            "record_id": "IRN",
+            "facts": {
+              "game_name": "Iran",
+              "land_km2_2023": 1622500,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IRN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KAZ",
+          "iso2": "KZ",
+          "name": "Kazakhstan",
+          "evidence": {
+            "record_id": "KAZ",
+            "facts": {
+              "game_name": "Kazakhstan",
+              "land_km2_2023": 2699700,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KAZ/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MMR",
+          "iso2": "MM",
+          "name": "Myanmar",
+          "evidence": {
+            "record_id": "MMR",
+            "facts": {
+              "game_name": "Myanmar",
+              "land_km2_2023": 652670,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MMR/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MNG",
+          "iso2": "MN",
+          "name": "Mongolia",
+          "evidence": {
+            "record_id": "MNG",
+            "facts": {
+              "game_name": "Mongolia",
+              "land_km2_2023": 1558499.786,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MNG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "PAK",
+          "iso2": "PK",
+          "name": "Pakistan",
+          "evidence": {
+            "record_id": "PAK",
+            "facts": {
+              "game_name": "Pakistan",
+              "land_km2_2023": 770880,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/PAK/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SAU",
+          "iso2": "SA",
+          "name": "Saudi Arabia",
+          "evidence": {
+            "record_id": "SAU",
+            "facts": {
+              "game_name": "Saudi Arabia",
+              "land_km2_2023": 2149690,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SAU/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "THA",
+          "iso2": "TH",
+          "name": "Thailand",
+          "evidence": {
+            "record_id": "THA",
+            "facts": {
+              "game_name": "Thailand",
+              "land_km2_2023": 510890,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/THA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "TUR",
+          "iso2": "TR",
+          "name": "Turkey",
+          "evidence": {
+            "record_id": "TUR",
+            "facts": {
+              "game_name": "Turkey",
+              "land_km2_2023": 769630,
+              "region": "Asia",
+              "source_name": "Türkiye"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/TUR/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-asia-1000000",
+      "topic": "land-area",
+      "question": "Name a country in Asia with over 1,000,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 1000000,
+        "region": "Asia"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 7,
+      "answers": [
+        {
+          "iso3": "CHN",
+          "iso2": "CN",
+          "name": "China",
+          "evidence": {
+            "record_id": "CHN",
+            "facts": {
+              "game_name": "China",
+              "land_km2_2023": 9388210,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/CHN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IDN",
+          "iso2": "ID",
+          "name": "Indonesia",
+          "evidence": {
+            "record_id": "IDN",
+            "facts": {
+              "game_name": "Indonesia",
+              "land_km2_2023": 1892410.09,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IDN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IND",
+          "iso2": "IN",
+          "name": "India",
+          "evidence": {
+            "record_id": "IND",
+            "facts": {
+              "game_name": "India",
+              "land_km2_2023": 2973190,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IND/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "IRN",
+          "iso2": "IR",
+          "name": "Iran",
+          "evidence": {
+            "record_id": "IRN",
+            "facts": {
+              "game_name": "Iran",
+              "land_km2_2023": 1622500,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/IRN/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "KAZ",
+          "iso2": "KZ",
+          "name": "Kazakhstan",
+          "evidence": {
+            "record_id": "KAZ",
+            "facts": {
+              "game_name": "Kazakhstan",
+              "land_km2_2023": 2699700,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/KAZ/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "MNG",
+          "iso2": "MN",
+          "name": "Mongolia",
+          "evidence": {
+            "record_id": "MNG",
+            "facts": {
+              "game_name": "Mongolia",
+              "land_km2_2023": 1558499.786,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/MNG/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "SAU",
+          "iso2": "SA",
+          "name": "Saudi Arabia",
+          "evidence": {
+            "record_id": "SAU",
+            "facts": {
+              "game_name": "Saudi Arabia",
+              "land_km2_2023": 2149690,
+              "region": "Asia"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/SAU/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-large-population-europe-50000000",
+      "topic": "large-population",
+      "question": "Name a country in Europe with over 50 million people in 2025.",
+      "rule": {
+        "population_2025_above": 50000000,
+        "region": "Europe"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 5,
+      "answers": [
+        {
+          "iso3": "DEU",
+          "iso2": "DE",
+          "name": "Germany",
+          "evidence": {
+            "record_id": "DEU",
+            "facts": {
+              "game_name": "Germany",
+              "population_2025": 83522129,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/DEU/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "FRA",
+          "iso2": "FR",
+          "name": "France",
+          "evidence": {
+            "record_id": "FRA",
+            "facts": {
+              "game_name": "France",
+              "population_2025": 68997455,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/FRA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "GBR",
+          "iso2": "GB",
+          "name": "United Kingdom",
+          "evidence": {
+            "record_id": "GBR",
+            "facts": {
+              "game_name": "United Kingdom",
+              "population_2025": 69502000,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/GBR/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "ITA",
+          "iso2": "IT",
+          "name": "Italy",
+          "evidence": {
+            "record_id": "ITA",
+            "facts": {
+              "game_name": "Italy",
+              "population_2025": 58943146,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/ITA/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "RUS",
+          "iso2": "RU",
+          "name": "Russia",
+          "evidence": {
+            "record_id": "RUS",
+            "facts": {
+              "game_name": "Russia",
+              "population_2025": 143513328,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/RUS/indicator/SP.POP.TOTL?date=2025&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo-land-area-europe-500000",
+      "topic": "land-area",
+      "question": "Name a country in Europe with over 500,000 km² of land in 2023.",
+      "rule": {
+        "land_km2_2023_above": 500000,
+        "region": "Europe"
+      },
+      "scope": "193 UN members. Geography snapshot 2026-12-28. Population figures use 2025.",
+      "answer_count": 3,
+      "answers": [
+        {
+          "iso3": "FRA",
+          "iso2": "FR",
+          "name": "France",
+          "evidence": {
+            "record_id": "FRA",
+            "facts": {
+              "game_name": "France",
+              "land_km2_2023": 538950,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/FRA/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "RUS",
+          "iso2": "RU",
+          "name": "Russia",
+          "evidence": {
+            "record_id": "RUS",
+            "facts": {
+              "game_name": "Russia",
+              "land_km2_2023": 16376870,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/RUS/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        },
+        {
+          "iso3": "UKR",
+          "iso2": "UA",
+          "name": "Ukraine",
+          "evidence": {
+            "record_id": "UKR",
+            "facts": {
+              "game_name": "Ukraine",
+              "land_km2_2023": 579400,
+              "region": "Europe"
+            },
+            "sources": [
+              "https://github.com/unicode-org/cldr/blob/main/common/supplemental/supplementalData.xml",
+              "https://api.worldbank.org/v2/country/UKR/indicator/AG.LND.TOTL.K2?date=2023&format=json"
+            ],
+            "basis": "computed"
+          }
+        }
+      ]
     }
   ]
 }
