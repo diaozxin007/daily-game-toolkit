@@ -148,8 +148,6 @@ Of 8,063 questions with multiple answers, 473 lack comparable [visibility data](
 
 ### Answer matching · Blind test 06
 
-> **The updated packs matched 65 more responses when we replayed the same 1,251 inputs.** The direct match rate rose from 80.1% (1,002 matches) to 85.3% (1,067). Gains included **21 more rare answers and 25 more list entries**.
-
 **Test size** — We gave both models the same 400 English questions without an answer key and disabled typo correction. We counted each question answered at least once and counted each non-empty list entry separately.
 
 | Model | Questions answered | Non-empty responses |
