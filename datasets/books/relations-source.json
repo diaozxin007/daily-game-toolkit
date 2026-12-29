@@ -1,0 +1,552 @@
+{
+  "aliases": {
+    "Q145": [
+      "United Kingdom of Great Britain and Northern Ireland"
+    ],
+    "Q15228": [
+      "Lord of the Rings",
+      "LotR"
+    ],
+    "Q173998": [
+      "Ronald Bilius \"Ron\" Weasley"
+    ],
+    "Q174009": [
+      "Hermione",
+      "Hermy"
+    ],
+    "Q1978": [
+      "PEI",
+      "P.E.I."
+    ],
+    "Q213167": [
+      "Percy Jackson and the Olympians"
+    ],
+    "Q27902552": [
+      "Josephine March",
+      "Jo Bhaer",
+      "Josephine Bhaer"
+    ],
+    "Q30": [
+      "United States of America"
+    ],
+    "Q3899725": [
+      "Perseus Jackson"
+    ],
+    "Q60": [
+      "City of New York",
+      "NY City"
+    ],
+    "Q8337": [
+      "Harry Potter series"
+    ],
+    "Q84707691": [
+      "Margaret March"
+    ],
+    "Q84707776": [
+      "Laurie Laurence"
+    ],
+    "Q84708528": [
+      "Elizabeth March"
+    ],
+    "Q84708562": [
+      "Amy Curtis March",
+      "Amy Laurence"
+    ]
+  },
+  "character_fixes": {
+    "Q185118": {
+      "Q1979876": "Q27926971"
+    },
+    "Q901384": {
+      "Q16730114": "Q10367000"
+    }
+  },
+  "date": "2026-12-29",
+  "extra": {
+    "Q101444549": {
+      "P179": {
+        "Q24930052": "The Mirror Visitor"
+      }
+    },
+    "Q104881034": {
+      "P179": {
+        "Q129567468": "Thursday Murder Club"
+      }
+    },
+    "Q1067484": {
+      "P674": {
+        "Q78911525": "Hare",
+        "Q78911526": "Tortoise"
+      }
+    },
+    "Q108089937": {
+      "P179": {
+        "Q55637812": "Winternight trilogy"
+      }
+    },
+    "Q111913999": {
+      "P840": {
+        "Q270": "Warsaw",
+        "Q483134": "Korean Peninsula"
+      }
+    },
+    "Q1140678": {
+      "P179": {
+        "Q2316684": "canon of Sherlock Holmes",
+        "Q392147": "The Adventures of Sherlock Holmes"
+      },
+      "P674": {
+        "Q187349": "Dr. Watson",
+        "Q4653": "Sherlock Holmes",
+        "Q6310867": "Inspector Bradstreet"
+      },
+      "P840": {
+        "Q84": "London"
+      }
+    },
+    "Q1147949": {
+      "P179": {
+        "Q2278897": "The Warlord Chronicles"
+      },
+      "P674": {
+        "Q10336945": "Nimue",
+        "Q188044": "Merlin",
+        "Q215681": "Lancelot",
+        "Q272054": "Guinevere",
+        "Q321305": "Morgan le Fay",
+        "Q3705853": "Derfel Cadarn",
+        "Q45792": "King Arthur",
+        "Q831462": "Galahad"
+      },
+      "P840": {
+        "Q23666": "Great Britain"
+      }
+    },
+    "Q1164079": {
+      "P674": {
+        "Q105036654": "Pisthetaerus"
+      },
+      "P840": {
+        "Q71076177": "Cloud cuckoo land"
+      }
+    },
+    "Q1171407": {
+      "P840": {
+        "Q21": "England"
+      }
+    },
+    "Q11883": {
+      "P179": {
+        "Q1281967": "Hans Christian Andersen bibliography"
+      }
+    },
+    "Q1200454": {
+      "P179": {
+        "Q1281967": "Hans Christian Andersen bibliography"
+      }
+    },
+    "Q1213525": {
+      "P840": {
+        "Q15": "Africa"
+      }
+    },
+    "Q1217608": {
+      "P674": {
+        "Q11974614": "Hedvig Ekdal",
+        "Q131320002": "Bookkeeper Gråberg",
+        "Q63649991": "Håkon Werle",
+        "Q63649994": "Gregers Werle",
+        "Q63649995": "Old Ekdal",
+        "Q63649997": "Hjalmar Ekdal",
+        "Q63649999": "Gina Ekdal",
+        "Q63650003": "Mrs. Sørby",
+        "Q63650005": "Doctor Relling",
+        "Q63650007": "Molvik",
+        "Q63650014": "Pettersen",
+        "Q63650015": "Jensen",
+        "Q63650017": "Mr. Balle",
+        "Q63650019": "Mr. Flor"
+      }
+    },
+    "Q1448153": {
+      "P840": {
+        "Q1384": "New York"
+      }
+    },
+    "Q16952028": {
+      "P179": {
+        "Q608999": "CHERUB"
+      }
+    },
+    "Q18393778": {
+      "P179": {
+        "Q137598364": "Red Rising Trilogy",
+        "Q79053462": "Red Rising Saga"
+      }
+    },
+    "Q1992620": {
+      "P840": {
+        "Q23156": "Devon"
+      }
+    },
+    "Q21539979": {
+      "P179": {
+        "Q15139083": "The Lunar Chronicles"
+      }
+    },
+    "Q21624970": {
+      "P179": {
+        "Q25348581": "The Raven Cycle"
+      },
+      "P674": {
+        "Q109166860": "Blue Sargent",
+        "Q109169153": "Richard Gansey III",
+        "Q109303168": "Ronan Lynch",
+        "Q109303628": "Adam Parrish"
+      },
+      "P840": {
+        "Q16363493": "fictional forest",
+        "Q5715893": "Henrietta"
+      }
+    },
+    "Q2301826": {
+      "P840": {
+        "Q1355": "Bengaluru",
+        "Q668": "India"
+      }
+    },
+    "Q2410046": {
+      "P179": {
+        "Q1540209": "The Keys to the Kingdom"
+      }
+    },
+    "Q2541411": {
+      "P840": {
+        "Q29": "Spain"
+      }
+    },
+    "Q2603401": {
+      "P840": {
+        "Q27468": "Eastern Europe"
+      }
+    },
+    "Q2610619": {
+      "P840": {
+        "Q3240725": "Britannia"
+      }
+    },
+    "Q28419642": {
+      "P179": {
+        "Q115819178": "The Gray Man"
+      }
+    },
+    "Q3028046": {
+      "P179": {
+        "Q1540209": "The Keys to the Kingdom"
+      }
+    },
+    "Q3177964": {
+      "P179": {
+        "Q1540209": "The Keys to the Kingdom"
+      }
+    },
+    "Q3267492": {
+      "P179": {
+        "Q1540209": "The Keys to the Kingdom"
+      }
+    },
+    "Q3294967": {
+      "P179": {
+        "Q970160": "Mars trilogy"
+      }
+    },
+    "Q3294969": {
+      "P179": {
+        "Q970160": "Mars trilogy"
+      }
+    },
+    "Q3294970": {
+      "P179": {
+        "Q970160": "Mars trilogy"
+      }
+    },
+    "Q3306399": {
+      "P179": {
+        "Q1540209": "The Keys to the Kingdom"
+      }
+    },
+    "Q3428339": {
+      "P179": {
+        "Q5400672": "Little House on the Prairie"
+      },
+      "P840": {
+        "Q1211": "South Dakota"
+      }
+    },
+    "Q3470757": {
+      "P179": {
+        "Q1540209": "The Keys to the Kingdom"
+      }
+    },
+    "Q3489766": {
+      "P179": {
+        "Q1540209": "The Keys to the Kingdom"
+      }
+    },
+    "Q3730865": {
+      "P840": {
+        "Q23240": "Essex"
+      }
+    },
+    "Q3793481": {
+      "P179": {
+        "Q7767382": "The Sunday Philosophy Club"
+      },
+      "P840": {
+        "Q23436": "Edinburgh"
+      }
+    },
+    "Q3795974": {
+      "P840": {
+        "Q84": "London"
+      }
+    },
+    "Q461026": {
+      "P179": {
+        "Q2316684": "canon of Sherlock Holmes",
+        "Q392147": "The Adventures of Sherlock Holmes"
+      },
+      "P674": {
+        "Q4653": "Sherlock Holmes"
+      },
+      "P840": {
+        "Q84": "London"
+      }
+    },
+    "Q462373": {
+      "P840": {
+        "Q30": "United States"
+      }
+    },
+    "Q4657543": {
+      "P840": {
+        "Q163": "Yorkshire"
+      }
+    },
+    "Q55635068": {
+      "P674": {
+        "Q1361956": "Joseph Petrosino"
+      },
+      "P840": {
+        "Q60": "New York City"
+      }
+    },
+    "Q559330": {
+      "P179": {
+        "Q18380271": "The Century Trilogy"
+      },
+      "P840": {
+        "Q21": "England"
+      }
+    },
+    "Q60749155": {
+      "P179": {
+        "Q55637812": "Winternight trilogy"
+      }
+    },
+    "Q6445771": {
+      "P840": {
+        "Q812": "Florida"
+      }
+    },
+    "Q7093534": {
+      "P179": {
+        "Q58878965": "Thursday Next"
+      }
+    },
+    "Q743194": {
+      "P674": {
+        "Q5461920": "Florizel",
+        "Q6526741": "Leontes",
+        "Q7167694": "Perdita"
+      }
+    },
+    "Q7718461": {
+      "P179": {
+        "Q2305629": "Adam Dalgliesh"
+      }
+    },
+    "Q7738173": {
+      "P840": {
+        "Q84": "London"
+      }
+    },
+    "Q7752511": {
+      "P840": {
+        "Q99": "California"
+      }
+    },
+    "Q7762325": {
+      "P840": {
+        "Q60": "New York City"
+      }
+    },
+    "Q7767261": {
+      "P179": {
+        "Q524957": "The Fionavar Tapestry"
+      }
+    },
+    "Q7774551": {
+      "P840": {
+        "Q21": "England"
+      }
+    },
+    "Q97194506": {
+      "P179": {
+        "Q142837416": "Susan Ryeland"
+      }
+    }
+  },
+  "objects": {
+    "hp-the-elder-wand": {
+      "aliases": [
+        "Elder Wand"
+      ],
+      "name": "The Elder Wand",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-elder-wand",
+      "work": "Q46887"
+    },
+    "hp-the-goblet-of-fire": {
+      "aliases": [
+        "Goblet of Fire"
+      ],
+      "name": "The Goblet of Fire",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-goblet-of-fire",
+      "work": "Q46751"
+    },
+    "hp-the-invisibility-cloak": {
+      "aliases": [
+        "Invisibility Cloak",
+        "Cloak of Invisibility"
+      ],
+      "name": "The Invisibility Cloak",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-invisibility-cloak",
+      "work": "Q43361"
+    },
+    "hp-the-marauders-map": {
+      "aliases": [
+        "Marauder's Map",
+        "Marauders Map"
+      ],
+      "name": "The Marauder's Map",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-marauders-map",
+      "work": "Q47598"
+    },
+    "hp-the-mirror-of-erised": {
+      "aliases": [
+        "Mirror of Erised"
+      ],
+      "name": "The Mirror of Erised",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-mirror-of-erised",
+      "work": "Q43361"
+    },
+    "hp-the-philosophers-stone": {
+      "aliases": [
+        "Philosopher's Stone",
+        "Sorcerer's Stone",
+        "The Sorcerer's Stone"
+      ],
+      "name": "The Philosopher's Stone",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-philosophers-stone",
+      "work": "Q43361"
+    },
+    "hp-the-resurrection-stone": {
+      "aliases": [
+        "Resurrection Stone"
+      ],
+      "name": "The Resurrection Stone",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-resurrection-stone",
+      "work": "Q46887"
+    },
+    "hp-the-sorting-hat": {
+      "aliases": [
+        "Sorting Hat"
+      ],
+      "name": "The Sorting Hat",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-sorting-hat",
+      "work": "Q43361"
+    },
+    "hp-the-sword-of-gryffindor": {
+      "aliases": [
+        "Sword of Gryffindor",
+        "Gryffindor's Sword"
+      ],
+      "name": "The Sword of Gryffindor",
+      "source": "https://www.harrypotter.com/fact-file/objects/the-sword-of-gryffindor",
+      "work": "Q47209"
+    },
+    "hp-time-turner": {
+      "aliases": [
+        "Time Turner"
+      ],
+      "name": "Time-Turner",
+      "source": "https://www.harrypotter.com/fact-file/objects/time-turner",
+      "work": "Q47598"
+    }
+  },
+  "short_forms": {
+    "Q145": [
+      "UK",
+      "U.K."
+    ],
+    "Q173998": [
+      "Ron"
+    ],
+    "Q2075740": [
+      "Annabeth"
+    ],
+    "Q213167": [
+      "PJO"
+    ],
+    "Q2414544": [
+      "Grover"
+    ],
+    "Q27902552": [
+      "Jo"
+    ],
+    "Q27924622": [
+      "Hogwarts"
+    ],
+    "Q30": [
+      "US",
+      "USA",
+      "U.S.",
+      "U.S.A."
+    ],
+    "Q3244512": [
+      "Harry"
+    ],
+    "Q3899725": [
+      "Percy"
+    ],
+    "Q60": [
+      "NYC"
+    ],
+    "Q65": [
+      "LA",
+      "L.A."
+    ],
+    "Q712548": [
+      "Dumbledore"
+    ],
+    "Q84707691": [
+      "Meg"
+    ],
+    "Q84708528": [
+      "Beth"
+    ],
+    "Q84708562": [
+      "Amy"
+    ]
+  }
+}

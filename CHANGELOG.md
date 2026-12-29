@@ -1,5 +1,9 @@
 # Daily Game Toolkit changelog
 
+## Unreleased · Book relationships
+
+- Query books by character, location, series or object and retrieve linked entities by work or series volume. See the [runnable examples](examples/book-relations.mjs) and [coverage limits](datasets/books/credits.md#typed-relationships). The graph adds candidate answers without changing daily packs.
+
 ## Unreleased · Book entities and title clues
 
 - Added 96 [content tags](datasets/books/credits.md#book-content-tags) across 671 works, with separate evidence for subject statements and genre mappings. Existing question packs are unchanged by this tagging step.

@@ -224,3 +224,37 @@ test('seven-question rounds vary clues across sports, geography and history',()=
     }
   }
 })
+
+test('book relations round-trip by typed ID and preserve evidence',async()=>{
+  const {indexBooks}=await import('../dist/index.js')
+  const graph=read('datasets/books/relations.json')
+  const works=read('datasets/books/entities.json')
+  const index=indexBooks(works,graph)
+  for(const [work,links] of Object.entries(graph.links)){
+    for(const kind of Object.keys(links)){
+      for(const a of index.forWork(work,kind)){
+        assert.equal(index.worksFor(kind,a.id).find(x=>x.id===work).source,a.source)
+      }
+    }
+  }
+  const match=(answers,input)=>matchAnswer({answers},input)
+  const little=index.forWork('Q523076','character')
+  assert.equal(match(little,'Jo').answer.id,'Q27902552')
+  assert.equal(match(little,'Hermione').status,'unknown')
+  assert.equal(match(index.forSeries('Q213167','character',1),'Annabeth').answer.id,'Q2075740')
+  assert.equal(match(index.forSeries('Q8337','character'),'Hermione').answer.id,'Q174009')
+  assert.equal(match(index.forWork('Q43361','location'),'Hogwarts').answer.id,'Q27924622')
+  assert.equal(match(index.forWork('Q43361','series'),'Harry Potter series').answer.id,'Q8337')
+  const items=index.forSeries('Q8337','object')
+  assert.equal(items.length,10)
+  assert.equal(match(items,'Marauder’s Map').answer.id,'hp-the-marauders-map')
+  assert.equal(match(index.forSeries('Q8337','object',1),'Time Turner').status,'unknown')
+  assert.equal(match(index.forWork('Q819101','character'),'Death').answer.id,'book-thief-death')
+  assert.ok(!index.worksFor('character','Q1984009').some(a=>a.id==='Q819101'))
+  assert.ok(index.worksFor('character','Q10367000').some(a=>a.id==='Q901384'))
+  assert.throws(()=>index.worksFor('character','Q16730114'))
+  const devon=index.forWork(Object.keys(works).find(k=>works[k].name==='And Then There Were None'),'location')
+  assert.equal(match(devon,'Devon').status,'ambiguous')
+  assert.equal(index.worksFor('series','Q8337').length,7)
+  assert.throws(()=>index.forWork('missing','character'))
+})

@@ -186,6 +186,8 @@
     "datasets/books/credits.json": "580fc65f5a61d13acd69ceb2a4c8c91fce95caa64ecbf68af97b83fd5e0d7bdf",
     "datasets/books/entities.json": "ead6a993fda5d4fbbbfc0941007688721b0bd056b53012afc1b806f5ab0f8f03",
     "datasets/books/records.json": "3137a67ce423b998646a5677b1400e4d47576016bb1ed8235bae8267edd8f145",
+    "datasets/books/relations-source.json": "4fd51f1e5cff38323fd2c6728b2d6aae068f75c8cfa44c2cf61f0d31bb982140",
+    "datasets/books/relations.json": "8072df56aa83a8d53536915c134615ef2f5cfd604fcb21dd8cb3349a2f685d92",
     "datasets/books/subjects.json": "551a1f3879fdbd1e26007a9a5e31204a5675cf61f42aa3c3aac7af91809c1578",
     "datasets/books/wikidata.json.gz": "e786ec05d56b39900f83194dc51e5113b8a9cbc9819e85311f1ac95a1e8011a3",
     "datasets/geography/countries.json": "4d8dbb5bd9d6c38950b30ae238bdb0f2ffaad0df64c58a13e50897238222fdbb",

@@ -59,3 +59,17 @@ SELECT DISTINCT ?work ?subject ?label WHERE {
 ```
 
 Keep raw subjects in `tags.subjects`. Use `tags.content` to group works by reader interests. Each label has one or more entries in `content_evidence`. P921 identifies a subject by ID. P136 identifies an editorial mapping from a specific genre. Neither is a verified plot summary. Missing tags mean unknown. Title tokens never assign content. Check evidence before making an answer key.
+
+## Typed relationships
+
+From a full checkout run `python3 -B book_relations.py` after rebuilding books, then `python3 -B verify.py`. Run `npm run build && node examples/book-relations.mjs` for [four free-text examples](../../examples/book-relations.mjs). Load [works](entities.json) and [relations](relations.json) together with `indexBooks(works, relations)`. The SDK builds the reverse index in memory. The two data files are repository assets outside the npm runtime and normal question pack downloads.
+
+| Call | Candidates |
+| --- | --- |
+| `forWork(workId, kind)` | Characters, locations, series or objects for one work |
+| `worksFor(kind, id)` | Works linked to a typed entity |
+| `forSeries(seriesId, kind, volume?)` | Union across linked works, deduplicated by ID. A numbered query requires a recorded volume for that series. |
+
+Use the returned answers with `matchAnswer` or a reviewed Classic question. Coverage is partial. Unknown answers require review. No new rarity scores are implied. A named object has a documented example work, not an exhaustive list of appearances. Identical labels can denote different entities. Preserve ambiguous matches.
+
+The base Wikidata snapshot supplies P674 (character), P840 (narrative location), P179 (series) and series-specific P1545 (ordinal). [Supplemental IDs](relations-source.json) include additional Wikidata statements and selected English aliases. Short forms are editorial inputs scoped to the linked entity. Each object links to its Harry Potter encyclopedia entry. Character fixes replace the American academic Q16730114 with the series character Q10367000 for The Sea of Monsters and collapse the historical pirate Q1979876 into the fictional Q27926971 for Treasure Island. The Book Thief's Death has a local ID separate from Discworld. Existing answer packs remain unchanged.

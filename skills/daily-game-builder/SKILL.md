@@ -26,6 +26,8 @@ Keep the kind field for seven-question sports, geography and history rounds. Use
 
 Review prompts with the intended audience. Check comprehension within three seconds, recall of one answer within ten, meaningful choice, incentive to search memory for rarer answers, and evidence for each answer. Report untested timing as unknown. Record difficulty separately from audience fit and enjoyment.
 
+For a full repository checkout, see examples/book-relations.mjs for work, character, location, series and object lookups. Keep the relation kind and ID together. Treat results as incomplete candidates for review and keep ambiguous matches unresolved. These data files are separate from the CLI packs.
+
 ## Connecting the SDK
 
 Copy index.ts, packs.ts, daily.ts, matching.ts and packs.lock.json from scripts/ into a source directory in the app. Keep the imports together. Use a bundler supporting .ts imports or TypeScript 5.7+ with rewriteRelativeImportExtensions and resolveJsonModule. No Python or runtime dependencies are needed for gameplay.

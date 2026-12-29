@@ -5,8 +5,10 @@ import json
 from urllib.parse import urlsplit
 from build import ROOT, DATA, SPORTS, PACKS, generate, read, build, norm
 from quiz import lookup
+from book_relations import relations
 
 def check():
+    assert read(DATA/'books/relations.json') == relations(), 'Rebuild book_relations.py'
     reviewed = read(DATA/'reviewed.json')
     citations = {a['source'] for item in reviewed['supplements'].values()
                  for a in item['answers']}
