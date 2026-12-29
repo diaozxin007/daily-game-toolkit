@@ -1,9 +1,9 @@
 {
   "totals": {
-    "questions": 17234,
-    "answer_links": 145057,
-    "aliases": 52303,
-    "scored": 6671
+    "questions": 15566,
+    "answer_links": 143974,
+    "aliases": 52499,
+    "scored": 6526
   },
   "unique_players": 1434,
   "packs": {
@@ -30,31 +30,35 @@
       "sha256": "03d5c648ec883abc6b87aee64a21b964ffee614e1f8b9a2b23e4ae480405ada9"
     },
     "books": {
-      "questions": 3553,
-      "answer_links": 9477,
-      "aliases": 1971,
-      "scored": 505,
+      "questions": 365,
+      "answer_links": 6831,
+      "aliases": 2153,
+      "scored": 360,
       "hosts": [
-        "cr.middlebury.edu",
-        "en.wikipedia.org",
-        "etc.usf.edu",
-        "ianfleming.com",
         "shop.roalddahl.com",
         "www.abc.net.au",
-        "www.betweenthecovers.com",
         "www.cslewis.com",
-        "www.editionsdelondres.com",
         "www.glukhovsky.com",
         "www.harrypotter.com",
-        "www.lemonysnicket.com",
-        "www.loc.gov",
         "www.penguinrandomhouse.com",
-        "www.sparknotes.com",
         "www.thebooktrail.com",
-        "www.themorgan.org",
         "www.wikidata.org"
       ],
-      "sha256": "3547d6c5c3a57e9910937de752320c9df07b6481bce4515953c26ed6a0a66f52"
+      "sha256": "c6d1bcdf23dda6131e83f61b55d828a037f8dc1d7c92576b331b20739cc7a233"
+    },
+    "books-classic": {
+      "questions": 1520,
+      "answer_links": 1563,
+      "aliases": 14,
+      "scored": 0,
+      "hosts": [
+        "cr.middlebury.edu",
+        "www.editionsdelondres.com",
+        "www.lemonysnicket.com",
+        "www.loc.gov",
+        "www.wikidata.org"
+      ],
+      "sha256": "9ca684d36af36f9208cca03e9880c608a7a194f0685cc25d04813d66d8562858"
     },
     "history": {
       "questions": 62,
@@ -178,7 +182,7 @@
     "datasets/movies/credits.json": "d6d5cdf0ed47d8c0a79df571c82699e8d00e1ec361f7369258ff8cce0842d3cf",
     "datasets/movies/records.json": "a706a943e279631dd28bcee797bd88844deeb8ec9dbd69e1baff30646bc28e47",
     "datasets/movies/wikidata.json.gz": "df5699ae6d2965eaaafd5628a270215abeea7bc5fb4fa7d7e7bd818ad8a6cfcb",
-    "datasets/reviewed.json": "4d87091fb8e209ab8890b3b02009fc14f16bb2f215e7fb99ff14ee1b0ad1d1a2",
+    "datasets/reviewed.json": "2fe68d764f89882c1db05e8e6a941e0c1e4cb807f793156e2f0944e277d0a114",
     "datasets/soccer/affiliations.json": "02029e711042ddde34c4ead5ca691ba9160d250a1094516b225dc073a83406ee",
     "datasets/soccer/players.json": "855ee062763498f81afc1a47f66c44bbe7337c03f1c54c80a707b62b0fd91e1e",
     "datasets/soccer/records.json": "d51068bf54cbbeb223b2122468ed11f43895cd627e21142d55bc7aba35d5985f",

@@ -478,29 +478,6 @@
         }
       ]
     },
-    "books-group-54f246417bbd5463": {
-      "prompt": "Name a book in this collection with an earliest listed publication year of 1920.",
-      "answers": [
-        {
-          "name": "Main Street",
-          "source": "https://etc.usf.edu/lit2go/38/main-street/481/foreword/",
-          "facts": {
-            "record_id": "extra-613bbd9643834c88",
-            "year": 1920
-          },
-          "aliases": []
-        },
-        {
-          "name": "Women in Love",
-          "source": "https://www.betweenthecovers.com/btc/reference_library/title/1032643",
-          "facts": {
-            "record_id": "extra-9b48dd1f364720b1",
-            "year": 1920
-          },
-          "aliases": []
-        }
-      ]
-    },
     "soccer-group-8335f2bb883c18d5": {
       "prompt": "Name a soccer player in this collection affiliated with AS Saint-Étienne.",
       "answers": [
@@ -769,38 +746,6 @@
             "record_id": "extra-ff4d3dcfa5625ed2",
             "team": "San Francisco 49ers",
             "team_id": "Q337758"
-          },
-          "aliases": []
-        }
-      ]
-    },
-    "books-group-092789a1074f7c77": {
-      "prompt": "Name a book in this collection with an earliest listed publication year of 1964.",
-      "answers": [
-        {
-          "name": "Harriet the Spy",
-          "source": "https://en.wikipedia.org/wiki/Harriet_the_Spy",
-          "facts": {
-            "record_id": "extra-7c0005e54e94fc8d",
-            "year": 1964
-          },
-          "aliases": []
-        },
-        {
-          "name": "Herzog",
-          "source": "https://www.themorgan.org/printed-books/87666",
-          "facts": {
-            "record_id": "extra-776994d74e76f225",
-            "year": 1964
-          },
-          "aliases": []
-        },
-        {
-          "name": "You Only Live Twice",
-          "source": "https://ianfleming.com/book/you-only-live-twice/",
-          "facts": {
-            "record_id": "extra-cb2f0320b29dc2d4",
-            "year": 1964
           },
           "aliases": []
         }
@@ -1104,20 +1049,6 @@
         }
       ]
     },
-    "books-group-c44380957300110f": {
-      "prompt": "Name a book in this collection with an earliest listed publication year of 1942.",
-      "answers": [
-        {
-          "name": "The Myth of Sisyphus",
-          "source": "https://www.sparknotes.com/philosophy/sisyphus/",
-          "facts": {
-            "record_id": "extra-9bfc581c5f47792f",
-            "year": 1942
-          },
-          "aliases": []
-        }
-      ]
-    },
     "baseball-group-e908ad6c04845d79": {
       "prompt": "Name a baseball player in this collection affiliated with Athletics.",
       "answers": [
@@ -1167,6 +1098,77 @@
             "record_id": "extra-36bba58994753816",
             "team": "Ole Miss Rebels football",
             "team_id": "Q7085897"
+          },
+          "aliases": []
+        }
+      ]
+    }
+  },
+  "archived_publication_year_groups": {
+    "books-group-54f246417bbd5463": {
+      "prompt": "Name a book in this collection with an earliest listed publication year of 1920.",
+      "answers": [
+        {
+          "name": "Main Street",
+          "source": "https://etc.usf.edu/lit2go/38/main-street/481/foreword/",
+          "facts": {
+            "record_id": "extra-613bbd9643834c88",
+            "year": 1920
+          },
+          "aliases": []
+        },
+        {
+          "name": "Women in Love",
+          "source": "https://www.betweenthecovers.com/btc/reference_library/title/1032643",
+          "facts": {
+            "record_id": "extra-9b48dd1f364720b1",
+            "year": 1920
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-092789a1074f7c77": {
+      "prompt": "Name a book in this collection with an earliest listed publication year of 1964.",
+      "answers": [
+        {
+          "name": "Harriet the Spy",
+          "source": "https://en.wikipedia.org/wiki/Harriet_the_Spy",
+          "facts": {
+            "record_id": "extra-7c0005e54e94fc8d",
+            "year": 1964
+          },
+          "aliases": []
+        },
+        {
+          "name": "Herzog",
+          "source": "https://www.themorgan.org/printed-books/87666",
+          "facts": {
+            "record_id": "extra-776994d74e76f225",
+            "year": 1964
+          },
+          "aliases": []
+        },
+        {
+          "name": "You Only Live Twice",
+          "source": "https://ianfleming.com/book/you-only-live-twice/",
+          "facts": {
+            "record_id": "extra-cb2f0320b29dc2d4",
+            "year": 1964
+          },
+          "aliases": []
+        }
+      ]
+    },
+    "books-group-c44380957300110f": {
+      "prompt": "Name a book in this collection with an earliest listed publication year of 1942.",
+      "answers": [
+        {
+          "name": "The Myth of Sisyphus",
+          "source": "https://www.sparknotes.com/philosophy/sisyphus/",
+          "facts": {
+            "record_id": "extra-9bfc581c5f47792f",
+            "year": 1942
           },
           "aliases": []
         }

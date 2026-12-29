@@ -10,7 +10,7 @@ Build a Krillion-like daily trivia game with the **AI Skill and TypeScript SDK**
 
 | Developer question | What you get |
 |---|---|
-| Where do I get questions and answers? | [Eight packs](#packs) with 17,234 English questions and a source for each accepted answer. 6,661 questions are ready for rare-answer play. |
+| Where do I get questions and answers? | [Nine packs across eight subjects](#packs) with 15,566 English questions and a source for each accepted answer. 6,516 questions are ready for rare-answer play. |
 | How do I judge free-text answers? | The [matcher](#matching) checks names and aliases first, then Latin accent variants. Players can confirm optional spelling suggestions. |
 | How do I score rarity before anyone plays? | The [scorer](#rarity) compares Wikimedia sitelink counts within each question and awards a 0–100 point bonus. |
 
@@ -84,14 +84,19 @@ Expect `matched` and 30 points. For seven daily questions, pass the full `pack` 
 | Pack | Prompts | Answer links | Scored questions | Rare mode |
 |---|---:|---:|---:| ---: |
 | [movies](bank/movies.json) | 6,794 | 112,400 | 3,738 | 3,737 |
-| [books](bank/books.json) | 3,553 | 9,477 | 505 | 505 |
+| [books](bank/books.json) | 365 | 6,831 | 360 | 360 |
+| [books-classic](bank/books-classic.json) | 1,520 | 1,563 | 0 | 0 |
 | [history](bank/history.json) | 62 | 90 | 0 | 0 |
 | [soccer](bank/soccer.json) | 2,090 | 8,778 | 840 | 840 |
 | [baseball](bank/baseball.json) | 1,518 | 3,877 | 423 | 419 |
 | [basketball](bank/basketball.json) | 1,655 | 5,309 | 564 | 564 |
 | [american-football](bank/american-football.json) | 1,311 | 2,620 | 350 | 345 |
 | [geography](bank/geography.json) | 251 | 2,506 | 251 | 251 |
-| Total | 17,234 | 145,057 | 6,671 | 6,661 |
+| Total | 15,566 | 143,974 | 6,526 | 6,516 |
+
+**Choosing book prompts.** Use `books` for title choices by author, character, setting, genre or title word. Use `books-classic` with `mode: "classic"` to name a credited author. Some works have multiple accepted authors. Publication dates stay in the source data.
+
+**Playability review.** Test with the intended audience. Can they understand the prompt in three seconds and recall one answer in ten? Can they choose among answers and think of a less familiar one for more points? Can each answer be checked against a source? These times are playtest targets. Record audience and difficulty separately from enjoyment.
 
 Profile counts below refer to the core sample. [Supplemental credits and team histories](SOURCES.md#relationship-coverage) expand accepted answers without requiring full profiles.
 
@@ -101,10 +106,10 @@ The collection covers 193 countries, 33 historical records, 1,520 literary works
 
 ### Which mode should I use?
 
-- **Classic** (`mode: "classic"`) accepts all 17,234 questions and awards 10 points per correct answer. Use it for history.
+- **Classic** (`mode: "classic"`) accepts all 15,566 questions and awards 10 points per correct answer. Use it for history.
 - **Rare answer** (`mode: "rare-answer"`, the default) includes all 251 geography questions and 2,168 questions across the four sports packs.
 
-Of 7,116 questions with multiple answers, 445 lack comparable [visibility data](SOURCES.md#visibility-snapshot) for at least one answer. That leaves 6,671 scored questions. On nine team questions and one film question, every answer earns the same bonus. The default selector skips those ten, leaving **6,661 questions** where the choice of answer affects the score.
+Of 6,968 questions with multiple answers, 442 lack comparable [visibility data](SOURCES.md#visibility-snapshot) for at least one answer. That leaves 6,526 scored questions. On nine team questions and one film question, every answer earns the same bonus. The default selector skips those ten, leaving **6,516 questions** where the choice of answer affects the score.
 
 ### How are the packs built?
 

@@ -12,7 +12,7 @@ from quiz import norm, build
 
 DATA = ROOT/'datasets'
 SPORTS = ('soccer','baseball','basketball','american-football')
-PACKS = ('movies','books','history',*SPORTS,'geography')
+PACKS = ('movies','books','books-classic','history',*SPORTS,'geography')
 
 def read(path):
     return json.loads(path.read_text(encoding='utf8'))
@@ -147,6 +147,13 @@ def generate(pack):
         raise ValueError(f'Orphan supplements: {list(extras)}')
 
 
+TITLE_WORDS = {
+    'an animal name': set('bear bears bird birds cat cats cow cows crow crows deer dog dogs duck ducks eagle eagles elephant elephants fish fox foxes frog frogs goose hare hawk horse horses lamb lambs lion lions mice monkey monkeys mouse owl owls pig pigs rabbit rabbits rat rats raven ravens shark sharks snake snakes spider spiders tiger tigers whale whales wolf wolves'.split()),
+    'a color word': set('black white red blue green yellow orange purple pink brown grey gray violet scarlet crimson gold silver'.split()),
+    'a season': {'spring','summer','autumn','winter'},
+    'a day of the week': set('monday tuesday wednesday thursday friday saturday sunday'.split()),
+}
+
 def base_questions(pack, corrections, credits):
     if pack == 'geography':
         countries = read(DATA/'geography/countries.json')
@@ -169,10 +176,11 @@ def base_questions(pack, corrections, credits):
                                                   'https://cldr.unicode.org/', 'datasets/geography/sources.json']))
             yield dict(id=q['id'],topic=pack,question=q['question'],answers=answers,rule=q['rule'],scope=q['scope'])
         return
-    rows = corrected(read(DATA/pack/'records.json')['records'], corrections)
+    dataset = 'books' if pack == 'books-classic' else pack
+    rows = corrected(read(DATA/dataset/'records.json')['records'], corrections)
     groups = defaultdict(dict)
     def question(kind, token, text, answers):
-        return dict(id=pack+'-'+kind+'-'+key(str(token)),topic=pack,question=text,answers=answers)
+        return dict(id=dataset+'-'+kind+'-'+key(str(token)),topic=pack,question=text,answers=answers)
     def add(text, row, **facts):
         a = answer(row,row['name'],row['id'],**facts)
         if 'sitelinks' in row['extra']:
@@ -207,11 +215,26 @@ def base_questions(pack, corrections, credits):
         noun,role,verb = ('film','director','directed') if movie else ('book','author','written')
         label = 'release' if movie else 'publication'
         extra = r['extra']
-        yield question('year',rid,f'What is the earliest listed {label} year for the {noun} “{name}” by {r["people"][0]}?',
-                       [answer(r,str(year),title=name,year=year)])
-        yield question(role,rid,f'Name a credited {role} of the {noun} “{name}” ({year}).',
-                       [answer(r,p,title=name,year=year,**{role:p}) for p in r['people']])
-        add(f'Name a {noun} in this collection with an earliest listed {label} year of {year}.',r,year=year)
+        if movie:
+            yield question('year',rid,f'What is the earliest listed {label} year for the {noun} “{name}” by {r["people"][0]}?',
+                           [answer(r,str(year),title=name,year=year)])
+            add(f'Name a {noun} in this collection with an earliest listed {label} year of {year}.',r,year=year)
+        if movie or pack == 'books-classic':
+            yield question(role,rid,f'Name a credited {role} of the {noun} “{name}” ({year}).',
+                           [answer(r,p,title=name,year=year,**{role:p}) for p in r['people']])
+            if not movie:
+                continue
+        if pack == 'books':
+            for genre in extra['genres']:
+                if genre in ('science fiction','fantasy','detective fiction','horror fiction',
+                             'historical fiction','crime fiction','dystopian fiction','adventure fiction'):
+                    add(f'Name a book in this collection tagged as {genre}.',r,genre=genre)
+                    if 1901 <= year <= 2000:
+                        add(f'Name a {genre} book in this collection first published in the 20th century.',r,genre=genre,year=year)
+            for theme, words in TITLE_WORDS.items():
+                hits = sorted(set(re.findall('[a-z]+',name.lower())) & words)
+                if hits:
+                    add(f'Name a book in this collection with {theme} in its English title.',r,title_words=hits)
         for person in r['people']:
             add(f'Name a {noun} in this collection {verb} by {person}.',r,**{role:person})
             if movie and extra['runtime_minutes']>=120:
