@@ -146,20 +146,22 @@ Of 8,063 questions with multiple answers, 473 lack comparable [visibility data](
 | Generate | Group by a property or relationship, such as a shared author. Keep evidence for each answer. Adding a book only extends relevant prompts. |
 | Verify | `verify.py` checks rebuilt data, citations and hashes. `npm run parity` compares TypeScript and Python match status, IDs and rarity. |
 
-### How often did the matcher accept an answer?
+### Answer matching · Blind test 06
 
-**Separate book calendar evaluation.** Gemini web answered all 154 candidate prompts. After deduplication within each prompt, 981/1,505 inputs matched initially (65.18%) and 1,077/1,505 matched on replay after edits (71.56%). This replay measures repairs on known inputs. It cannot predict player accuracy. The experimental calendar is outside the ten pack totals above. [Results by prompt group](docs/book-gemini-replay.md)
+> **The updated packs matched 65 more responses when we replayed the same 1,251 inputs.** The direct match rate rose from 80.1% (1,002 matches) to 85.3% (1,067). Gains included **21 more rare answers and 25 more list entries**.
 
-In Blind 06, Gemini and DeepSeek received 400 English prompts without answer keys. Typo suggestions were off. We counted each non-empty response, including multiple responses to a prompt.
+**Test size** — We gave both models the same 400 English questions without an answer key and disabled typo correction. We counted each question answered at least once and counted each non-empty list entry separately.
 
-| Test | Matches | Match rate |
+| Model | Questions answered | Non-empty responses |
 |---|---:|---:|
-| First pass | 1,002 / 1,251 | 80.1% |
-| Same responses replayed after repairs | 1,067 / 1,251 | 85.3% |
+| Gemini | 399 / 400 | 910 |
+| DeepSeek | 251 / 400 | 341 |
 
-We fully reviewed only the 38 misses in the single-answer task. We found 19 coverage gaps, five naming issues, nine differences in answer granularity, two scope issues and three likely model errors. Repairs recovered 65 responses across all tasks. This replay measures compatibility with known inputs. It cannot establish factual accuracy or predict the match rate on new questions.
+**How many responses were wrong?** We reviewed all 38 first-pass misses in the single-answer task. We found 3 likely errors from DeepSeek and none from Gemini among those misses. Scope or granularity left 11 cases unresolved. Total errors across all tasks remain unknown.
 
-[Evaluation and error breakdown](EVALUATION.md) · [Contributing](CONTRIBUTING.md)
+**How many correct answers did the packs recognize?** Reviewers identified 24 supported responses missing from the answer keys or aliases. **The updates recovered 12 of those 24.** Assuming all 362 first-pass matches were correct, estimated recall on the single-answer replay was 96.9% (374 / 386). We have yet to verify every initial match independently or establish recall across all packs.
+
+[Full evaluation](EVALUATION.md) · [Book evaluation](docs/book-gemini-replay.md) · [Contributing](CONTRIBUTING.md)
 
 ## 3. How matching and scoring work
 

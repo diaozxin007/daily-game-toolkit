@@ -12,9 +12,31 @@ Gemini and DeepSeek answered 400 English prompts with previously sampled IDs and
 | list | 356 | 238 | 263 | 25 |
 | all | 1251 | 1002 | 1067 | 65 |
 
-DeepSeek left 303 of 400 paired slots blank and returned no answers for 53 of 72 lists. Gemini left two paired slots blank. Each non-empty response counts once, including repeated answers across runs. Only 38 single-answer misses were fully triaged, with 19 candidate coverage issues, five naming issues, nine granularity issues, two scope issues and three likely model errors. The review did not independently verify every hit.
+DeepSeek left 303 of 400 paired slots blank and returned no answers for 53 of 72 lists. Gemini left two paired slots blank. Each non-empty response counts once, including repeated answers across runs. We reviewed all 38 first-pass misses among the 400 single-answer responses, with 19 candidate coverage issues, five naming issues, nine granularity issues, two scope issues and three likely model errors. Those 19 cases were candidates for review within one task. The other 211 misses were outside this full triage. The review did not independently verify every hit or estimate a player false-rejection rate.
 
 The revised bank uses evidence gathered after inspecting misses. Replay tests compatibility with the same inputs. It cannot estimate performance on unseen prompts. No typo correction was enabled. Further evaluation should freeze a new sample first.
+
+### Estimated recall on the original single-answer task
+
+| Model | First-pass matches assumed correct | Supported misses (coverage + naming) | Likely model errors | Unresolved | Replay matches / provisionally correct |
+|---|---:|---:|---:|---:|---:|
+| Gemini | 182 | 9 + 3 | 0 | 6 | 188 / 194 |
+| DeepSeek | 180 | 10 + 2 | 3 | 5 | 186 / 192 |
+| Both | 362 | 24 | 3 | 11 | 374 / 386 (96.9%) |
+
+This estimate uses the same 400 single-answer responses before and after corrections, with typo suggestions off. We excluded the 3 likely errors and 11 unresolved responses from both denominators. The first pass recognized 362 / 386 (93.8%). The replay recovered 12 additional responses. The estimate depends on treating all initial matches as correct and does not extend to the paired or list tasks.
+
+### Regression check against the ten packs at c994c2b
+
+We replayed the original non-empty responses with daily-game-toolkit 0.1.0, using the question ID and comparing the exact English prompt. Typo suggestions stayed off.
+
+| Prompt status | Responses | Earlier repair replay | SDK replay |
+|---|---:|---:|---:|
+| Same ID and text | 862 | 726 | 726 (84.2%) |
+| Same ID, edited text | 169 | 145 | 145 |
+| ID absent from current packs | 220 | 196 | Excluded |
+
+All 862 comparable inputs retained their individual hit or miss status. Edited prompts are reported separately because the answer request may have changed. The original 85.3% includes retired questions, so comparing it directly with 84.2% would mix different samples. A new blind test would require fresh responses.
 
 ## Blind 05 · 28 December 2026
 
