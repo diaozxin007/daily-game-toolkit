@@ -2,7 +2,8 @@
 
 ## Unreleased · Editorial calendars
 
-- Explore 26 casts and links between 225 films and 205 literary works in the book calendar. Title clues now carry short eligibility rules.
+- Explore 26 casts and links between 242 films and 221 literary works in the book calendar. Choose among 30 title clues and four challenge patterns.
+- Preview [seven more topic calendars](docs/question-design.md) with cast, capital and team answers. Six span 30 days and history offers one round. Published packs remain unchanged.
 
 - Plan and replay ordered seven-question rounds with a four-day cooldown in the [30-day book experiment](docs/question-design.md). Default packs and date-based selection stay unchanged.
 

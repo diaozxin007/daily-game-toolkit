@@ -9,12 +9,12 @@ From the repository root run `npm run build`, then `node examples/book-calendar.
 | Slot | Editorial goal | Pilot rule |
 |---|---|---|
 | 1 | Warm up | Title clue |
-| 2 | Another route in | Genre |
+| 2 | Another route in | Genre or film inspiration |
 | 3–5 | Change recall direction | Rotate author, story location and cast |
-| 6 | Specialist challenge | Character to book |
+| 6 | Specialist challenge | Character, century and genre, film decade or narrower setting |
 | 7 | Finish with choices | Different title clue |
 
-The pilot connects literature and geography through settings. Film adaptations are future work. No exact prompt in the previous four rounds. Skip repeated focus keys, overlapping top-three visibility IDs and any answer ID usable three times. Focus uses authors for cast questions and the first linked work for character clues, so shared fictional worlds can still escape detection. The planner backtracks inside a day and throws if that day cannot be filled. A blocked day may need an earlier editorial change.
+The pilot connects literature and geography through settings. Film links also work in reverse from screen to page. No exact prompt in the previous four rounds. Skip repeated focus keys, overlapping top-three visibility IDs and any answer ID usable three times. Focus uses authors for cast questions and the first linked work for character clues, so shared fictional worlds can still escape detection. The planner backtracks inside a day and throws if that day cannot be filled. A blocked day may need an earlier editorial change.
 
 ## Review before publication
 
@@ -32,10 +32,31 @@ Compare attempts, timeouts, accepted-answer distribution, audited false rejectio
 
 ## Pilot 2 · Books, people and films
 
-The second slot alternates between genre and screen connections. Run the same calendar command. The final TSV column carries a title rule for the host UI. Treat all rows as review drafts. A word must appear in the English title. Case, possessives, hyphens and listed plural forms are allowed. The clue may be metaphorical. A character's species inferred from the plot does not qualify. See the twelve explicit boundaries in `titleRules`. A literal token can still be a homonym. Verify ambiguous titles before promotion.
+The second slot accepts broad genre and screen connections. Run the same calendar command. The final TSV column carries a title rule for the host UI. Treat all rows as review drafts. A word must appear in the English title. Case, possessives, hyphens and listed plural forms are allowed. The clue may be metaphorical. A character's species inferred from the plot does not qualify. See the thirty explicit boundaries in `titleRules`. A literal token can still be a homonym. Verify ambiguous titles before promotion.
 
 [The pilot snapshot](../examples/book-links.json) was collected on 2026-12-29. Film IDs come from both local movie files. Query Wikidata with `VALUES ?film { ... } ?film wdt:P144 ?work` and intersect by exact local work ID. Keep the 229 unique pairs linking 225 films and 205 written works. Each film can have multiple sources. A connection includes inspiration and partial adaptations. The decade uses the local film year. The scoped sample cannot settle every valid film suggestion.
 
 For each new work use `{ ?work wdt:P674 ?person } UNION { ?person wdt:P1441 ?work }` with English labels and wikibase:sitelinks. The latter property can also return objects, events and locations. The reviewed allowlist retains 116 character links across ten further works. Review for omissions before public use. Additional title records use English labels, author and description checks and measured sitelinks. Lookup each QID at https://www.wikidata.org/wiki/ followed by its ID. Wikidata data is CC0.
 
-Of the initial 57 misses, replay repaired 3 aliases and 7 missing title matches. Editorial triage marked 22 off-topic, 8 ambiguous, 6 confirmed omissions missing comparable scoring data and 11 unresolved. Preserve evidence for unresolved answers and avoid assigning zero visibility. Replay now yields 13/18, 7/18 and 77/108. These results reuse the same answers and do not measure generalization. No independent film blind test has been run.
+Of the initial 57 misses, replay repaired 3 aliases and 7 missing title matches. Editorial triage marked 22 off-topic, 8 ambiguous, 6 confirmed omissions missing comparable scoring data and 11 unresolved. Preserve evidence for unresolved answers and avoid assigning zero visibility. Replay now yields 13/18, 7/18 and 77/108. These results reuse the same answers and do not measure generalization.
+
+## Pilot 3 · Challenge rotation and other topics
+
+The [extra adaptations](../examples/adaptations.json) store work ID, title, sitelinks, film ID, film title, release year and an optional source URL. Use the film's Wikidata P144 statement unless an explicit publisher source is given. Local work names and visibility take precedence. The combined pilot covers 242 films, 246 pairs and 221 works. Restrict the character challenge to one representative per selected series. The first 30 days use 132 distinct prompts in 210 slots. This does not prevent indirect references to the same world.
+
+Two independent chats (Gemini and DeepSeek) supplied ten work titles each per cue without seeing answer keys. Direct matches on the original snapshot and after reviewing the same sample were as follows.
+
+| Film cue | Before | Replay |
+|---|---:|---:|
+| Any year | 16/20 | 20/20 |
+| 1990s | 16/20 | 18/20 |
+| 2000s | 9/20 | 19/20 |
+| 2010s | 14/20 | 19/20 |
+
+Count repeated submissions separately. The four outstanding strings are Goodfellas, The Godfather Part III, Slumdog Millionaire and The Social Network. Check editions and film-only titles individually. These are raw match counts, not a verdict on validity. The replay is in-sample and needs a new holdout before generalizing.
+
+Run `node examples/topic-calendar.mjs > topics.tsv` after building. Optionally append one topic argument instead of redirecting. The first column is topic, followed by day, position, pattern, answer type, answer count, prompt and ID. Import `calendars.soccer()` for example to get ordered rounds. Use only with the corresponding collection visible. This is a limited selection and will reject some real answers outside it.
+
+- Movies, geography and four sports each have 30 rounds with a two-day cooldown. Four middle patterns rotate through Q6. Lead with constrained positions in sports before choosing broader prompts. Initials use the normalized displayed name. Film casts use one installment from each of several recurring franchises.
+- The history collection has only 33 records. Use one round of battles, events, people and publications. Do not recycle it as a month.
+- [Wikidata snapshot](../examples/topic-links.json), 2026-12-29, CC0. For the 60 most linked local films collect P161 cast IDs, English labels and sitelinks. Match P36 capitals to the local country by QID and city by GeoNames ID or exact city label. The snapshot covers 192 countries and does not claim every seat of government. History uses local record revisions and sitelinks on event and relation IDs. These values approximate visibility and do not measure player choices.
