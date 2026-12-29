@@ -1,5 +1,12 @@
 # Daily Game Toolkit changelog
 
+## Unreleased · Sports, geography and history
+
+- Removed 1,437 athlete birth-year quizzes and 33 history date quizzes. Raw dates remain in the source data. Existing player-by-year groups are available for custom games.
+- Added player prompts combining two team affiliations, positions and birth decades, plus citizenship clues. The four sports packs now offer 3,086 rare-answer questions.
+- Added 18 [country prompts](questions/geography/answers.csv) using 2025 population and 2023 land area. History now accepts book titles and short battle names in period prompts.
+- Mixed seven-question SDK rounds across clue types. Full sports rounds skip exact birth-year groups and include at most one two-team clue. Geography rounds allow at most two spelling clues. Narrow custom pools retain the fallback draw.
+
 ## 2026-12-29 · Movie packs and daily rounds
 
 - Split [movie title prompts](bank/movies.json) from [director recall](bank/movies-classic.json). Use `loadPack('movies-classic')` with `mode: 'classic'` for the latter. Exact release-year quizzes were retired. Dates still support decade prompts.

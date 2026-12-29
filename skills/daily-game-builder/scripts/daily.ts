@@ -10,20 +10,28 @@ export function selectDailyQuestions(pack:readonly Prepared[], count=1, day=new 
   if (count === 1) return [sorted[((ordinal % pack.length)+pack.length)%pack.length]]
   // Seed a partial shuffle by UTC day, independent of input order.
   let seed=ordinal
-  // Spread a full movie round across prompt types. Subsets still work on their own.
-  const mixMovies = count === 7 && sorted.every(q => q.topic === 'movies' && q.kind)
+  // Balance seven-question rounds only for a single, fully tagged pack.
+  const topic = sorted[0].topic
+  const mix = count === 7 && topic !== undefined &&
+    ['movies','soccer','basketball','baseball','american-football','geography','history'].includes(topic) &&
+    sorted.every(q => q.topic === topic && q.kind)
   const selected: Prepared[] = []
   const used = new Map<string, number>()
-  for(let i=0;i<(mixMovies ? sorted.length : count);i++) {
+  for(let i=0;i<(mix ? sorted.length : count);i++) {
     seed=(Math.imul(seed,1664525)+1013904223)>>>0
     const j=i+Math.floor((seed/4294967296)*(sorted.length-i))
     const tmp=sorted[i]
     sorted[i]=sorted[j]
     sorted[j]=tmp
-    if (mixMovies) {
-      const q = sorted[i], kind = q.kind!
+    if (mix) {
+      const q = sorted[i]
+      let kind = q.kind!
+      if (topic === 'geography' && ['initial','ending','suffix','length','compound'].includes(kind)) kind = 'spelling'
+      if (kind === 'birth_year') continue
+      // Keep early cohorts available for specialist packs, away from the general round.
+      if (kind === 'position-decade' && Number(q.answers[0].facts?.birth_year) < 1970) continue
       const taken = used.get(kind) ?? 0
-      if (taken >= (kind === 'studios' ? 1 : 2)) continue
+      if (taken >= (['studios','teams','position-decade','citizenship'].includes(kind) ? 1 : 2)) continue
       // Prefer filmographies with several widely linked titles in a mixed round.
       if (kind === 'actors' && q.answers.filter(a => (a.visibility ?? 0) >= 60).length < 5) continue
       selected.push(q)

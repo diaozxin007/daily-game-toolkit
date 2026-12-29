@@ -22,6 +22,8 @@ Use movies for film titles and movies-classic for director recall. Cast prompts 
 
 Use books for multi-answer title prompts and books-classic for author recall. Treat dates and quantities as filtering facts. Prefer a genre and a broad period over recalling an exact publication year. Keep estimation separate until the game provides numeric scoring.
 
+Keep the kind field for seven-question sports, geography and history rounds. Use classic mode for history. The full sports draw skips exact birth-year groups and limits two-team clues to one per round. Geography limits spelling clues to two. Small custom pools can fall back to an unrestricted draw. Show the collection scope before play, especially for team affiliations.
+
 Review prompts with the intended audience. Check comprehension within three seconds, recall of one answer within ten, meaningful choice, incentive to search memory for rarer answers, and evidence for each answer. Report untested timing as unknown. Record difficulty separately from audience fit and enjoyment.
 
 ## Connecting the SDK

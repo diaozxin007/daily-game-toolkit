@@ -4,7 +4,7 @@
 
 [Questions](prompts.json) · [Answer key](answers.json) · [Review table](answers.csv) · [Data notes](../../datasets/geography/README.md)
 
-251 English prompts link to 2,506 correct country entries across ten categories. Each prompt asks for one example. Its key lists every qualifying country within the 193 UN members in geography v0.3.
+269 English prompts link to 2,750 correct country entries across twelve categories. Each prompt asks for one example. Its key lists every qualifying country within the 193 UN members in geography v0.3.
 
 Use the prompt ID to join files. Each answer has a stable ISO alpha-3 key, the original alpha-2 code and a display name. For example, the Central Asia prompt accepts Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan. Keep the answer key server-side for competitive games.
 

@@ -62,3 +62,29 @@ class PackTests(unittest.TestCase):
             self.assertEqual(status,'matched')
             self.assertIn(answer['id'],answer['source'])
             self.assertIsInstance(answer['visibility'],int)
+
+class PlayableClues(unittest.TestCase):
+    def test_team_intersection(self):
+        q = next(q for q in pack('soccer') if 'both AC Milan and AFC Ajax' in q['question'])
+        self.assertEqual(lookup(q,'Zlatan Ibrahimovic')[0],'matched')
+        self.assertEqual(lookup(q,'Lionel Messi')[0],'unknown')
+        self.assertTrue(all(len(set(a['facts']['team_ids']))==2 for a in q['answers']))
+
+    def test_period_aliases(self):
+        rows = pack('history')
+        work = next(q for q in rows if 'first published in the 19th century' in q['question'])
+        self.assertEqual(lookup(work,'Les Miserables')[0],'matched')
+        battle = next(q for q in rows if 'after 1815' in q['question'])
+        self.assertEqual(lookup(battle,'Gettysburg')[0],'matched')
+        self.assertEqual(lookup(battle,'Waterloo')[0],'unknown')
+
+    def test_thresholds(self):
+        countries = read(ROOT/'datasets/geography/countries.json')
+        for q in pack('geography'):
+            if q['kind'] not in ('land-area','large-population'):
+                continue
+            field = 'land_km2_2023' if q['kind']=='land-area' else 'population_2025'
+            rule = q['rule']
+            expected = {code for code,c in countries.items() if c[field] is not None
+                        and c[field]>rule[field+'_above'] and rule.get('region',c['region'])==c['region']}
+            self.assertEqual(expected,{a['id'] for a in q['answers']})

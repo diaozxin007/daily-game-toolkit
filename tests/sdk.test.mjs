@@ -75,7 +75,7 @@ test('download only selected pack, reject bad hash/count and missing files',asyn
     calls.push(url)
     return url.endsWith('history.json') ? new Response(raw) : new Response(null,{status:404})
   })
-  assert.equal((await loadPack('history')).length,62)
+  assert.equal((await loadPack('history')).length,report.packs.history.questions)
   assert.deepEqual(calls,[`https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/${lock.commit}/bank/history.json`])
   const cache=Uint8Array.from(raw).buffer
   await downloadPack('history',undefined,cache)
@@ -202,4 +202,21 @@ test('film credits, voice performances, local aliases and sequel identity', () =
     days.add(round[0].id)
   }
   assert.ok(days.size>1)
+})
+
+test('seven-question rounds vary clues across sports, geography and history',()=>{
+  for (const topic of ['soccer','baseball','basketball','american-football','geography','history']){
+    const rows=build(read('bank/'+topic+'.json'))
+    assert.ok(rows.every(q=>q.kind && !/^(In what year|In which year|Name a american)/.test(q.question)))
+    const pool=topic==='history'?rows:rows.filter(q=>new Set(q.answers.map(a=>a.rarity)).size>1)
+    for(let i=0;i<30;i++){
+      const day=new Date(Date.UTC(2027,0,1+i))
+      const round=selectDailyQuestions(pool,7,day)
+      assert.equal(new Set(round.map(q=>q.id)).size,7)
+      assert.ok(new Set(round.map(q=>q.kind)).size>=4,topic)
+      assert.ok(!round.some(q=>q.kind==='birth_year'))
+      assert.ok(round.filter(q=>q.kind==='teams').length<=1)
+      assert.ok(round.filter(q=>['initial','ending','suffix','length','compound'].includes(q.kind)).length<=2)
+    }
+  }
 })
