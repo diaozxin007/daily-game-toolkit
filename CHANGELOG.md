@@ -1,7 +1,19 @@
 # Daily Game Toolkit changelog
 
-## Unreleased · Editorial calendars
+## 0.1.0 · npm SDK
 
+- Build daily rounds with a zero-dependency ESM package and TypeScript declarations for Node.js 22.18 and later.
+- Load a selected question pack with `daily-game-toolkit/packs`. Validate its SHA-256 and question count against the bundled manifest.
+
+## Unreleased · Editorial calendars (repository examples only)
+
+- Expand the experimental book calendar with English character variants, reviewed setting regions and additional literary titles. See [Gemini replay](docs/book-gemini-replay.md).
+- Improve English character recall, guard shared names and add ten literary works in the [fourth book calendar review](docs/book-review-4.md).
+- Try four offline sports rounds with [the preview generator](examples/sports-demo.mjs). Sports examples accept roster surnames and initials and group duplicate team names in initial-letter prompts.
+- Accept scoped character name variants, add 17 title records and expand film connections. Apply the opening accessibility check to the final slot and separate genre prompts over a 90-day regression.
+- Export four sports packs with scoped player nicknames and a separate 60-question movie cast pack via [person-packs](examples/person-packs.mjs). Shared surnames prompt a retry on the original timer.
+- Accept reviewed character, actor and athlete shortcuts in the pilot calendars. Add Gale and Prim, retain shared-surname ambiguity and score identical book titles once on title clues.
+- Avoid duplicate recall mechanics within a round, balance challenge patterns and reserve more accessible book clues for the opening slot.
 - Explore 26 casts and links between 242 films and 221 literary works in the book calendar. Choose among 30 title clues and four challenge patterns.
 - Preview [seven more topic calendars](docs/question-design.md) with cast, capital and team answers. Six span 30 days and history offers one round. Published packs remain unchanged.
 

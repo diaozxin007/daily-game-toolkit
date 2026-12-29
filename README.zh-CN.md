@@ -26,6 +26,23 @@
 
 > 运行 TypeScript 脚本需要 Node.js 22.18+ 或 24+。SDK 无第三方运行时依赖。
 
+**安装 npm SDK。** 使用 Node.js 22.18 或更高版本。SDK 采用 ESM，第三方运行时依赖为零。将示例保存为 `demo.mjs`，运行 `node demo.mjs`。
+
+```sh
+npm install daily-game-toolkit
+```
+
+```js
+import { createDailyGame } from 'daily-game-toolkit'
+import { loadPack } from 'daily-game-toolkit/packs'
+
+const pack = await loadPack('soccer')
+const game = createDailyGame({ pack, questions: 7, timeLimit: 25, typos: true })
+console.log(game.currentQuestion())
+```
+
+首次运行需要联网。每次调用 `loadPack` 都会从 GitHub 下载指定题包并核对 SHA-256 和题目总数。可复用已加载的题包。竞技模式请在服务端判分，仅向浏览器发送当前题目。npm 包不含完整题库、AI Skill、CLI 或实验日历。后面的本地示例请在 [GitHub 仓库](https://github.com/diaozxin007/daily-game-toolkit) 中运行。
+
 **先离线试一题。** 如果已下载完整仓库，在根目录运行这条命令，输入 `Edinson Cavani`。终端会显示 `matched`、[球员来源](https://www.wikidata.org/wiki/Q167790) 和 `Rarity: 20`。下方 C 的完整计分示例会再加 10 分基础分。
 
 ```sh
@@ -128,6 +145,8 @@ console.log(game.submit(current.id, 'Edinson Cavani'))
 | 校验 | `verify.py` 核对重建结果、来源字段和哈希值。`npm run parity` 单独对比 Python 与 TypeScript 的匹配状态、实体 ID 和稀有度。 |
 
 ### 盲测中，有多少回答能直接匹配？
+
+**图书日历单独评测。** Gemini 网页版回答了全部 154 道候选题。题内去重后，首次直接命中 981/1,505（65.18%），修订后回放同一批回答命中 1,077/1,505（71.56%）。这是已知样本的回放结果，不能推算真实玩家的正确率。实验日历不计入上方 10 个题包的统计。[查看分题型结果](docs/book-gemini-replay.md)
 
 第六轮盲测向 Gemini 和 DeepSeek 提供了 400 道英文题，未提供答案，关闭拼写建议。按非空回答逐条统计，同一题可以有多条回答。
 

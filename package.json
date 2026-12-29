@@ -1,9 +1,8 @@
 {
   "name": "daily-game-toolkit",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
-  "description": "Typed question packs, answer matching and rarity scoring for daily trivia games",
+  "description": "Zero-dependency TypeScript SDK for daily trivia games with free-text answer matching, rarity scoring and UTC daily rounds",
   "homepage": "https://dailylist.games/",
   "license": "MIT",
   "files": [
@@ -12,12 +11,17 @@
     "docs/*.svg",
     "ATTRIBUTION.md",
     "LICENSE-DATA.md",
-    "SOURCES.md"
+    "SOURCES.md",
+    "CHANGELOG.md"
   ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
+    },
+    "./packs": {
+      "types": "./dist/packs.d.ts",
+      "default": "./dist/packs.js"
     }
   },
   "types": "./dist/index.d.ts",
@@ -25,10 +29,35 @@
     "build": "tsc",
     "test": "npm run build && node --test tests/*.test.mjs",
     "parity": "npm run build && node tests/parity.mjs",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "test:package": "node tests/package-smoke.mjs"
   },
   "devDependencies": {
     "@types/node": "24.13.4",
     "typescript": "5.9.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diaozxin007/daily-game-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/diaozxin007/daily-game-toolkit/issues"
+  },
+  "keywords": [
+    "daily-game",
+    "trivia",
+    "quiz",
+    "answer-matching",
+    "rarity",
+    "typescript"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js"
 }

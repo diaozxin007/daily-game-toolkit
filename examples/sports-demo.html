@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven · Sports Trivia | Daily List</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102e29;background:#f6f5ec;font:16px/1.5 system-ui}main{width:min(650px,92vw);margin:5vh auto}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header,b{font:900 13px monospace;letter-spacing:.09em;text-transform:uppercase}header{border-bottom:2px solid;padding-bottom:15px}h1{font-size:clamp(36px,8vw,64px);line-height:1;letter-spacing:-.06em;margin:30px 0 12px}p{color:#435a53}section{border:2px solid;background:white;padding:clamp(16px,4vw,30px);border-radius:18px;box-shadow:4px 5px;margin:22px 0}h2{line-height:1.2;letter-spacing:-.025em}button,input{border:2px solid #102e29;border-radius:10px;padding:13px;font:inherit;color:inherit;min-width:0}button{background:#ffcf55;font-weight:750;cursor:pointer;box-shadow:2px 3px #102e29}button:hover{background:#ffde87}button:active{translate:1px 2px}input{width:100%}#sports{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:15px}#sports button{text-align:left;padding:22px;background:#c6f4df}#sports button:hover{background:#ffcf55}a{color:inherit}progress{accent-color:#167a53;width:100%;height:12px}#time{color:#9b3717}#hint{min-height:25px;color:#9b3717}footer{font-size:13px}small{font-weight:500}li{margin:8px 0}[hidden]{display:none!important}
+</style>
+<main>
+<header><span>Daily List / Sports</span><span>Local playtest</span></header>
+<div id="home"><h1>Seven shots.</h1><p>Pick a sport. You have 25 seconds per question. Score 10 for a correct answer and up to 100 more for a rarer pick.</p><section id="sports"></section>
+<p>One fixed round per sport. Answers come from a limited roster. Try a surname or a team name. Rarity uses Wikimedia links.</p></div>
+<section id="play" hidden>
+<div class="row"><b id="step"></b><b id="score"></b></div>
+<progress id="bar" max="7"></progress>
+<h2 id="prompt"></h2>
+<form id="form"><div class="row"><input aria-label="Your answer" autocomplete="off" id="answer" placeholder="Your answer" maxlength="120"><button>Submit</button></div>
+<p class="row"><strong id="time"></strong><button type="button" id="skip">Skip</button></p></form>
+<div id="hint" role="status"></div><div id="result" hidden><p id="feedback"></p><a id="source" target="_blank" rel="noopener">Check source ↗</a><p><button id="next">Next question →</button></p></div>
+<ol id="recap" hidden></ol></section>
+<button hidden id="exit">Choose another sport</button>
+<footer><p>Question data from <a href="https://dailylist.games/">dailylist.games</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Edited for this demo. No accounts or tracking.</p></footer>
+</main>
+<script type="module">
+/*SDK*/
+const rounds=/*ROUNDS*/
+const el=id=>document.getElementById(id)
+let game,pack,current,timer,points,topic
+function openQuestion(){
+ current=game.currentQuestion()
+ el('result').hidden=true
+ el('hint').textContent=''
+ el('form').hidden=!current
+ el('bar').value=points.length
+ if(!current){
+  el('prompt').textContent='Round complete'
+  el('recap').hidden=false
+  el('recap').replaceChildren(...points.map(text=>{const li=document.createElement('li');li.textContent=text;return li}))
+  return
+ }
+ el('step').textContent=topic+' · '+current.number+'/7'
+ el('prompt').textContent=current.question
+ el('answer').value=''
+ el('answer').focus()
+ const tick=()=>{
+  el('time').textContent=Math.ceil(game.remainingMs()/1000)+'s'
+  if(game.remainingMs()<=0)submit('')
+ }
+ timer=setInterval(tick,150)
+ tick()
+}
+function submit(input){
+ if(!current||el('form').hidden)return
+ const r=game.submit(current.id,input)
+ if(r.status==='ambiguous'||r.status==='suggestion'){
+  if(r.suggestion)el('answer').value=r.suggestion
+  el('hint').textContent=r.suggestion?'Submit again to confirm '+r.suggestion+'.':'Several players match. Add a first name or initial.'
+  el('answer').focus()
+  return
+ }
+ clearInterval(timer)
+ const example=pack[points.length].answers[0]
+ const label=r.answer??(r.status==='timeout'?'Time up':input?'Not in this answer list':'Skipped')
+ points.push(label+' · +'+r.points)
+ el('score').textContent=r.total+' pts'
+ el('form').hidden=true
+ el('hint').textContent=''
+ el('result').hidden=false
+ el('source').href=r.source??example.source
+ el('feedback').textContent=r.answer?label+' · 10 base + '+r.rarity+' rarity':label+'. One possible answer: '+example.name+'.'
+ el('next').textContent=r.finished?'View results →':'Next question →'
+}
+for(const [key,collection] of Object.entries(rounds)){
+ const btn=document.createElement('button')
+ btn.textContent=key==='american-football'?'American football':key[0].toUpperCase()+key.slice(1)
+ btn.onclick=()=>{
+  topic=btn.textContent
+  pack=collection
+  game=createDailyGame({pack,ordered:true,timeLimit:25,typos:true})
+  points=[]
+  el('score').textContent='0 pts'
+  el('home').hidden=el('recap').hidden=true
+  el('play').hidden=el('exit').hidden=false
+  openQuestion()
+ }
+ el('sports').append(btn)
+}
+el('form').onsubmit=e=>{e.preventDefault();const s=el('answer').value.trim();if(s)submit(s)}
+el('skip').onclick=()=>submit('')
+el('next').onclick=openQuestion
+el('exit').onclick=()=>{clearInterval(timer);el('home').hidden=false;el('play').hidden=el('exit').hidden=true}
+</script>
+</html>

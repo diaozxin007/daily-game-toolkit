@@ -4,13 +4,13 @@ This is an editorial experiment for general readers, separate from the published
 
 ## Reproduce locally
 
-From the repository root run `npm run build`, then `node examples/book-calendar.mjs > calendar.tsv`. Columns are day, position, pattern, answer type, candidate count, prompt and question ID. The example checks all 210 submissions against the SDK. For a fixed calendar use `createDailyGame({pack: rounds[dayIndex], ordered:true, timeLimit:25})`. The host chooses the UTC day index, pins the calendar and keeps candidates server-side. Never loop an exhausted calendar silently. Existing games retain their seeded shuffle.
+From the repository root run `npm run build`, then `node examples/book-calendar.mjs > calendar.tsv`. Columns are day, position, pattern, answer type, answer count, prompt, question ID and optional rule. The example checks all 210 submissions against the SDK. For a fixed calendar use `createDailyGame({pack: rounds[dayIndex], ordered:true, timeLimit:25})`. The host chooses the UTC day index, pins the calendar and keeps candidates server-side. Never loop an exhausted calendar silently. Existing games retain their seeded shuffle.
 
 | Slot | Editorial goal | Pilot rule |
 |---|---|---|
 | 1 | Warm up | Title clue |
 | 2 | Another route in | Genre or film inspiration |
-| 3–5 | Change recall direction | Rotate author, story location and cast |
+| 3–5 | Change recall direction | Alternate author and cast, then setting or genre |
 | 6 | Specialist challenge | Character, century and genre, film decade or narrower setting |
 | 7 | Finish with choices | Different title clue |
 
@@ -42,7 +42,7 @@ Of the initial 57 misses, replay repaired 3 aliases and 7 missing title matches.
 
 ## Pilot 3 · Challenge rotation and other topics
 
-The [extra adaptations](../examples/adaptations.json) store work ID, title, sitelinks, film ID, film title, release year and an optional source URL. Use the film's Wikidata P144 statement unless an explicit publisher source is given. Local work names and visibility take precedence. The combined pilot covers 242 films, 246 pairs and 221 works. Restrict the character challenge to one representative per selected series. The first 30 days use 132 distinct prompts in 210 slots. This does not prevent indirect references to the same world.
+The [extra adaptations](../examples/adaptations.json) store work ID, title, sitelinks, film ID, film title, release year and an optional source URL. Use the film's Wikidata P144 statement unless an explicit publisher source is given. Local work names and visibility take precedence. The combined pilot covers 242 films, 246 pairs and 221 works. Restrict the character challenge to one representative per selected series. The previous 30-day draft used 132 distinct prompts in 210 slots. This does not prevent indirect references to the same world.
 
 Two independent chats (Gemini and DeepSeek) supplied ten work titles each per cue without seeing answer keys. Direct matches on the original snapshot and after reviewing the same sample were as follows.
 
@@ -60,3 +60,44 @@ Run `node examples/topic-calendar.mjs > topics.tsv` after building. Optionally a
 - Movies, geography and four sports each have 30 rounds with a two-day cooldown. Four middle patterns rotate through Q6. Lead with constrained positions in sports before choosing broader prompts. Initials use the normalized displayed name. Film casts use one installment from each of several recurring franchises.
 - The history collection has only 33 records. Use one round of battles, events, people and publications. Do not recycle it as a month.
 - [Wikidata snapshot](../examples/topic-links.json), 2026-12-29, CC0. For the 60 most linked local films collect P161 cast IDs, English labels and sitelinks. Match P36 capitals to the local country by QID and city by GeoNames ID or exact city label. The snapshot covers 192 countries and does not claim every seat of government. History uses local record revisions and sitelinks on event and relation IDs. These values approximate visibility and do not measure player choices.
+
+## Pilot 4 · Short answers under time pressure
+
+- Keep aliases inside the work or current roster. The [publisher excerpt](https://kids.scholastic.com/content/dam/scholastic/kids/pdf/Book%20Excerpts/HungerGames_excerpt.pdf) supports Gale, Prim and Effie. Wikidata Q627215 and Q3921928 had 11 and 2 sitelinks respectively at review. A shared surname such as Bingley needs a fuller name. The SDK keeps the same question and deadline for ambiguous answers.
+- For book title clues only, group equal English display titles after NFKC, case and whitespace normalization at the edges. Preserve each work ID and source in facts.works. Use the most visible work as representative and recompute the percentile once per displayed title. This prevents a bonus for guessing an obscure namesake. Keep author and series questions entity-specific.
+- Optional mechanic keys prevent repeating the same recall task, including two location prompts or two film adaptation prompts. Prioritize less-used challenge patterns. In pilot 4, a warmup flag excluded titles with fewer than three answers at 30+ sitelinks from the opener. This is an editorial proxy for familiarity.
+- The fourth draft had 128 distinct questions in 210 slots. All 6,256 canonical answers matched their expected representative. Five shared titles collapse across six question groups. This check measures internal consistency only. It cannot detect an absent answer or measure real player difficulty.
+
+## Optional player and actor aliases
+
+From the repository root run `node examples/person-packs.mjs soccer > soccer-local.json`. Other arguments are `basketball`, `baseball`, `american-football` and `movies`. Use a new output path. The four sports exports retain the original questions and answer IDs. The movies export contains 60 film-to-cast questions only. It is independent of the movie title pack. Load these JSON arrays with the SDK's build function. These local exports do not change the pinned Skill downloads.
+
+[Reviewed spellings](../examples/person-aliases.json) are keyed by topic and Wikidata ID. Nicknames are editorial input rules. Use the source on each answer for eligibility. The matcher folds accents, so Mbappe works for Mbappé. Manning alone can resolve to either brother when only one is eligible. When both qualify, ask for a first name or initial without restarting the clock. Ronaldo stays distinct from CR7. The examples share these rules with the calendar.
+
+## Pilot 5 · Natural input and an accessible finish
+
+Derive short names inside one cast. Reserve canonical names and reviewed aliases before adding unique suggestions. Strip selected honorifics, preserve compound surnames, punctuation variants and regnal numbers. Do not guess a role or a country suffix. [Oz](https://www.gutenberg.org/files/55/55-h/55-h.htm) and [Treasure Island](https://www.gutenberg.org/files/120/120-h/120-h.htm) support Tin Woodman and Captain Smollett. Reviewed shared forms like Bingley still require clarification. This heuristic needs ongoing checks for descriptive character names.
+
+[Title additions](../examples/title-supplements.json) are Wikidata work IDs mapped to English display title, sitelinks and author credit. Use the entity link on each answer. Check English labels, P50 and descriptions, rejecting film and edition records. A representative work suffices for a title-only prompt. Include nonfiction and short fiction. Literal month names can double as personal names. Down counts specifically in Watership Down because [the place](https://www.wikidata.org/wiki/Q478538) is a hill. Do not treat every occurrence of down as a landform.
+
+| Review group | Known cases | Decision |
+|---|---:|---|
+| Character misses | 11 | All now score, nine wrong-work controls rejected |
+| Missing title records | 14 | Thirteen clear omissions plus The Tell-Tale Heart |
+| Missing landform relationship | 1 | Watership Down accepted |
+| Substrings | 2 | Reject Westing as west and Bonesetter as bone |
+| Unverified | 1 | Hold A Song for June pending identification |
+
+The review described 19 title misses but named 18. No new aggregate rate is claimed for its 96 responses. A [separate 24-input sample](../tests/title-holdout.json) was fixed before matching. It was composed locally without another model or players. Initial hits were 20/24. Three missing works were April Morning, The First Fifteen Lives of Harry August and A River Runs Through It. Little Women does not contain a family relationship word. Valid recall went from 20/23 to 23/23 on replay. Reuse for regression only.
+
+Both ends now require three answers with at least 30 sitelinks. Weaker prompts remain in the pool for other uses. Genre and genre-era share a mechanic. Q5 prefers setting twice then genre once to avoid synchronizing with Q2. The film connections include multiple films and pre-1990 films. The earlier pilot used 126 distinct prompts over 30 days and 149 over 90 days. No repeated mechanic among the three marked families, no four-day cooldown violation and no failed opening or closing threshold. Neither sitelinks nor these tests measure real-player enjoyment.
+
+## Current book calendar · Gemini replay
+
+The [Gemini replay](book-gemini-replay.md) covers the full pool of 154 prompts and 7,233 answer links. The first 30 days contain 127 distinct prompts in 210 slots, with 6,475 answer links when each prompt counts once. Over 90 days, 150 distinct prompts fill 630 slots. A repeated prompt counts once for coverage and once per appearance for slots.
+
+## Offline sports preview
+
+Run `npm run build && node examples/sports-demo.mjs > sports.html` from the repository root. Open the file locally to try one fixed seven-question round per sport. Each question allows 25 seconds. The preview embeds the answers for offline play. Keep validation on the server for competitive games.
+
+The sports examples combine reviewed nicknames with surname and initial forms from the roster. Compound surnames such as van der Sar stay together. A registered single name takes precedence over a generated shortcut. Shared forms within a question require clarification on the same timer. Team initials prompts count identical display names once.

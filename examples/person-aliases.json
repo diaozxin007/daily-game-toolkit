@@ -1,0 +1,61 @@
+{
+  "soccer": {
+    "Q615": ["Messi", "Leo Messi", "L. Messi", "L Messi"],
+    "Q11571": ["CR7", "CR 7", "C. Ronaldo", "C Ronaldo", "Cristiano"],
+    "Q21621995": ["Mbappé", "K. Mbappé", "K Mbappé"],
+    "Q10520": ["Beckham", "Becks", "D. Beckham", "D Beckham"],
+    "Q1835": ["Zidane", "Zizou", "Z. Zidane", "Z Zidane"],
+    "Q17515": ["Maradona"],
+    "Q46896": ["Ibrahimović", "Zlatan"]
+  },
+  "basketball": {
+    "Q25369": ["Kobe", "Bryant", "K. Bryant", "K Bryant", "Black Mamba"],
+    "Q36159": ["LeBron", "LBJ", "L. James", "L James"],
+    "Q169452": ["Shaq", "Shaquille Oneal", "Shaq O'Neal"],
+    "Q352159": ["Steph", "Steph Curry", "Curry", "S. Curry", "S Curry"],
+    "Q41421": ["Jordan", "MJ", "M. Jordan"],
+    "Q60478": ["Jordan", "D. Jordan"],
+    "Q29545": ["KD"],
+    "Q8991894": ["Giannis", "Greek Freak"],
+    "Q19844712": ["Luka"],
+    "Q136678": ["The Beard"]
+  },
+  "baseball": {
+    "Q4391858": ["Ohtani", "Shohei", "S. Ohtani", "S Ohtani", "Ohtani Shohei"],
+    "Q600": ["Ichiro", "I. Suzuki", "I Suzuki", "Suzuki Ichiro"],
+    "Q297142": ["DiMaggio", "Joe Di Maggio", "J. DiMaggio", "J DiMaggio", "Joltin' Joe"],
+    "Q213812": ["Ruth"],
+    "Q16234450": ["Bryant"]
+  },
+  "american-football": {
+    "Q313381": ["Brady", "TB12", "T. Brady", "T Brady"],
+    "Q7539": ["Manning", "Peyton", "P. Manning", "P Manning"],
+    "Q316187": ["Manning", "Eli", "E. Manning", "E Manning"],
+    "Q16212482": ["OBJ"],
+    "Q19667998": ["Pat Mahomes"]
+  },
+  "movies": {
+    "Q165219": ["RDJ", "R.D.J.", "Robert Downey Jr", "Robert Downey, Jr."],
+    "Q38111": ["DiCaprio", "Leo DiCaprio", "Leonardo Di Caprio", "Di Caprio"],
+    "Q38119": ["Radcliffe", "Dan Radcliffe", "D. Radcliffe"],
+    "Q202765": ["Winslet", "K. Winslet"],
+    "Q39476": ["Watson"],
+    "Q170510": ["McKellen"],
+    "Q175535": ["Damon"],
+    "Q20993894": ["Hanks"],
+    "Q2263": ["Hanks"],
+    "Q9582": ["Ford"],
+    "Q34436": ["Johansson"],
+    "Q40572": ["Ledger"],
+    "Q37175": ["Depp"],
+    "Q2685": ["Schwarzenegger"],
+    "Q45772": ["Bale"],
+    "Q48337": ["Freeman"],
+    "Q4722037": ["Freeman"],
+    "Q81328": ["Ford"],
+    "Q41163": ["Pacino"],
+    "Q35332": ["Pitt"],
+    "Q342537": ["Reeves"],
+    "Q43416": ["Reeves"]
+  }
+}

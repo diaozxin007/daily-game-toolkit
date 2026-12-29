@@ -1,3 +1,4 @@
+import {personForms,personPack} from './person-packs.mjs'
 import {readFileSync} from 'node:fs'
 import {build,planRounds,normalize} from '../dist/index.js'
 
@@ -26,15 +27,12 @@ function schedule(pool,patterns,types,days=30){
 function movies(){
  const pool=read('bank/movies.json').filter(q=>q.kind!=='actors'||q.answers.filter(a=>a.visibility>=50).length>=4)
  const franchises=new Set()
- for(const {id,name,year} of read('datasets/movies/records.json').records){
-  if(!links.cast[id])continue
+ for(const q of personPack('movies')){
+  const {name}=q.answers[0].facts
   const series=name.match(/Harry Potter|The Lord of the Rings|Star Wars|Pirates of the Caribbean|Avengers|Terminator|The Godfather/)?.[0]
   if(series&&franchises.has(series))continue
   if(series)franchises.add(series)
-  const answers=Object.entries(links.cast[id]).map(([person,[actor,visibility]])=>({
-    id:person,name:actor,visibility,source:wiki(id)+'#P161',facts:{film:id,name,year}
-  }))
-  pool.push({id:'cast-'+id,kind:'cast',question:'Name a cast member of '+name+' ('+year+').',answers})
+  pool.push(q)
  }
  return schedule(pool,['title_words','decade','actors','genre','director','studios','cast'],{default:'film',cast:'person'})
 }
@@ -56,17 +54,28 @@ function geography(){
    {default:'country',capital:'city'})
 }
 
+// Initial questions ask for a displayed team name, not a specific franchise era.
+function teamNames(teams){
+ const groups=Object.groupBy(teams,a=>normalize(a.name))
+ return Object.values(groups).map(items=>{
+  const a=items.reduce((best,item)=>item.visibility>best.visibility?item:best)
+  const aliases=[...new Set(items.flatMap(item=>item.aliases??[]))].filter(s=>!Object.hasOwn(groups,normalize(s)))
+  if(items.length===1)return {...a,aliases}
+  return {...a,aliases,sources:[...new Set(items.flatMap(item=>item.sources??[item.source]))],
+   facts:{...a.facts,teams:items.map(({id,source,visibility})=>({id,source,visibility}))}}
+ })
+}
+
 function sport(topic){
- const pool=read('bank/'+topic+'.json')
- const aliases=new Map(pool.filter(q=>q.kind==='position').flatMap(q=>q.answers).map(a=>[a.id,a.aliases]))
- const players=read('datasets/'+topic+'/players.json').map(({id,name,source,extra})=>({
-   id,name,source,aliases:aliases.get(id)??[],visibility:extra.sitelinks,facts:{year:extra.birth_year,sport:topic}
+ const pool=personPack(topic)
+ const players=read('datasets/'+topic+'/players.json').map(({id,name,source,extra})=>personForms(topic,{
+   id,name,source,visibility:extra.sitelinks,facts:{year:extra.birth_year,sport:topic}
  }))
  const teams=unique(pool.filter(q=>q.kind==='team').flatMap(q=>q.answers))
  const label=topic==='american-football'?'American football':topic
  const player=(topic==='american-football'?'an ':'a ')+label+' player in this collection'
  pool.push(...initials(players,'player-initial',player),
-   ...initials(teams,'team-initial','a team in this '+label+' collection'),
+   ...initials(teamNames(teams),'team-initial','a team in this '+label+' collection'),
    ...grouped('decade',players.filter(a=>Number.isInteger(a.facts.year)),a=>Math.floor(a.facts.year/10)*10,
     d=>'Name '+player+' born in the '+d+'s.'))
  for(const q of pool)if(!q.topic)q.id=topic+'-'+q.id

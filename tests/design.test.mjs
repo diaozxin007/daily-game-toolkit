@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {planRounds,createDailyGame} from '../dist/index.js'
-import {rounds,slots,probes} from '../examples/book-calendar.mjs'
+import {rounds,slots,probes,candidates} from '../examples/book-calendar.mjs'
 
 test('book calendar respects order, cooldown, overlap and replay',()=>{
   assert.equal(rounds.flat().length,210)
@@ -59,7 +59,7 @@ test('book challenges rotate and reviewed titles match only in scope',async()=>{
   'title-food':['Green Eggs and Ham','James and the Giant Peach'],
   'title-city':['The Cairo Trilogy']
  })){
-  const q=all.find(q=>q.id===id)
+  const q=candidates.find(q=>q.id===id)
   for(const name of names)assert.equal(matchAnswer(q,name).status,'matched',name)
  }
  assert.equal(matchAnswer(all.find(q=>q.id==='adapted-1990'),'Coraline').status,'unknown')
@@ -70,6 +70,17 @@ test('topic calendars play through with sourced answers and changing challenges'
  const {matchAnswer}=await import('../dist/index.js')
  for(const [name,make] of Object.entries(calendars)){
   const days=make()
+  const checks={
+   movies:{RDJ:'Robert Downey Jr.',Hanks:'ambiguous'},
+   soccer:{CR7:'Cristiano Ronaldo',Messi:'Lionel Messi',Mbappe:'Kylian Mbappé'},
+   basketball:{Kobe:'Kobe Bryant',Shaq:"Shaquille O'Neal"},
+   baseball:{Ohtani:'Shohei Ohtani'},'american-football':{Manning:'ambiguous',Brady:'Tom Brady'}
+  }
+  for(const [input,expected] of Object.entries(checks[name]??{}))
+   assert.ok(days.flat().some(q=>{
+    const result=matchAnswer(q,input)
+    return (result.answer?.name??result.status)===expected
+   }),input)
   assert.equal(days.length,name==='history'?1:30)
   if(days.length>1)assert.equal(new Set(days.map(r=>r[5].pattern)).size,4)
   for(const [i,pack] of days.entries()){
@@ -84,4 +95,45 @@ test('topic calendars play through with sourced answers and changing challenges'
    assert.equal(game.currentQuestion(),null)
   }
  }
+})
+
+test('calendar accepts scoped character names and keeps shared surnames ambiguous',async()=>{
+ const {matchAnswer}=await import('../dist/index.js')
+ const cast=id=>rounds.flat().find(q=>q.id==='cast-'+id)
+ for(const [work,forms] of Object.entries({
+  Q43361:{Snape:'Severus Snape',Hagrid:'Rubeus Hagrid',Voldemort:'Lord Voldemort'},
+  Q11678:{Gale:'Gale Hawthorne',Prim:'Primrose Everdeen',Effie:'Effie Trinket'},
+  Q170583:{Wickham:'George Wickham','Mr. Bingley':'Charles Bingley','Miss Bingley':'Caroline Bingley'}
+ })){
+  for(const [input,name] of Object.entries(forms)){
+   const q=cast(work)
+   const a=matchAnswer(q,input).answer
+   assert.equal(a.name,name)
+   const game=createDailyGame({pack:[q],questions:1,ordered:true})
+   game.currentQuestion()
+   assert.equal(game.submit(q.id,input).points,10+a.rarity)
+  }
+ }
+ assert.equal(matchAnswer(cast('Q43361'),'Prim').status,'unknown')
+ assert.equal(matchAnswer(cast('Q170583'),'Bingley',true).status,'ambiguous')
+})
+
+test('warmups, distinct mechanics and canonical title replay',async()=>{
+ const {matchAnswer}=await import('../dist/index.js')
+ for(const day of rounds){
+  assert.ok(day[0].answers.filter(a=>a.visibility>=30).length>=3)
+  const mechanics=day.map(q=>q.mechanic).filter(Boolean)
+  assert.equal(mechanics.length,new Set(mechanics).size)
+ }
+ const qs=new Map(rounds.flat().map(q=>[q.id,q]))
+ const merged=new Set()
+ for(const q of qs.values())for(const a of q.answers){
+  assert.equal(matchAnswer(q,a.name).answer?.id,a.id,a.name)
+  if(!a.facts.works)continue
+  assert.equal(q.pattern,'title')
+  assert.equal(a.visibility,Math.max(...a.facts.works.map(w=>w.visibility)))
+  assert.ok(a.facts.works.every(w=>a.sources.includes(w.source)))
+  merged.add(a.name)
+ }
+ assert.deepEqual(merged,new Set(['Midnight Sun','Night Watch','The Years','The Spy','Tales of the Unexpected']))
 })

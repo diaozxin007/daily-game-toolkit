@@ -1,5 +1,5 @@
 import {readFileSync} from 'node:fs'
-import {build,indexBooks,planRounds,matchAnswer,createDailyGame} from '../dist/index.js'
+import {normalize,build,indexBooks,planRounds,matchAnswer,createDailyGame} from '../dist/index.js'
 import assert from 'node:assert/strict'
 const read=path=>JSON.parse(readFileSync(path,'utf8'))
 const works=read('datasets/books/entities.json')
@@ -12,8 +12,8 @@ const clues={
   occupation:/\b(soldier|doctor|teacher|pilot|detective|nurse|baker|priest|sailor|spy|tailor|writer|poet|artist|painter|engineer|professor|lawyer|judge|physician|alchemist|librarian|gardener|cook|chef|merchant|farmer|butcher|carpenter|journalist|postman|magician|clerk|architect|musician|pianist|dancer|shepherd|barber|captain|officer|actor|actress|hunter|glassblower|tinker|cooper)s?\b/i,
   food:/\b(apples?|cake|chocolate|bread|eggs?|ham|cheese|milk|meat|rice|peach(?:es)?|pears?|oranges?|grapes?|soup|honey|butter|potatoes|salt|sugar|pie|jam|fish|banana|lemon|candy|chicken|beef|fruit|berries|tomato|mushrooms?|nuts?|beans?|polenta)\b/i,
   'time of day':/\b(dawn|dusk|morning|evening|afternoon|midnight|midday|noon|night|nights|twilight|sunrise|sunset|daybreak)\b/i,
-  'celestial body':/\b(stars?|moons?|sun|planets?|earth|mars|venus|jupiter|mercury|saturn|comets?|neptune|pluto|asteroids?)\b/i,
-  plant:/\b(rose|tree|grass|oak|pine|maple|orchid|daisy|lily|willow|violet|poppy|flower|thorn|olive|ivy|apple|cedar|elm|birch|cherry|palm|bamboo|wheat|corn|fern|lotus|asphodel)s?\b/i,
+  'celestial body':/\b(stars?|moons?|suns?|planets?|earth|mars|venus|jupiter|mercury|saturn|comets?|neptune|pluto|asteroids?)\b/i,
+  plant:/\b(rose|tulip|tree|grass|oak|pine|maple|orchid|daisy|lily|willow|violet|poppy|flower|thorn|olive|ivy|apple|cedar|elm|birch|cherry|palm|bamboo|wheat|corn|fern|lotus|asphodel)s?\b/i,
   weather:/\b(rain|snow|wind|storm|storms|thunder|lightning|fog|mist|hurricane|blizzard|tempest|tornado|frost|clouds?|hail|sunshine|snowy|rainy|windy|stormy)\b/i
 }
 const wordGroups={
@@ -176,11 +176,185 @@ export const probes=build(sample)
  if(!q.answers.some(a=>a.id===id))q.answers.push({id,name:w.name,source:w.source,aliases:w.aliases,visibility:w.extra.sitelinks,facts:{word,title:w.name}})
 }
 pool.find(q=>q.id==='title-city').answers.push({id:'Q5017794',name:'The Cairo Trilogy',aliases:['Cairo Trilogy'],source:wiki('Q5017794'),visibility:9,facts:{word:'Cairo',title:'The Cairo Trilogy'}})
+// Apply only to the new calendar, after taking the historical evaluation snapshots.
+const hungerSource='https://kids.scholastic.com/content/dam/scholastic/kids/pdf/Book%20Excerpts/HungerGames_excerpt.pdf'
+const hunger=pool.find(q=>q.id==='cast-Q11678')
+for(const [id,name,visibility] of [['Q627215','Gale Hawthorne',11],['Q3921928','Primrose Everdeen',2]])
+ hunger.answers.push({id,name,visibility,source:hungerSource,sources:[hungerSource,wiki(id)],facts:{work:'Q11678',kind:'character'}})
+
+// Keep new title evidence out of the historical probe snapshots.
+// Extend the live title vocabulary after the historical benchmark is built.
+const extraWords={plant:/\b(?:dandelions?|beeches|beech)\b/i,vehicle:/\bstreetcars?\b/i,
+ occupation:/\b(?:merchants?|beekeepers?)\b/i,food:/\btomato(?:es)?\b/i}
+const supplements=read(new URL('./title-supplements.json',import.meta.url))
+for(const q of pool.filter(q=>q.id.startsWith('title-'))){
+ const clue=q.id.slice(6).replaceAll('-',' ')
+ const re=clues[clue]
+ for(const [id,[name,visibility,author]] of Object.entries(supplements)){
+  const word=name.match(re)?.[0]??extraWords[clue]?.exec(name)?.[0]
+  if(word&&!q.answers.some(a=>a.id===id))
+   q.answers.push({id,name,visibility,source:wiki(id),facts:{title:name,word,author}})
+ }
+ q.question=q.question.replace('Name a book','Name a literary work')
+ if(q.id==='title-landform')q.rule+=' Down counts only for a named hill.'
+ if(q.id==='title-month-name')q.rule+=' A month used as a name also counts.'
+}
+const hill=works.Q936801
+pool.find(q=>q.id==='title-landform').answers.push({
+ id:hill.id,name:hill.name,visibility:hill.extra.sitelinks,source:hill.source,
+ sources:[hill.source,wiki('Q478538')],facts:{title:hill.name,word:'Down',landform:'Q478538'}
+})
+const adapted=pool.find(q=>q.id==='adapted-any')
+add({id:'screen-multiple',question:'Name a literary work that inspired at least two distinct films.',
+ answers:adapted.answers.filter(a=>new Set(a.facts.films.map(f=>f.id)).size>=2)},'adaptation','open')
+add({id:'screen-early',question:'Name a literary work that inspired a film released before 1990.',
+ answers:adapted.answers.flatMap(a=>{
+  const films=a.facts.films.filter(f=>Number.isInteger(f.year)&&f.year<1990)
+  return films.length?[{...a,source:movies.get(films[0].id).reference??wiki(films[0].id)+'#P144',facts:{films}}]:[]
+ })},'adaptation','open')
+const shortNames={
+ 'cast-Q523076':{'Friedrich Bhaer':['Professor Bhaer']},
+ 'cast-Q190192':{'Leto I Atreides':['Duke Leto Atreides','Duke Leto','Leto Atreides'],'Wellington Yueh':['Dr. Wellington Yueh','Dr Yueh','Dr. Yueh']},
+ 'cast-Q220331':{'White Queen':['The White Queen'],'White King':['The White King'],'Red King':['The Red King'],'Red Queen':['The Red Queen'],'White Knight':['The White Knight'],'Tweedledum and Tweedledee':['Tweedledum','Tweedledee']},
+ 'cast-Q217352':{
+  'Dr Jekyll':['Dr. Henry Jekyll','Henry Jekyll','Dr Henry Jekyll'],'Mr Hyde':['Mr. Edward Hyde','Edward Hyde','Mr Edward Hyde'],
+  'Mr. Utterson':['Gabriel John Utterson','Gabriel Utterson'],'Mr. Enfield':['Richard Enfield'],
+  'Dr. Lanyon':['Dr. Hastie Lanyon','Hastie Lanyon','Dr Hastie Lanyon']
+ },
+ 'cast-Q191380':{'Captain Phoebus':['Phoebus de Chateaupers'],'Louis XI of France':['King Louis XI','Louis XI']},
+ 'cast-Q161531':{'Marya Bolkonskaya':['Maria Bolkonskaya'],'Hélène Kuragin':['Helene Kuragina'],'Vasili Kuragin':['Prince Vasili Kuragin']},
+ 'cast-Q180736':{'Javert':['Inspector Javert']},
+ 'cast-Q41542':{'Count Dracula':['Dracula']},
+ 'cast-Q182961':{'St. John Rivers':['St John Rivers','St John','St. John']},
+ 'cast-Q480':{'Dulcinea':['Dulcinea del Toboso'],'Maese Nicolás':['Master Nicolás'],'Alonso Quijano':['Don Quixote','Don Quijote','Alonso Quixano','Quixote'],'Sansón Carrasco':['Samson Carrasco']},
+ 'cast-Q165318':{
+  'Dmitry Prokofyich Razumíkhin':['Dmitri Razumikhin'],'Semjon Marmeladov':['Semyon Marmeladov'],
+  'Katerina Ivanovna Marmeladova':['Katerina Ivanovna'],
+  'Sofya Semyonovna Marmeladova':['Sonya','Sonia','Sofya Marmeladova','Sonya Marmeladova'],
+  'Авдотья Романовна Раскольникова':['Dunya','Dounia','Avdotya Romanovna','Avdotya Raskolnikova','Avdotya Romanovna Raskolnikova']
+ },
+ 'cast-Q185118':{'Alexander Smollett':['Captain Smollett']},
+ 'cast-Q130295':{'Wizard of Oz':['The Wizard of Oz'],'Scarecrow':['The Scarecrow'],'Wicked Witch of the West':['The Wicked Witch of the West'],'Glinda the Good Witch':['Glinda'],'The Tin Man':['Tin Woodman','The Tin Woodman']},
+ 'cast-Q140527':{'Louis XIII of France':['Louis XIII'],'Anne of Austria':['Queen Anne'],'Comte de Rochefort':['Rochefort'],'Jean-Armand du Peyrer':['M. de Tréville','Monsieur de Tréville']},
+ 'cast-Q11678':{'Gale Hawthorne':['Gale'],'Primrose Everdeen':['Prim','Primrose'],'Effie Trinket':['Effie']},
+ 'cast-Q43361':{'Severus Snape':['Snape'],'Rubeus Hagrid':['Hagrid'],'Lord Voldemort':['Voldemort'],'Albus Dumbledore':['Dumbledore']},
+ 'cast-Q170583':{'George Wickham':['Wickham','Mr Wickham','Mr. Wickham'],'Charles Bingley':['Bingley','Mr. Bingley','Mr Bingley'],'Caroline Bingley':['Bingley','Miss Bingley']}
+}
+// Only derive forms in the current cast. Never take an existing name or curated alias.
+const honorific=/^(?:Mr|Mrs|Ms|Dr|Miss|Count|Cardinal|Lord|Lady|Sir|Captain|Colonel|Professor|Baron|Bishop|Princess|Squire|Madame|Monsieur)\.? /u
+const generic=/^(?:king|queen|doctor|the|mr|mrs|ms|dr|sir|captain|cardinal|count|lord|lady|princess|prince|professor|baron|bishop|aunt|uncle|sister|brother|master|miss|colonel|inspector|don|dame|grandpa|abbe|maese|squire|marquis|comte|milady|khan)$/i
+const descriptions=new Set(['Black Dog','Blind Pew','White Queen','White King','Red King','Red Queen','March Hare','White Knight','Little Girl','Old Major','Artful Dodger','Tiny Tim','Great Goblin','Humpty Dumpty'])
+function characterForms(answers){
+ const reserved=new Set(answers.flatMap(a=>[a.name,...a.aliases??[]]).map(normalize))
+ const tokens=new Map()
+ // Even a middle name or a hyphenated character can block another shortcut.
+ for(const a of answers)for(const name of [a.name,...a.aliases??[]]){
+  for(const word of name.match(/[\p{L}\p{M}’-]+/gu)??[]){
+   const key=normalize(word)
+   if(!tokens.has(key))tokens.set(key,new Set())
+   tokens.get(key).add(a)
+  }
+ }
+ const forms=new Map()
+ for(const a of answers){
+  const propose=value=>{
+   const key=normalize(value)
+   if(key.length<3||generic.test(key)||reserved.has(key))return
+   if(!forms.has(key))forms.set(key,{value,owners:new Set()})
+   forms.get(key).owners.add(a)
+  }
+  const n=a.name
+  if(/^(Mr|Mrs|Dr) /.test(n))propose(n.replace(' ','. '))
+  if(/^The /.test(n))propose(n.slice(4))
+  else if(honorific.test(n)){
+   propose(n.replace(/\.(?= )/g,''))
+   propose(n.replace(honorific,''))
+  }else if(!descriptions.has(n)){
+   const triple=n.match(/^(\p{Lu}\p{Ll}+) \p{Lu}\p{Ll}+ (\p{Lu}[\p{L}’-]+)$/u)
+   if(triple){propose(triple[1]);propose(triple[2]);propose(triple[1]+' '+triple[2])}
+   const parts=n.match(/^(\p{Lu}\p{Ll}+) ((?:(?:Van|Von|de|del|van|von) )?\p{Lu}[\p{L}’-]+)$/u)
+   if(parts){propose(parts[1]);propose(parts[2])}
+  }
+ }
+ // A shared surname may occur only in compound forms (e.g. de Villefort).
+ for(const a of answers){
+  const last=a.name.split(' ').at(-1)
+  const key=normalize(last)
+  if(tokens.get(key)?.size>1&&!reserved.has(key)&&!generic.test(key)&&key.length>=3&&!forms.has(key))
+   forms.set(key,{value:last,owners:new Set()})
+ }
+ for(const [key,{value,owners}] of forms){
+  for(const a of tokens.get(key)??[])owners.add(a)
+  for(const a of owners)a.aliases=[...a.aliases??[],value]
+ }
+}
+function mergeTitles(answers){
+ const groups=Object.groupBy(answers,a=>a.name.normalize('NFKC').trim().toLowerCase())
+ return Object.values(groups).map(group=>{
+  if(group.length===1)return group[0]
+  // A shared title should never earn a bonus for an obscure namesake.
+  group.sort((a,b)=>b.visibility-a.visibility||a.id.localeCompare(b.id))
+  const first=group[0]
+  return {...first,aliases:[...new Set(group.flatMap(a=>a.aliases??[]))],
+   sources:[...new Set(group.flatMap(a=>[a.source,...a.sources??[]]))],
+   facts:{...first.facts,works:group.map(({id,source,visibility})=>({id,source,visibility}))}}
+ })
+}
+// Only use explicit setting edges. Do not infer a country from authorship or language.
+const regions={
+ England:['London','Kent','Yorkshire','Devon','Hertfordshire','Southern England','Dartmoor','Whitby','Sussex','Essex','Berkshire'],
+ France:['Paris','Marseille','Calais','La Rochelle','Béthune','Yonville'],
+ Germany:['Berlin','Munich'],Scotland:['Edinburgh','Glasgow'],Japan:['Tokyo','Kyoto'],
+ California:['Los Angeles','San Francisco','Salinas Valley'],Massachusetts:['Boston'],
+ 'United States':['New York City','Los Angeles','San Francisco','Chicago','Boston','California','Massachusetts','Southern United States','Florida','Alabama','Missouri','Oklahoma','Arkansas','New Orleans','Maine','Alaska','Salinas Valley']
+}
+const additionsByPrompt=[
+ ['author','J. K. Rowling','Q95612695','The Ickabog',12],
+ ['author','J. R. R. Tolkien','Q340515','The Fall of Gondolin',20],
+ ['characters','Percy Jackson','Q1991641','The Battle of the Labyrinth',25],
+ ['characters','Percy Jackson','Q17985964','The Blood of Olympus',13]
+]
+for(const [field,value,id,name,visibility] of additionsByPrompt){
+ const q=pool.find(q=>q.answers[0].facts[field]===value)
+ if(!q.answers.some(a=>a.id===id))q.answers.push({id,name,source:wiki(id),visibility,facts:{record_id:id,[field]:value}})
+}
+const weekday=pool.find(q=>q.pattern==='title'&&q.question.includes('day of the week'))
+if(!weekday.answers.some(a=>a.id==='Q16956174'))weekday.answers.push({
+ id:'Q16956174',name:'The Wednesday Wars',visibility:3,source:wiki('Q16956174'),facts:{title:'The Wednesday Wars',title_words:['wednesday']}})
+const workForms={Q16956174:['Wednesday Wars'],Q1141764:['Black Tulip'],Q6911:['Diary of Anne Frank'],Q183565:['Twenty Thousand Leagues Under the Seas'],Q2294155:['Sirens of Titan'],Q2507552:['The History of Mr. Polly']}
+for(const q of pool){
+ if(['setting','place challenge'].includes(q.pattern)){
+  const target=q.answers[0].facts.settings
+  for(const w of Object.values(works)){
+   const location=w.tags?.settings?.find(x=>x===target||regions[target]?.includes(x))
+   if(!location||w.extra.sitelinks==null||q.answers.some(a=>a.id===w.id||normalize(a.name)===normalize(w.name)))continue
+   q.answers.push({id:w.id,name:w.name,aliases:w.aliases,visibility:w.extra.sitelinks,source:w.source,
+    facts:{record_id:w.id,settings:target,location}})
+  }
+ }
+ for(const a of q.answers){
+  const extra=workForms[a.id]
+  if(extra)a.aliases=[...new Set([...a.aliases??[],...extra])]
+ }
+ if(shortNames[q.id])for(const a of q.answers){
+  const extra=shortNames[q.id][a.name]
+  if(extra)a.aliases=[...new Set([...a.aliases??[],...extra])]
+ }
+ if(q.pattern==='reverse')characterForms(q.answers)
+ if(['genre','genre era'].includes(q.pattern))q.mechanic='genre'
+ if(q.pattern==='title'){
+  q.answers=mergeTitles(q.answers)
+  q.warmup=q.answers.filter(a=>a.visibility>=30).length>=3
+ }
+ if(['setting','place challenge'].includes(q.pattern))q.mechanic='location'
+ if(['adaptation','film decade'].includes(q.pattern))q.mechanic='screen'
+}
 export const candidates=build(pool)
-export const slots=[['title'],['adaptation','genre'],['author','reverse','setting'],['reverse','setting','author'],['setting','author','reverse'],['film decade','character clue','genre era','place challenge'],['title']]
+// Three-day Q5 preference avoids synchronizing with the two-day Q2 cycle.
+export const slots=[['title'],['adaptation','genre'],['author','reverse'],['reverse','author'],['setting','setting','genre'],['film decade','character clue','genre era','place challenge'],['title']]
 export const rounds=planRounds(candidates,slots,30,4)
 for(const [day,pack] of rounds.entries()){
- assert.deepEqual(pack.map(q=>q.pattern).sort(),[pack[1].pattern,'author',pack[5].pattern,'reverse','setting','title','title'].sort())
+ assert.deepEqual(pack.slice(2,4).map(q=>q.pattern).sort(),['author','reverse'])
  assert.ok(['genre','adaptation'].includes(pack[1].pattern))
  assert.equal(pack[0].level,'open')
  assert.equal(pack[6].level,'open')

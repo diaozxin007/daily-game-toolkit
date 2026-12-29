@@ -26,6 +26,23 @@ Run the [Bookillion example](examples/bookillion.mjs) with `npm run build && nod
 
 > Use Node.js 22.18+ or 24+ to run the TypeScript scripts. The SDK has no third-party runtime dependencies.
 
+**Install the npm SDK.** Use Node.js 22.18 or later. The SDK uses ESM and has no third-party runtime dependencies. Save the example as `demo.mjs` and run `node demo.mjs`.
+
+```sh
+npm install daily-game-toolkit
+```
+
+```js
+import { createDailyGame } from 'daily-game-toolkit'
+import { loadPack } from 'daily-game-toolkit/packs'
+
+const pack = await loadPack('soccer')
+const game = createDailyGame({ pack, questions: 7, timeLimit: 25, typos: true })
+console.log(game.currentQuestion())
+```
+
+Each call to `loadPack` downloads the selected pack from GitHub and checks its SHA-256 and question count. Reuse the loaded pack across games. For competitive play, submit answers on the server and send only the current prompt to the browser. Full datasets, the AI Skill, CLI and experimental calendars live in the [GitHub repository](https://github.com/diaozxin007/daily-game-toolkit). Use a checkout for the local examples below.
+
 **Try one question offline.** From a full checkout, run this command and enter `Edinson Cavani`. The CLI prints `matched`, the [source record](https://www.wikidata.org/wiki/Q167790) and `Rarity: 20`. The SDK example in C adds the 10 base points.
 
 ```sh
@@ -128,6 +145,8 @@ Of 8,063 questions with multiple answers, 473 lack comparable [visibility data](
 | Verify | `verify.py` checks rebuilt data, citations and hashes. `npm run parity` compares TypeScript and Python match status, IDs and rarity. |
 
 ### How often did the matcher accept an answer?
+
+**Separate book calendar evaluation.** Gemini web answered all 154 candidate prompts. After deduplication within each prompt, 981/1,505 inputs matched initially (65.18%) and 1,077/1,505 matched on replay after edits (71.56%). This replay measures repairs on known inputs. It cannot predict player accuracy. The experimental calendar is outside the ten pack totals above. [Results by prompt group](docs/book-gemini-replay.md)
 
 In Blind 06, Gemini and DeepSeek received 400 English prompts without answer keys. Typo suggestions were off. We counted each non-empty response, including multiple responses to a prompt.
 
