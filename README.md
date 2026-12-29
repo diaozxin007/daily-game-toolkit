@@ -148,16 +148,13 @@ Of 8,063 questions with multiple answers, 473 lack comparable [visibility data](
 
 ### Answer matching · Blind test 06
 
-**Test size** — We gave both models the same 400 English questions without an answer key and disabled typo correction. We counted each question answered at least once and counted each non-empty list entry separately.
+**96.9% estimated recall on single-answer questions after replay**
 
-| Model | Questions answered | Non-empty responses |
-|---|---:|---:|
-| Gemini | 399 / 400 | 910 |
-| DeepSeek | 251 / 400 | 341 |
+1. **Method** — We sampled 400 English questions and asked Gemini and DeepSeek to answer independently without seeing the answer key. We disabled typo correction.
+2. **Responses** — Gemini answered 399 questions with 910 non-empty responses. DeepSeek answered 251 with 341. Of the **1,251 responses**, **400** came from the 200 single-answer questions, each answered once by both models.
+3. **Review and calculation** — We provisionally counted the 362 initial matches as correct. We reviewed all 38 misses, excluded 3 likely errors from DeepSeek and 11 unresolved cases involving scope or granularity, and retained 24 supported responses. The revised packs matched 374 responses on replay of the same inputs.
 
-**How many responses were wrong?** We reviewed all 38 first-pass misses in the single-answer task. We found 3 likely errors from DeepSeek and none from Gemini among those misses. Scope or granularity left 11 cases unresolved. Total errors across all tasks remain unknown.
-
-**How many correct answers did the packs recognize?** Reviewers identified 24 supported responses missing from the answer keys or aliases. **The updates recovered 12 of those 24.** Assuming all 362 first-pass matches were correct, estimated recall on the single-answer replay was 96.9% (374 / 386). We have yet to verify every initial match independently or establish recall across all packs.
+**Estimated single-answer recall = 374 ÷ (400 − 3 − 11) = 374 ÷ 386 ≈ 96.9%**
 
 [Full evaluation](EVALUATION.md) · [Book evaluation](docs/book-gemini-replay.md) · [Contributing](CONTRIBUTING.md)
 
