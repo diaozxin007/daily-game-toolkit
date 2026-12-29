@@ -10,7 +10,7 @@ Build a Krillion-like daily trivia game with the **AI Skill and TypeScript SDK**
 
 | Developer question | What you get |
 |---|---|
-| Where do I get questions and answers? | [Nine packs across eight subjects](#packs) with 15,566 English questions and a source for each accepted answer. 6,516 questions are ready for rare-answer play. |
+| Where do I get questions and answers? | [Ten packs across eight subjects](#packs) with 14,222 English questions and a source for each accepted answer. 6,639 questions are ready for rare-answer play. |
 | How do I judge free-text answers? | The [matcher](#matching) checks names and aliases first, then Latin accent variants. Players can confirm optional spelling suggestions. |
 | How do I score rarity before anyone plays? | The [scorer](#rarity) compares Wikimedia sitelink counts within each question and awards a 0–100 point bonus. |
 
@@ -83,7 +83,8 @@ Expect `matched` and 30 points. For seven daily questions, pass the full `pack` 
 
 | Pack | Prompts | Answer links | Scored questions | Rare mode |
 |---|---:|---:|---:| ---: |
-| [movies](bank/movies.json) | 6,794 | 112,400 | 3,738 | 3,737 |
+| [movies](bank/movies.json) | 3,873 | 116,163 | 3,861 | 3,860 |
+| [movies-classic](bank/movies-classic.json) | 1,577 | 1,725 | 0 | 0 |
 | [books](bank/books.json) | 365 | 6,831 | 360 | 360 |
 | [books-classic](bank/books-classic.json) | 1,520 | 1,563 | 0 | 0 |
 | [history](bank/history.json) | 62 | 90 | 0 | 0 |
@@ -92,7 +93,9 @@ Expect `matched` and 30 points. For seven daily questions, pass the full `pack` 
 | [basketball](bank/basketball.json) | 1,655 | 5,309 | 564 | 564 |
 | [american-football](bank/american-football.json) | 1,311 | 2,620 | 350 | 345 |
 | [geography](bank/geography.json) | 251 | 2,506 | 251 | 251 |
-| Total | 15,566 | 143,974 | 6,526 | 6,516 |
+| Total | 14,222 | 149,462 | 6,649 | 6,639 |
+
+**Movie rounds.** Use `movies` for title choices including voice credits, or `movies-classic` with `mode: "classic"` for director recall. A full seven-question movie round mixes at least four types, with up to two cast questions and one studio question. Cast prompts in this mix need five movies with 60 or more Wikimedia sitelinks each. This measures movie visibility. A custom subset that cannot fill the mix uses a regular draw.
 
 **Choosing book prompts.** Use `books` for title choices by author, character, setting, genre or title word. Use `books-classic` with `mode: "classic"` to name a credited author. Some works have multiple accepted authors. Publication dates stay in the source data.
 
@@ -100,16 +103,16 @@ Expect `matched` and 30 points. For seven daily questions, pass the full `pack` 
 
 Profile counts below refer to the core sample. [Supplemental credits and team histories](SOURCES.md#relationship-coverage) expand accepted answers without requiring full profiles.
 
-The collection covers 193 countries, 33 historical records, 1,520 literary works, 1,522 films, 1,434 distinct players and 63 finals. An answer counts once per question it fits. Prompts are in English. Country names include multilingual forms. Some namesakes are excluded.
+The collection covers 193 countries, 33 historical records, 1,520 literary works, 1,577 films, 1,434 distinct players and 63 finals. An answer counts once per question it fits. Prompts are in English. Country names include multilingual forms. Some namesakes are excluded.
 
 [Sources and rebuild](SOURCES.md) · [Geography credits](datasets/geography/README.md) · [Verification manifest](manifest.json)
 
 ### Which mode should I use?
 
-- **Classic** (`mode: "classic"`) accepts all 15,566 questions and awards 10 points per correct answer. Use it for history.
+- **Classic** (`mode: "classic"`) accepts all 14,222 questions and awards 10 points per correct answer. Use it for history.
 - **Rare answer** (`mode: "rare-answer"`, the default) includes all 251 geography questions and 2,168 questions across the four sports packs.
 
-Of 6,968 questions with multiple answers, 442 lack comparable [visibility data](SOURCES.md#visibility-snapshot) for at least one answer. That leaves 6,526 scored questions. On nine team questions and one film question, every answer earns the same bonus. The default selector skips those ten, leaving **6,516 questions** where the choice of answer affects the score.
+Of 7,121 questions with multiple answers, 472 lack comparable [visibility data](SOURCES.md#visibility-snapshot) for at least one answer. That leaves 6,649 scored questions. On nine team questions and one film question, every answer earns the same bonus. The default selector skips those ten, leaving **6,639 questions** where the choice of answer affects the score.
 
 ### How are the packs built?
 

@@ -1,17 +1,17 @@
 {
   "totals": {
-    "questions": 15566,
-    "answer_links": 143974,
-    "aliases": 52499,
-    "scored": 6526
+    "questions": 14222,
+    "answer_links": 149462,
+    "aliases": 96717,
+    "scored": 6649
   },
   "unique_players": 1434,
   "packs": {
     "movies": {
-      "questions": 6794,
-      "answer_links": 112400,
-      "aliases": 5,
-      "scored": 3738,
+      "questions": 3873,
+      "answer_links": 116163,
+      "aliases": 44223,
+      "scored": 3861,
       "hosts": [
         "catalog.afi.com",
         "clerks3.movie",
@@ -27,7 +27,17 @@
         "www.rottentomatoes.com",
         "www.wikidata.org"
       ],
-      "sha256": "03d5c648ec883abc6b87aee64a21b964ffee614e1f8b9a2b23e4ae480405ada9"
+      "sha256": "456af89f5336c08a4127e843f6e8a5188be97a0e02f4aa7d7fddaa8191b86a96"
+    },
+    "movies-classic": {
+      "questions": 1577,
+      "answer_links": 1725,
+      "aliases": 0,
+      "scored": 0,
+      "hosts": [
+        "www.wikidata.org"
+      ],
+      "sha256": "6557c9b7bea6aa02cb25befd11a94c6125bbb1b4459eb40dc2b03ed0eaef0f06"
     },
     "books": {
       "questions": 365,
@@ -180,6 +190,7 @@
     "datasets/history/records.json": "777e54e4ea9374a58ec7f9e4695f55b649b7148be8ba89deb01db993d3f42904",
     "datasets/imports/sports_wikidata.json.gz": "6d42474cc0d29a975ecca29699d4df65ea2f3d6bf370af1bededd571f1c38dcc",
     "datasets/movies/credits.json": "d6d5cdf0ed47d8c0a79df571c82699e8d00e1ec361f7369258ff8cce0842d3cf",
+    "datasets/movies/expanded.json": "8522994d439d9f09523adabbe8221cd9de0f2d6aa6434ba971a510668fbdd372",
     "datasets/movies/records.json": "a706a943e279631dd28bcee797bd88844deeb8ec9dbd69e1baff30646bc28e47",
     "datasets/movies/wikidata.json.gz": "df5699ae6d2965eaaafd5628a270215abeea7bc5fb4fa7d7e7bd818ad8a6cfcb",
     "datasets/reviewed.json": "2fe68d764f89882c1db05e8e6a941e0c1e4cb807f793156e2f0944e277d0a114",

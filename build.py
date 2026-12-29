@@ -12,7 +12,7 @@ from quiz import norm, build
 
 DATA = ROOT/'datasets'
 SPORTS = ('soccer','baseball','basketball','american-football')
-PACKS = ('movies','books','books-classic','history',*SPORTS,'geography')
+PACKS = ('movies','movies-classic','books','books-classic','history',*SPORTS,'geography')
 
 def read(path):
     return json.loads(path.read_text(encoding='utf8'))
@@ -92,6 +92,10 @@ def team_names(a, rules):
 
 def generate(pack):
     credits = read(DATA/pack/'credits.json') if pack in ('movies','books') else {}
+    if pack == 'movies':
+        # The Forbidden Journey is an attraction, not a feature film.
+        credits = {person:[t for t in titles if t['id'] != 'Q16641324']
+                   for person,titles in credits.items()}
     teams = read(DATA/'team-aliases.json').get(pack, {})
     reviewed = read(DATA/'reviewed.json')
     visibility = read(DATA/'visibility.json') if pack in (*SPORTS, 'geography') else None
@@ -123,6 +127,8 @@ def generate(pack):
             extend_credits(q['answers'], credits, 'actors' if pack=='movies' else 'author')
             if len(q['answers']) < 3:
                 continue
+        if pack == 'movies':
+            movie_aliases(q['answers'])
         for a in q['answers']:
             for rule in aliases[a['name']]:
                 if rule['scope'] in (qid, qid.rsplit('-', 1)[0]):
@@ -154,6 +160,62 @@ TITLE_WORDS = {
     'a day of the week': set('monday tuesday wednesday thursday friday saturday sunday'.split()),
 }
 
+MOVIE_ALIASES = {
+    'Q102438': ["Harry Potter and the Sorcerer's Stone"],
+    'Q288173': ['Mission Impossible 3', 'Mission: Impossible 3'],
+    'Q170564': ['Terminator 2'],
+    'Q163872': ['TDK'],
+    'Q127367': ['The Fellowship of the Ring', 'Fellowship of the Ring'],
+    'Q164963': ['The Two Towers'],
+    'Q131074': ['The Return of the King'],
+    'Q104905': ['WALL E', 'WALLE'],
+}
+
+def movie_aliases(answers):
+    # Never choose a winner between competing titles or lose sequel numbers.
+    taken = {norm(v) for a in answers for v in [a['name'], *a['aliases']]}
+    owners = defaultdict(set)
+    for a in answers:
+        title = a['name']
+        variants = list(MOVIE_ALIASES.get(a['id'], []))
+        plain = re.sub(r"[:.,!?‘’'“”]", "", title)
+        for sep in (' ', ''):
+            v = ' '.join(re.sub('[–—-]', sep, plain).split())
+            if len(v) >= 4:
+                variants.append(v)
+        if title.startswith('The ') and len(title[4:]) >= 4:
+            variants.append(title[4:])
+        for v in variants:
+            if norm(v) not in taken:
+                owners[norm(v)].add((a['id'],v))
+    by_id = {a['id']:a for a in answers}
+    for options in owners.values():
+        if len(options)==1:
+            rid, alias = next(iter(options))
+            by_id[rid]['aliases'].append(alias)
+
+def movie_groups(add, r):
+    extra, year = r['extra'], r['year']
+    decade = year//10*10
+    add(f'Name a movie in this collection from the {decade}s.',r,year=year,decade=decade)
+    for genre in extra['genres']:
+        if genre not in ('action film','science fiction film','horror film','comedy film',
+                         'fantasy film','animated film','adventure film','crime film','thriller film'):
+            continue
+        label = genre.replace('comedy film','comedy').replace('thriller film','thriller')
+        article = 'an' if label[0] in 'aeiou' else 'a'
+        add(f'Name {article} {label} in this collection.',r,genre=genre)
+        add(f'Name {article} {label} from the {decade}s in this collection.',r,genre=genre,year=year)
+        if extra['runtime_minutes']<100:
+            add(f'Name {article} {label} under 100 minutes in this collection.',r,genre=genre,minutes=extra['runtime_minutes'])
+    tokens = set(re.findall('[a-z]+|[0-9]+',r['name'].lower()))
+    for theme,words in TITLE_WORDS.items():
+        if tokens & words:
+            add(f'Name a movie in this collection with {theme} in its English title.',r,title_words=sorted(tokens & words))
+    numbers = sorted(t for t in tokens if t.isdigit() or t in 'one two three four five six seven eight nine ten eleven twelve thirteen'.split())
+    if numbers:
+        add('Name a movie in this collection with a number in its English title.',r,title_words=numbers)
+
 def base_questions(pack, corrections, credits):
     if pack == 'geography':
         countries = read(DATA/'geography/countries.json')
@@ -176,8 +238,17 @@ def base_questions(pack, corrections, credits):
                                                   'https://cldr.unicode.org/', 'datasets/geography/sources.json']))
             yield dict(id=q['id'],topic=pack,question=q['question'],answers=answers,rule=q['rule'],scope=q['scope'])
         return
-    dataset = 'books' if pack == 'books-classic' else pack
+    dataset = pack.removesuffix('-classic')
     rows = corrected(read(DATA/dataset/'records.json')['records'], corrections)
+    if dataset == 'movies':
+        merged = {r['id']:r for r in rows}
+        for r in read(DATA/'movies/expanded.json'):
+            if r['id'] in merged:
+                prev = merged[r['id']]['extra']
+                for field in ('actors','genres','studios'):
+                    r['extra'][field] = sorted(set(prev[field]+r['extra'][field]))
+            merged[r['id']] = r
+        rows = list(merged.values())
     groups = defaultdict(dict)
     def question(kind, token, text, answers):
         return dict(id=dataset+'-'+kind+'-'+key(str(token)),topic=pack,question=text,answers=answers)
@@ -211,19 +282,15 @@ def base_questions(pack, corrections, credits):
                     title = name.removeprefix('first publication of ').removeprefix('adoption of ')
                     yield question(prop,rid,f'Who is listed in the history pack as {role} {title}?',people)
             continue
-        movie = pack == 'movies'
+        movie = dataset == 'movies'
         noun,role,verb = ('film','director','directed') if movie else ('book','author','written')
-        label = 'release' if movie else 'publication'
         extra = r['extra']
-        if movie:
-            yield question('year',rid,f'What is the earliest listed {label} year for the {noun} “{name}” by {r["people"][0]}?',
-                           [answer(r,str(year),title=name,year=year)])
-            add(f'Name a {noun} in this collection with an earliest listed {label} year of {year}.',r,year=year)
-        if movie or pack == 'books-classic':
+        if pack.endswith('-classic'):
             yield question(role,rid,f'Name a credited {role} of the {noun} “{name}” ({year}).',
                            [answer(r,p,title=name,year=year,**{role:p}) for p in r['people']])
-            if not movie:
-                continue
+            continue
+        if movie:
+            movie_groups(add,r)
         if pack == 'books':
             for genre in extra['genres']:
                 if genre in ('science fiction','fantasy','detective fiction','horror fiction',
@@ -243,7 +310,10 @@ def base_questions(pack, corrections, credits):
         fields = {'actors':'featuring','studios':'with production company'} if movie else {'characters':'featuring the character','settings':'set in'}
         for field, phrase in fields.items():
             for value in extra.get(field,[]):
-                add(f'Name a {noun} in this collection {phrase} {value}.',r,**{field:value})
+                facts = {field:value}
+                if field=='actors' and value in extra.get('voices',[]):
+                    facts['credit'] = 'voice'
+                add(f'Name a {noun} in this collection {phrase} {value}.',r,**facts)
     if pack in SPORTS:
         sport = pack.replace('-',' ')
         affiliations = read(DATA/pack/'affiliations.json')
@@ -285,6 +355,13 @@ def base_questions(pack, corrections, credits):
         answers = list(members.values())
         if len(answers)<3 and answers[0]['facts'].get('author') not in credits:
             continue
+        if pack == 'movies':
+            counts = defaultdict(int)
+            for a in answers:
+                counts[norm(a['name'])] += 1
+            for a in answers:
+                if counts[norm(a['name'])]>1:
+                    a['name'] += f" ({merged[a['id']]['year']})"
         names = {norm(a['name']) for a in answers}
         if len(names)!=len(answers):
             continue
@@ -296,7 +373,12 @@ def base_questions(pack, corrections, credits):
                     aliases.append(alias)
                     seen.add(norm(alias))
             a['aliases'] = aliases
-        yield question('group',text,text,answers)
+        q = question('group',text,text,answers)
+        if pack == 'movies':
+            q['question'] = text.removesuffix('..')+'.' if text.endswith('..') else text
+            facts = answers[0]['facts']
+            q['kind'] = next(k for k in ('actors','director','studios','genre','title_words','decade') if k in facts)
+        yield q
 
 if __name__ == '__main__':
     (ROOT/'bank').mkdir(exist_ok=True)
