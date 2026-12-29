@@ -7,7 +7,8 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.request import urlopen
 
-BASE = 'https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/main'
+LOCK = json.loads(Path(__file__).with_name('packs.lock.json').read_text(encoding='utf8'))
+BASE = "https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/" + LOCK['commit']
 PACKS = ('geography', 'history', 'books', 'movies', 'soccer', 'basketball',
          'baseball', 'american-football')
 
@@ -43,7 +44,7 @@ def main():
     parser.add_argument('--dir', type=Path, default=Path('bank'))
     args = parser.parse_args()
     try:
-        manifest = json.loads(read('manifest.json'))['packs']
+        manifest = LOCK['packs']
         for name in dict.fromkeys(args.packs):
             fetch(name, args.dir, manifest[name])
     except (OSError, ValueError, KeyError, TypeError) as exc:

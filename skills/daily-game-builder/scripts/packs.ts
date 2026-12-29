@@ -1,7 +1,8 @@
 import {build, type Prepared} from './matching.ts'
+import lock from './packs.lock.json' with {type:'json'}
 export const topics = ['movies','books','history','soccer','basketball','baseball','american-football','geography'] as const
 export type Topic = typeof topics[number]
-export const repository = 'https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/main'
+export const repository = `https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/${lock.commit}`
 
 async function read(url:string) {
   const response = await fetch(url,{signal:AbortSignal.timeout(45000)})
@@ -11,10 +12,7 @@ async function read(url:string) {
 
 export async function downloadPack(topic:Topic, base=repository, existing?:ArrayBuffer) {
   if (!topics.includes(topic)) throw Error('Unknown pack: '+topic)
-  const manifest = await (await read(base+'/manifest.json')).json() as {
-    packs:Record<Topic,{sha256:string,questions:number}>
-  }
-  const info = manifest.packs[topic]
+  const info = lock.packs[topic]
   const bytes = existing ?? await (await read(base+'/bank/'+topic+'.json')).arrayBuffer()
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
   if (Array.from(digest,x => x.toString(16).padStart(2,'0')).join('') !== info.sha256)

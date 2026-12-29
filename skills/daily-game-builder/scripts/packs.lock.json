@@ -1,0 +1,37 @@
+{
+  "commit": "def002ef7204e33d49cbfb54c618d387caa57361",
+  "packs": {
+    "movies": {
+      "questions": 6794,
+      "sha256": "03d5c648ec883abc6b87aee64a21b964ffee614e1f8b9a2b23e4ae480405ada9"
+    },
+    "books": {
+      "questions": 3553,
+      "sha256": "606ecc615e874a23ce89bbf9204470beb4bf1b9b147fbc583e40d35fa4dd4064"
+    },
+    "history": {
+      "questions": 62,
+      "sha256": "1dff6f54c895d93f80fb1ea43367eaf795770ae4e92bdaade3d9b49e3289eac0"
+    },
+    "soccer": {
+      "questions": 2090,
+      "sha256": "997793433e32476aaa73a30dd316f9afd23a7e09f46c1f73d3142a35104c0259"
+    },
+    "baseball": {
+      "questions": 1518,
+      "sha256": "e57f02650f2a92d193a77ba429c3704eeb5c8de210d52a02ef9fdef6d7c2c205"
+    },
+    "basketball": {
+      "questions": 1655,
+      "sha256": "bd101274e40d3115e5c0ba54be3899d89d867f71eaf8b090fbf3216a5055aea5"
+    },
+    "american-football": {
+      "questions": 1311,
+      "sha256": "89cf6b2f08d884e32aef5cda7f15a27275495c1c6bdd9cbe568358d1b1f51fbc"
+    },
+    "geography": {
+      "questions": 251,
+      "sha256": "d68d22b639f9c914dc4e168da5bae9af3a30e76c71962fdd0b70c20cd860c6cb"
+    }
+  }
+}

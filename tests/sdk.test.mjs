@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {build,matchAnswer,calculateRarity,createDailyGame,normalize,loadPack,selectDailyQuestions} from '../dist/index.js'
+import {build,matchAnswer,calculateRarity,createDailyGame,normalize,downloadPack,loadPack,selectDailyQuestions} from '../dist/index.js'
 const read=file=>JSON.parse(readFileSync(file))
 const sample=read('skills/daily-game-builder/scripts/example.json')
 const pack=build(read('bank/soccer.json'))
@@ -64,19 +64,31 @@ test('confirm spelling within original deadline',()=>{
   assert.equal(game.submit(id,'Brazil').points,10)
 })
 test('download only selected pack, reject bad hash/count and missing files',async t=>{
-  const raw=readFileSync('bank/history.json'), manifest=read('manifest.json')
+  const raw=readFileSync('bank/history.json')
+  const {default:lock}=await import('../dist/packs.lock.json',{with:{type:'json'}})
+  assert.match(lock.commit,/^[0-9a-f]{40}$/)
+  const report=read('manifest.json')
+  for(const [topic,{questions,sha256}] of Object.entries(report.packs))
+    assert.deepEqual(lock.packs[topic],{questions,sha256})
   const calls=[]
   t.mock.method(globalThis,'fetch',async url=>{
     calls.push(url)
-    if(url.endsWith('manifest.json')) return Response.json(manifest)
     return url.endsWith('history.json') ? new Response(raw) : new Response(null,{status:404})
   })
   assert.equal((await loadPack('history')).length,62)
-  assert.equal(calls.length,2)
+  assert.deepEqual(calls,[`https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/${lock.commit}/bank/history.json`])
+  const cache=Uint8Array.from(raw).buffer
+  await downloadPack('history',undefined,cache)
+  new Uint8Array(cache)[0]^=1
+  await assert.rejects(downloadPack('history',undefined,cache),/SHA/)
+  assert.equal(calls.length,1)
   await assert.rejects(loadPack('books'),/404/)
-  manifest.packs.history.questions++
+  const info=lock.packs.history
+  const original={...info}
+  t.after(()=>Object.assign(info,original))
+  info.questions++
   await assert.rejects(loadPack('history'),/count/)
-  manifest.packs.history.sha256='bad'
+  info.sha256='bad'
   await assert.rejects(loadPack('history'),/SHA/)
 })
 

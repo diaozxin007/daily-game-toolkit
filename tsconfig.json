@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "strict": true, "target": "ES2022", "module": "NodeNext",
+    "strict": true, "resolveJsonModule": true, "target": "ES2022", "module": "NodeNext",
     "rewriteRelativeImportExtensions": true, "declaration": true,
     "skipLibCheck": true, "outDir": "dist", "noEmitOnError": true
   },
