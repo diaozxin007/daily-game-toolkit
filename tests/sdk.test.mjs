@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {build,matchAnswer,calculateRarity,createDailyGame,normalize,downloadPack,loadPack,selectDailyQuestions} from '../dist/index.js'
+import {build,matchAnswer,supportsRarity,calculateRarity,createDailyGame,normalize,downloadPack,loadPack,selectDailyQuestions} from '../dist/index.js'
 const read=file=>JSON.parse(readFileSync(file))
 const sample=read('skills/daily-game-builder/scripts/example.json')
 const pack=build(read('bank/soccer.json'))
@@ -134,6 +134,10 @@ test('Bookillion author prompts accept title variants and reject contributor cre
   check('J. K. Rowling', "Harry Potter and the Sorcerer’s Stone", 'matched', "Harry Potter and the Philosopher's Stone")
   check('Jules Verne', 'Around the World in 80 Days', 'matched', 'Around the World in Eighty Days')
   check('Agatha Christie', 'Murder in the Calais Coach', 'matched', 'Murder on the Orient Express')
+  assert.ok(books.every(q=>supportsRarity(q) && !/in this collection|a adventure/.test(q.question)))
+  for(const name of ['Chamber of Secrets','Goblet of Fire','Deathly Hallows'])
+    check('J. K. Rowling',name,'matched','Harry Potter and the '+name)
+  check('Stephen King','Shining','matched','The Shining')
   check('Stephen King', 'cArrIE', 'matched', 'Carrie')
   check('Neil Gaiman', "Information Doesn't Want to Be Free", 'unknown')
   check('Neil Gaiman', 'Noisy Outlaws', 'unknown')
