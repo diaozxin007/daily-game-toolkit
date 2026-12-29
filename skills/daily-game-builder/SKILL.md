@@ -1,6 +1,6 @@
 ---
 name: daily-game-builder
-description: Build Krillion-like rare-answer trivia games or daily quizzes. Download topic packs, match typed answers and compute relative rarity with the Python starter.
+description: Build Krillion-like rare-answer trivia games or daily quizzes. Download sourced question packs, match free-text answers and score rarity with the TypeScript SDK.
 ---
 
 Use the bundled TypeScript SDK. Set SKILL_DIR to the absolute directory containing this file. Run commands from the game project with Node 22.18+ or Node 24+. Play the offline sample with `node "$SKILL_DIR/scripts/cli.ts" play "$SKILL_DIR/scripts/example.json" geography-01` and enter Brasil. See [sample data](scripts/example.json).
