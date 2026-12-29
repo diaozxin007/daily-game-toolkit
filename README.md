@@ -16,6 +16,10 @@ Build a Krillion-like daily trivia game with the **AI Skill and TypeScript SDK**
 
 You build the interface, save progress and handle sharing. The SDK selects questions by UTC date, checks deadlines, matches answers and totals points.
 
+### Built with the SDK
+
+[Play Bookillion](https://bookillion.app/), a daily book trivia game that uses the Daily Game Toolkit TypeScript SDK. Name books and characters from memory across seven prompts. The rarer your correct answers, the farther your rocket flies.
+
 ## 1. Quick start
 
 > Use Node.js 22.18+ or 24+ to run the TypeScript scripts. The SDK has no third-party runtime dependencies.

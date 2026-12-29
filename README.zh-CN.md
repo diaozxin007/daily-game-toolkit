@@ -16,6 +16,10 @@
 
 你负责界面、进度保存和分享。SDK 负责按 UTC 日期选题、检查答题时限、匹配答案和累计得分。
 
+### SDK 线上案例
+
+[Bookillion](https://bookillion.app/) 是一款已接入 Daily Game Toolkit TypeScript SDK 的每日文学问答游戏。每天 7 道题，凭记忆写出书名或角色名。答对时，答案越冷门，火箭就飞得越远。
+
 ## 1. 快速开始
 
 > 运行 TypeScript 脚本需要 Node.js 22.18+ 或 24+。SDK 无第三方运行时依赖。
