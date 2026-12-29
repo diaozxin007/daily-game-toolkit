@@ -34,3 +34,13 @@ only to the listed author/work pairs when rebuilding the snapshot.
   and his contribution to [Noisy Outlaws](https://store.mcsweeneys.net/products/noisy-outlaws-unfriendly-blobs-and-some-other-things-dot-dot-dot).
 * Exclude [Road Rage](https://stephenking.com/works/audiobook/road-rage.html)
   for Stephen King. He co-wrote Throttle, one of the two stories.
+
+## Work index and book prompts
+
+Run `python3 -B build.py books` to rebuild [entities.json](entities.json) and the pack. A Wikidata ID identifies a work. The first entry supplies the display title and sitelink snapshot. Core profiles take precedence over extra credits. The index includes works with partial metadata. Missing attributes mean unknown. Award fields include list appearances.
+
+[Book review](book-review.json) records a 2026-12-29 Wikidata lookup. Each title maps to a title and sitelink count by work ID. Follow https://www.wikidata.org/wiki/ plus the ID. Supplementary tags use P50 (author), P136 (genre), P921 (subject), P407 (language), P674 (character), P840 (setting) and P179 (series). These are candidate facts for review. New P50 claims alone do not expand an author's answer key. The seven reviewed answers keep their local IDs and cite their work IDs separately for scoring.
+
+The four title prompts group by whole Unicode words in the display title or an approved regional title. Weekday plurals and possessives count. Fictional animals, plays, short stories and poems are in scope. A word in a title never implies a plot tag. Identical normalized titles within a prompt retain one answer. The [audit](title-audit.csv) covers 193 prior misses, not the entire catalog.
+
+The US title [The Golden Compass](https://www.wikidata.org/wiki/Q169976) supplies its own color clue. Four short inputs are editorial aliases scoped to individual works. [A Duet with an Occasional Chorus](https://www.gutenberg.org/files/5260/5260-h/5260-h.htm) corrects the spelling on Q124080746. Q108848797 and Q125363185 remain in raw credits only until English equivalents can be established.

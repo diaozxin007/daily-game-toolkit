@@ -88,3 +88,29 @@ class PlayableClues(unittest.TestCase):
             expected = {code for code,c in countries.items() if c[field] is not None
                         and c[field]>rule[field+'_above'] and rule.get('region',c['region'])==c['region']}
             self.assertEqual(expected,{a['id'] for a in q['answers']})
+
+class BookEntityTests(unittest.TestCase):
+    def test_title_review(self):
+        import csv
+        questions = {q['id']:q for q in pack('books')}
+        with (ROOT/'datasets/books/title-audit.csv').open() as f:
+            audit = list(csv.DictReader(f))
+        self.assertEqual(len(audit),193)
+        for row in audit:
+            q = questions[row['question_id']]
+            status,hit = lookup(q,row['input'])
+            if row['decision']=='accepted':
+                self.assertEqual(status,'matched',row)
+                self.assertEqual(hit['id'],row['work_id'])
+            else:
+                self.assertIn(row['decision'],('excluded','pending'))
+                self.assertNotEqual(status,'matched',row)
+
+    def test_tag_scope(self):
+        works = read(ROOT/'datasets/books/entities.json')
+        tags = works['Q104881034']['tags']
+        self.assertEqual(tags['subjects'],['crime'])
+        self.assertEqual(tags['title_words']['a day of the week']['words'],['thursday'])
+        self.assertNotIn('title_words',next(w for w in works.values() if w['name']=='Madeleine Férat')['tags'])
+        self.assertFalse({'Q108848797','Q125363185'} & works.keys())
+        self.assertIn('Occasional',works['Q124080746']['name'])

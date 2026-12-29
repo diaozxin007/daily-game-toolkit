@@ -1,0 +1,194 @@
+question_id,input,decision,work_id,source,reason
+books-group-92a8be42d342d45c,The Blue Castle,accepted,Q7718738,https://www.wikidata.org/wiki/Q7718738,title token and work ID
+books-group-92a8be42d342d45c,Where the Red Fern Grows,accepted,Q7993463,https://www.wikidata.org/wiki/Q7993463,title token and work ID
+books-group-92a8be42d342d45c,The White Tiger,accepted,Q2301826,https://www.wikidata.org/wiki/Q2301826,title token and work ID
+books-group-92a8be42d342d45c,The Blue Flower,accepted,Q20085225,https://www.wikidata.org/wiki/Q20085225,title token and work ID
+books-group-92a8be42d342d45c,The Black Swan,accepted,Q2397469,https://www.wikidata.org/wiki/Q2397469,title token and work ID
+books-group-92a8be42d342d45c,The Black Hand,accepted,Q55635068,https://www.wikidata.org/wiki/Q55635068,title token and work ID
+books-group-92a8be42d342d45c,Red Mars,accepted,Q3294969,https://www.wikidata.org/wiki/Q3294969,title token and work ID
+books-group-92a8be42d342d45c,Blue Mars,accepted,Q3294967,https://www.wikidata.org/wiki/Q3294967,title token and work ID
+books-group-92a8be42d342d45c,Green Mars,accepted,Q3294970,https://www.wikidata.org/wiki/Q3294970,title token and work ID
+books-group-92a8be42d342d45c,Black Sunday,accepted,Q2905480,https://www.wikidata.org/wiki/Q2905480,title token and work ID
+books-group-92a8be42d342d45c,White Oleander,accepted,Q3235072,https://www.wikidata.org/wiki/Q3235072,title token and work ID
+books-group-92a8be42d342d45c,The Red Pony,accepted,Q2897301,https://www.wikidata.org/wiki/Q2897301,title token and work ID
+books-group-92a8be42d342d45c,The White Queen,accepted,Q7774551,https://www.wikidata.org/wiki/Q7774551,title token and work ID
+books-group-92a8be42d342d45c,Red Queen,accepted,Q20967683,https://www.wikidata.org/wiki/Q20967683,title token and work ID
+books-group-92a8be42d342d45c,The Black Stallion,accepted,Q884454,https://www.wikidata.org/wiki/Q884454,title token and work ID
+books-group-92a8be42d342d45c,The Green Knight,accepted,Q7738173,https://www.wikidata.org/wiki/Q7738173,title token and work ID
+books-group-92a8be42d342d45c,The Yellow Wallpaper,accepted,Q462373,https://www.wikidata.org/wiki/Q462373,title token and work ID
+books-group-92a8be42d342d45c,The Golden Compass,accepted,Q169976,https://www.wikidata.org/wiki/Q169976,title token and work ID
+books-group-92a8be42d342d45c,The Bluest Eye,accepted,Q1069956,https://www.wikidata.org/wiki/Q1069956,title token and work ID
+books-group-92a8be42d342d45c,The Red House Mystery,accepted,Q7759881,https://www.wikidata.org/wiki/Q7759881,title token and work ID
+books-group-92a8be42d342d45c,The Amber Spyglass,accepted,Q129929,https://www.wikidata.org/wiki/Q129929,title token and work ID
+books-group-92a8be42d342d45c,The Black Cat,accepted,Q465395,https://www.wikidata.org/wiki/Q465395,title token and work ID
+books-group-92a8be42d342d45c,The Blue Carbuncle,accepted,Q1140678,https://www.wikidata.org/wiki/Q1140678,title token and work ID
+books-group-92a8be42d342d45c,The Gray Man,accepted,Q28419642,https://www.wikidata.org/wiki/Q28419642,title token and work ID
+books-group-92a8be42d342d45c,Red Rising,accepted,Q18393778,https://www.wikidata.org/wiki/Q18393778,title token and work ID
+books-group-92a8be42d342d45c,Black Boy,accepted,Q880125,https://www.wikidata.org/wiki/Q880125,title token and work ID
+books-group-92a8be42d342d45c,The Blue Book,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-92a8be42d342d45c,"Brown Bear, Brown Bear, What Do You See?",accepted,Q4976047,https://www.wikidata.org/wiki/Q4976047,title token and work ID
+books-group-92a8be42d342d45c,The Red Balloon,pending,,,Screen or chapter match cannot establish the individual book
+books-group-92a8be42d342d45c,The Red Tent,accepted,Q7759949,https://www.wikidata.org/wiki/Q7759949,title token and work ID
+books-group-92a8be42d342d45c,The Little White Horse,accepted,Q1171407,https://www.wikidata.org/wiki/Q1171407,title token and work ID
+books-group-92a8be42d342d45c,The White Book,accepted,Q111913999,https://www.wikidata.org/wiki/Q111913999,title token and work ID
+books-group-92a8be42d342d45c,The Golden Notebook,accepted,Q784986,https://www.wikidata.org/wiki/Q784986,title token and work ID
+books-group-92a8be42d342d45c,The Pink Fairy Book,pending,,,Verify work rather than edition or recording
+books-group-92a8be42d342d45c,The Blue Fairy Book,pending,,,Verify work rather than edition or recording
+books-group-92a8be42d342d45c,The Red Fairy Book,pending,,,Verify work rather than edition or recording
+books-group-92a8be42d342d45c,"Red, White & Royal Blue",accepted,Q104876272,https://www.wikidata.org/wiki/Q104876272,title token and work ID
+books-group-92a8be42d342d45c,One Fish Two Fish Red Fish Blue Fish,accepted,Q1583323,https://www.wikidata.org/wiki/Q1583323,title token and work ID
+books-group-92a8be42d342d45c,White Rabbit,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-92a8be42d342d45c,Black Friday,accepted,Q16952028,https://www.wikidata.org/wiki/Q16952028,title token and work ID
+books-group-92a8be42d342d45c,The Silver Star,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-92a8be42d342d45c,The Golden Goose,accepted,Q652607,https://www.wikidata.org/wiki/Q652607,title token and work ID
+books-group-92a8be42d342d45c,The Golden Ass,accepted,Q1044767,https://www.wikidata.org/wiki/Q1044767,title token and work ID
+books-group-92a8be42d342d45c,The Red-Headed League,accepted,Q461026,https://www.wikidata.org/wiki/Q461026,title token and work ID
+books-group-92a8be42d342d45c,The Black Tower,accepted,Q7718461,https://www.wikidata.org/wiki/Q7718461,title token and work ID
+books-group-92a8be42d342d45c,The Little Golden Calf,accepted,Q1171231,https://www.wikidata.org/wiki/Q1171231,title token and work ID
+books-group-92a8be42d342d45c,The Chase of the Golden Meteor,accepted,Q931587,https://www.wikidata.org/wiki/Q931587,title token and work ID
+books-group-92a8be42d342d45c,The Golden Volcano,accepted,Q1193957,https://www.wikidata.org/wiki/Q1193957,title token and work ID
+books-group-92a8be42d342d45c,The Temple of the Golden Pavilion,accepted,Q2518946,https://www.wikidata.org/wiki/Q2518946,title token and work ID
+books-group-1e1610c9e7daeacd,The Summer I Turned Pretty,pending,,,Screen or chapter match cannot establish the individual book
+books-group-1e1610c9e7daeacd,The Winter's Tale,accepted,Q743194,https://www.wikidata.org/wiki/Q743194,title token and work ID
+books-group-1e1610c9e7daeacd,A Midsummer Night's Dream,excluded,,,Midsummer is not a standalone season token
+books-group-1e1610c9e7daeacd,The Long Winter,accepted,Q3428339,https://www.wikidata.org/wiki/Q3428339,title token and work ID
+books-group-1e1610c9e7daeacd,The Summer Book,accepted,Q7767247,https://www.wikidata.org/wiki/Q7767247,title token and work ID
+books-group-1e1610c9e7daeacd,Summer,accepted,Q7637251,https://www.wikidata.org/wiki/Q7637251,title token and work ID
+books-group-1e1610c9e7daeacd,Winter,accepted,Q21539979,https://www.wikidata.org/wiki/Q21539979,title token and work ID
+books-group-1e1610c9e7daeacd,Autumn,accepted,Q28453459,https://www.wikidata.org/wiki/Q28453459,title token and work ID
+books-group-1e1610c9e7daeacd,Spring,accepted,Q12366899,https://www.wikidata.org/wiki/Q12366899,title token and work ID
+books-group-1e1610c9e7daeacd,Silent Spring,accepted,Q591623,https://www.wikidata.org/wiki/Q591623,title token and work ID
+books-group-1e1610c9e7daeacd,A Winter's Promise,accepted,Q101444549,https://www.wikidata.org/wiki/Q101444549,title token and work ID
+books-group-1e1610c9e7daeacd,Winter Garden,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-1e1610c9e7daeacd,Winter's Bone,accepted,Q114868824,https://www.wikidata.org/wiki/Q114868824,title token and work ID
+books-group-1e1610c9e7daeacd,The Winter of Our Discontent,accepted,Q2063426,https://www.wikidata.org/wiki/Q2063426,title token and work ID
+books-group-1e1610c9e7daeacd,A Summer to Die,accepted,Q4659901,https://www.wikidata.org/wiki/Q4659901,title token and work ID
+books-group-1e1610c9e7daeacd,The Winter of the Witch,accepted,Q108089937,https://www.wikidata.org/wiki/Q108089937,title token and work ID
+books-group-1e1610c9e7daeacd,The Summer Before the War,accepted,Q133308330,https://www.wikidata.org/wiki/Q133308330,title token and work ID
+books-group-1e1610c9e7daeacd,Summer of the Monkeys,accepted,Q7637525,https://www.wikidata.org/wiki/Q7637525,title token and work ID
+books-group-1e1610c9e7daeacd,Winter in Madrid,accepted,Q2541411,https://www.wikidata.org/wiki/Q2541411,title token and work ID
+books-group-1e1610c9e7daeacd,Spring Snow,accepted,Q2557709,https://www.wikidata.org/wiki/Q2557709,title token and work ID
+books-group-1e1610c9e7daeacd,The Summer Tree,accepted,Q7767261,https://www.wikidata.org/wiki/Q7767261,title token and work ID
+books-group-1e1610c9e7daeacd,It's Not Summer Without You,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-1e1610c9e7daeacd,We'll Always Have Summer,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-1e1610c9e7daeacd,The Summer of the Swans,accepted,Q7637530,https://www.wikidata.org/wiki/Q7637530,title token and work ID
+books-group-1e1610c9e7daeacd,The Autumn of the Patriarch,accepted,Q961566,https://www.wikidata.org/wiki/Q961566,title token and work ID
+books-group-1e1610c9e7daeacd,Winter's Heart,accepted,Q2264817,https://www.wikidata.org/wiki/Q2264817,title token and work ID
+books-group-1e1610c9e7daeacd,The Winter King,accepted,Q1147949,https://www.wikidata.org/wiki/Q1147949,title token and work ID
+books-group-1e1610c9e7daeacd,The Summer of Broken Rules,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-1e1610c9e7daeacd,The Winter People,accepted,Q134098146,https://www.wikidata.org/wiki/Q134098146,title token and work ID
+books-group-1e1610c9e7daeacd,The Summer House,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-1e1610c9e7daeacd,Summer of ’69,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-1e1610c9e7daeacd,Winter of the World,accepted,Q559330,https://www.wikidata.org/wiki/Q559330,title token and work ID
+books-group-a70a2df8d93328e1,Tuesdays with Morrie,accepted,Q1154340,https://www.wikidata.org/wiki/Q1154340,title token and work ID
+books-group-a70a2df8d93328e1,The Thursday Murder Club,accepted,Q104881034,https://www.wikidata.org/wiki/Q104881034,title token and work ID
+books-group-a70a2df8d93328e1,Monday's Not Coming,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-a70a2df8d93328e1,The Saturdays,accepted,Q7762325,https://www.wikidata.org/wiki/Q7762325,title token and work ID
+books-group-a70a2df8d93328e1,A Sunday at the Pool in Kigali,accepted,Q3548551,https://www.wikidata.org/wiki/Q3548551,title token and work ID
+books-group-a70a2df8d93328e1,The Wednesday Wars,accepted,Q16956174,https://www.wikidata.org/wiki/Q16956174,title token and work ID
+books-group-a70a2df8d93328e1,Black Sunday,accepted,Q2905480,https://www.wikidata.org/wiki/Q2905480,title token and work ID
+books-group-a70a2df8d93328e1,The Girl Who Was Saturday Night,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-a70a2df8d93328e1,One of Our Thursdays Is Missing,accepted,Q7093534,https://www.wikidata.org/wiki/Q7093534,title token and work ID
+books-group-a70a2df8d93328e1,Mister Monday,accepted,Q3267492,https://www.wikidata.org/wiki/Q3267492,title token and work ID
+books-group-a70a2df8d93328e1,Grim Tuesday,accepted,Q3489766,https://www.wikidata.org/wiki/Q3489766,title token and work ID
+books-group-a70a2df8d93328e1,Drowned Wednesday,accepted,Q3306399,https://www.wikidata.org/wiki/Q3306399,title token and work ID
+books-group-a70a2df8d93328e1,Sir Thursday,accepted,Q3177964,https://www.wikidata.org/wiki/Q3177964,title token and work ID
+books-group-a70a2df8d93328e1,Lady Friday,accepted,Q2410046,https://www.wikidata.org/wiki/Q2410046,title token and work ID
+books-group-a70a2df8d93328e1,Superior Saturday,accepted,Q3470757,https://www.wikidata.org/wiki/Q3470757,title token and work ID
+books-group-a70a2df8d93328e1,Lord Sunday,accepted,Q3028046,https://www.wikidata.org/wiki/Q3028046,title token and work ID
+books-group-a70a2df8d93328e1,Sweet Thursday,accepted,Q1416875,https://www.wikidata.org/wiki/Q1416875,title token and work ID
+books-group-a70a2df8d93328e1,Freaky Friday,accepted,Q2558373,https://www.wikidata.org/wiki/Q2558373,title token and work ID
+books-group-a70a2df8d93328e1,Friday Night Lights,accepted,Q5503521,https://www.wikidata.org/wiki/Q5503521,title token and work ID
+books-group-a70a2df8d93328e1,Blue Monday,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-a70a2df8d93328e1,Tuesday’s Gone,accepted,Q140800819,https://www.wikidata.org/wiki/Q140800819,title token and work ID
+books-group-a70a2df8d93328e1,Waiting for Wednesday,accepted,Q140800863,https://www.wikidata.org/wiki/Q140800863,title token and work ID
+books-group-a70a2df8d93328e1,Thursday Next: First Among Sequels,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-a70a2df8d93328e1,The Sunday Philosophy Club,accepted,Q3793481,https://www.wikidata.org/wiki/Q3793481,title token and work ID
+books-group-a70a2df8d93328e1,Monday with a Mad Genius,accepted,Q135089431,https://www.wikidata.org/wiki/Q135089431,title token and work ID
+books-group-a70a2df8d93328e1,Saturday Night at the Lakeside Supper Club,pending,,,"Unresolved work ID or title variant, no verified sitelink count"
+books-group-a70a2df8d93328e1,The Thursday War,accepted,Q21028795,https://www.wikidata.org/wiki/Q21028795,title token and work ID
+books-group-a70a2df8d93328e1,The Sunday Wife,accepted,Q135100359,https://www.wikidata.org/wiki/Q135100359,title token and work ID
+books-group-a70a2df8d93328e1,The Saturday Night Ghost Club,accepted,Q135186267,https://www.wikidata.org/wiki/Q135186267,title token and work ID
+books-group-a70a2df8d93328e1,Monday,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-a70a2df8d93328e1,Friday the 13th,pending,,,Screen or chapter match cannot establish the individual book
+books-group-3e1c27619718fb64,To Kill a Mockingbird,accepted,Q212340,https://www.wikidata.org/wiki/Q212340,title token and work ID
+books-group-3e1c27619718fb64,The Very Hungry Caterpillar,accepted,Q491657,https://www.wikidata.org/wiki/Q491657,title token and work ID
+books-group-3e1c27619718fb64,The Hound of the Baskervilles,accepted,Q45192,https://www.wikidata.org/wiki/Q45192,title token and work ID
+books-group-3e1c27619718fb64,The Maltese Falcon,accepted,Q870551,https://www.wikidata.org/wiki/Q870551,title token and work ID
+books-group-3e1c27619718fb64,The Golden Ass,accepted,Q1044767,https://www.wikidata.org/wiki/Q1044767,title token and work ID
+books-group-3e1c27619718fb64,The White Tiger,accepted,Q2301826,https://www.wikidata.org/wiki/Q2301826,title token and work ID
+books-group-3e1c27619718fb64,The Eagle of the Ninth,accepted,Q2610619,https://www.wikidata.org/wiki/Q2610619,title token and work ID
+books-group-3e1c27619718fb64,The Red Pony,accepted,Q2897301,https://www.wikidata.org/wiki/Q2897301,title token and work ID
+books-group-3e1c27619718fb64,The Black Cat,accepted,Q465395,https://www.wikidata.org/wiki/Q465395,title token and work ID
+books-group-3e1c27619718fb64,The Black Stallion,accepted,Q884454,https://www.wikidata.org/wiki/Q884454,title token and work ID
+books-group-3e1c27619718fb64,The Little White Horse,accepted,Q1171407,https://www.wikidata.org/wiki/Q1171407,title token and work ID
+books-group-3e1c27619718fb64,The Giraffe and the Pelly and Me,accepted,Q2192112,https://www.wikidata.org/wiki/Q2192112,title token and work ID
+books-group-3e1c27619718fb64,The Enormous Crocodile,accepted,Q1171521,https://www.wikidata.org/wiki/Q1171521,title token and work ID
+books-group-3e1c27619718fb64,The Day I Swapped My Dad for Two Goldfish,accepted,Q7729175,https://www.wikidata.org/wiki/Q7729175,title token and work ID
+books-group-3e1c27619718fb64,The Wolves in the Walls,accepted,Q7775455,https://www.wikidata.org/wiki/Q7775455,title token and work ID
+books-group-3e1c27619718fb64,The Tale of the Flopsy Bunnies,accepted,Q3062161,https://www.wikidata.org/wiki/Q3062161,title token and work ID
+books-group-3e1c27619718fb64,The Three Little Pigs,accepted,Q651532,https://www.wikidata.org/wiki/Q651532,title token and work ID
+books-group-3e1c27619718fb64,The Three Bears,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-3e1c27619718fb64,Three Blind Mice,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-3e1c27619718fb64,The House of the Scorpion,accepted,Q3210408,https://www.wikidata.org/wiki/Q3210408,title token and work ID
+books-group-3e1c27619718fb64,Heart of a Dog,accepted,Q1345004,https://www.wikidata.org/wiki/Q1345004,title token and work ID
+books-group-3e1c27619718fb64,The Cat Who Walks Through Walls,accepted,Q3221113,https://www.wikidata.org/wiki/Q3221113,title token and work ID
+books-group-3e1c27619718fb64,War Horse,accepted,Q1992620,https://www.wikidata.org/wiki/Q1992620,title token and work ID
+books-group-3e1c27619718fb64,The Tiger Who Came to Tea,accepted,Q13560128,https://www.wikidata.org/wiki/Q13560128,title token and work ID
+books-group-3e1c27619718fb64,The Elephant Vanishes,accepted,Q2456858,https://www.wikidata.org/wiki/Q2456858,title token and work ID
+books-group-3e1c27619718fb64,The Dogs of War,accepted,Q1213525,https://www.wikidata.org/wiki/Q1213525,title token and work ID
+books-group-3e1c27619718fb64,The Girl with the Dragon Tattoo,accepted,Q678288,https://www.wikidata.org/wiki/Q678288,title token and work ID
+books-group-3e1c27619718fb64,The Dragon Reborn,accepted,Q786522,https://www.wikidata.org/wiki/Q786522,title token and work ID
+books-group-3e1c27619718fb64,The Eyes of the Dragon,accepted,Q471926,https://www.wikidata.org/wiki/Q471926,title token and work ID
+books-group-3e1c27619718fb64,The Butterfly Lion,accepted,Q3794431,https://www.wikidata.org/wiki/Q3794431,title token and work ID
+books-group-3e1c27619718fb64,"Brown Bear, Brown Bear, What Do You See?",accepted,Q4976047,https://www.wikidata.org/wiki/Q4976047,title token and work ID
+books-group-3e1c27619718fb64,One Fish Two Fish Red Fish Blue Fish,accepted,Q1583323,https://www.wikidata.org/wiki/Q1583323,title token and work ID
+books-group-3e1c27619718fb64,The Mouse and the Motorcycle,accepted,Q7752511,https://www.wikidata.org/wiki/Q7752511,title token and work ID
+books-group-3e1c27619718fb64,The Tortoise and the Hare,accepted,Q1067484,https://www.wikidata.org/wiki/Q1067484,title token and work ID
+books-group-3e1c27619718fb64,The Lion and the Mouse,accepted,Q1195308,https://www.wikidata.org/wiki/Q1195308,title token and work ID
+books-group-3e1c27619718fb64,The Cricket on the Hearth,accepted,Q825220,https://www.wikidata.org/wiki/Q825220,title token and work ID
+books-group-3e1c27619718fb64,A Wild Sheep Chase,accepted,Q2279794,https://www.wikidata.org/wiki/Q2279794,title token and work ID
+books-group-3e1c27619718fb64,The Horse Whisperer,accepted,Q1448153,https://www.wikidata.org/wiki/Q1448153,title token and work ID
+books-group-3e1c27619718fb64,Lord of the Flies,accepted,Q271764,https://www.wikidata.org/wiki/Q271764,title token and work ID
+books-group-3e1c27619718fb64,The Very Busy Spider,accepted,Q20828600,https://www.wikidata.org/wiki/Q20828600,title token and work ID
+books-group-3e1c27619718fb64,The Sign of the Beaver,accepted,Q7764162,https://www.wikidata.org/wiki/Q7764162,title token and work ID
+books-group-3e1c27619718fb64,The Frog Prince,accepted,Q11850,https://www.wikidata.org/wiki/Q11850,title token and work ID
+books-group-3e1c27619718fb64,The Rats,accepted,Q1215655,https://www.wikidata.org/wiki/Q1215655,title token and work ID
+books-group-3e1c27619718fb64,The Tiger Rising,accepted,Q6445771,https://www.wikidata.org/wiki/Q6445771,title token and work ID
+books-group-3e1c27619718fb64,The Tale of Squirrel Nutkin,accepted,Q4272152,https://www.wikidata.org/wiki/Q4272152,title token and work ID
+books-group-3e1c27619718fb64,The Bears on Hemlock Mountain,accepted,Q7716047,https://www.wikidata.org/wiki/Q7716047,title token and work ID
+books-group-3e1c27619718fb64,The Raven,accepted,Q22726,https://www.wikidata.org/wiki/Q22726,title token and work ID
+books-group-3e1c27619718fb64,The Goldfinch,accepted,Q15080194,https://www.wikidata.org/wiki/Q15080194,title token and work ID
+books-group-3e1c27619718fb64,The Nightingale,accepted,Q1200454,https://www.wikidata.org/wiki/Q1200454,title token and work ID
+books-group-3e1c27619718fb64,Mockingjay,accepted,Q40354,https://www.wikidata.org/wiki/Q40354,title token and work ID
+books-group-3e1c27619718fb64,The Goose Girl,accepted,Q542305,https://www.wikidata.org/wiki/Q542305,title token and work ID
+books-group-3e1c27619718fb64,The Wild Swans,accepted,Q11883,https://www.wikidata.org/wiki/Q11883,title token and work ID
+books-group-3e1c27619718fb64,The Ugly Duckling,accepted,Q11868,https://www.wikidata.org/wiki/Q11868,title token and work ID
+books-group-3e1c27619718fb64,The Birds,accepted,Q1164079,https://www.wikidata.org/wiki/Q1164079,title token and work ID
+books-group-3e1c27619718fb64,The Pelican Brief,accepted,Q1210978,https://www.wikidata.org/wiki/Q1210978,title token and work ID
+books-group-3e1c27619718fb64,Jonathan Livingston Seagull,accepted,Q373536,https://www.wikidata.org/wiki/Q373536,title token and work ID
+books-group-3e1c27619718fb64,The Black Swan,accepted,Q2397469,https://www.wikidata.org/wiki/Q2397469,title token and work ID
+books-group-3e1c27619718fb64,The Snow Goose,accepted,Q3730865,https://www.wikidata.org/wiki/Q3730865,title token and work ID
+books-group-3e1c27619718fb64,Magpie Murders,accepted,Q97194506,https://www.wikidata.org/wiki/Q97194506,title token and work ID
+books-group-3e1c27619718fb64,The Cuckoo's Calling,accepted,Q13882199,https://www.wikidata.org/wiki/Q13882199,title token and work ID
+books-group-3e1c27619718fb64,The Swan Thieves,accepted,Q17013093,https://www.wikidata.org/wiki/Q17013093,title token and work ID
+books-group-3e1c27619718fb64,One Flew Over the Cuckoo’s Nest,accepted,Q857313,https://www.wikidata.org/wiki/Q857313,title token and work ID
+books-group-3e1c27619718fb64,The Wild Duck,accepted,Q1217608,https://www.wikidata.org/wiki/Q1217608,title token and work ID
+books-group-3e1c27619718fb64,The Crow,pending,,,"Ambiguous title or adaptation, confirm author and form"
+books-group-3e1c27619718fb64,The Painted Bird,accepted,Q2603401,https://www.wikidata.org/wiki/Q2603401,title token and work ID
+books-group-3e1c27619718fb64,The Birds of America,accepted,Q377817,https://www.wikidata.org/wiki/Q377817,title token and work ID
+books-group-3e1c27619718fb64,The Phoenix and the Carpet,accepted,Q3795974,https://www.wikidata.org/wiki/Q3795974,title token and work ID
+books-group-3e1c27619718fb64,Red Dragon,accepted,Q9144808,https://www.wikidata.org/wiki/Q9144808,title token and work ID
+books-group-3e1c27619718fb64,The Pigeon HAS to Go to School!,accepted,Q115802705,https://www.wikidata.org/wiki/Q115802705,title token and work ID
+books-group-3e1c27619718fb64,The Wings of the Dove,accepted,Q1557588,https://www.wikidata.org/wiki/Q1557588,title token and work ID
+books-group-3e1c27619718fb64,The Wild Geese,accepted,Q7774861,https://www.wikidata.org/wiki/Q7774861,title token and work ID
+books-group-3e1c27619718fb64,The Raven King,pending,,,Verify work rather than edition or recording
+books-group-3e1c27619718fb64,The Golden Goose,accepted,Q652607,https://www.wikidata.org/wiki/Q652607,title token and work ID
+books-group-3e1c27619718fb64,The Owl and the Pussy-Cat,accepted,Q3522145,https://www.wikidata.org/wiki/Q3522145,title token and work ID
+books-group-3e1c27619718fb64,The Trumpet of the Swan,accepted,Q854213,https://www.wikidata.org/wiki/Q854213,title token and work ID
+books-group-3e1c27619718fb64,The Raven Boys,accepted,Q21624970,https://www.wikidata.org/wiki/Q21624970,title token and work ID
+books-group-3e1c27619718fb64,H Is for Hawk,accepted,Q19902675,https://www.wikidata.org/wiki/Q19902675,title token and work ID
+books-group-3e1c27619718fb64,A Kestrel for a Knave,accepted,Q4657543,https://www.wikidata.org/wiki/Q4657543,title token and work ID
+books-group-3e1c27619718fb64,The Bear and the Nightingale,accepted,Q60749155,https://www.wikidata.org/wiki/Q60749155,title token and work ID
+books-group-3e1c27619718fb64,The Summer of the Swans,accepted,Q7637530,https://www.wikidata.org/wiki/Q7637530,title token and work ID
+books-group-3e1c27619718fb64,The Hen Who Dreamed She Could Fly,accepted,Q133866887,https://www.wikidata.org/wiki/Q133866887,title token and work ID

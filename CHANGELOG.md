@@ -1,5 +1,11 @@
 # Daily Game Toolkit changelog
 
+## Unreleased · Book entities and title clues
+
+- Added a [work index](datasets/books/entities.json) with separate title, genre, subject, character and location tags. Four title prompts now include 425 answer links.
+- Replayed [193 title gaps](datasets/books/title-audit.csv). Accepted 167, held 25 for evidence and excluded one compound word. These are curated inputs, not a sample of player submissions.
+- Restored four scoped short titles and visibility for seven reviewed records. All 365 multi-answer book prompts now have distinct scores. Kept scope separate from display text.
+
 ## Unreleased · Sports, geography and history
 
 - Removed 1,437 athlete birth-year quizzes and 33 history date quizzes. Raw dates remain in the source data. Existing player-by-year groups are available for custom games.

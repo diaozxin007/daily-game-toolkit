@@ -1,9 +1,9 @@
 {
   "totals": {
     "questions": 13694,
-    "answer_links": 158359,
-    "aliases": 102218,
-    "scored": 7585
+    "answer_links": 158699,
+    "aliases": 102285,
+    "scored": 7590
   },
   "unique_players": 1434,
   "packs": {
@@ -41,9 +41,9 @@
     },
     "books": {
       "questions": 365,
-      "answer_links": 6831,
-      "aliases": 2153,
-      "scored": 360,
+      "answer_links": 7171,
+      "aliases": 2220,
+      "scored": 365,
       "hosts": [
         "shop.roalddahl.com",
         "www.abc.net.au",
@@ -54,7 +54,7 @@
         "www.thebooktrail.com",
         "www.wikidata.org"
       ],
-      "sha256": "c6d1bcdf23dda6131e83f61b55d828a037f8dc1d7c92576b331b20739cc7a233"
+      "sha256": "f3f5becf555d2be0ff523792e9c36539f447e1440e7e6dbc3e80c6c6294a200d"
     },
     "books-classic": {
       "questions": 1520,
@@ -181,8 +181,10 @@
     "datasets/basketball/affiliations.json": "6ca3b615aeb036186d8ebc26143b1a8b11871c440b34ec38151a0051d22b225a",
     "datasets/basketball/players.json": "6de63410abb0d5ba1269c28f21bf7034e7951ddf656d76f08d56774394867ca7",
     "datasets/basketball/records.json": "1f589881993e1f88ace49452d4dbe6c0527d804510dca4abbb5e4747e8333833",
+    "datasets/books/book-review.json": "21beda7986d118f40793519647ddcc14ef4bd514f2325e8ea6c45cc684384776",
     "datasets/books/credits-source.json.gz": "fe94ba1e3b57d71084aa243b5001ace2da01a3c785fd1363ba980240d4c53a2d",
     "datasets/books/credits.json": "580fc65f5a61d13acd69ceb2a4c8c91fce95caa64ecbf68af97b83fd5e0d7bdf",
+    "datasets/books/entities.json": "0ece4e745f92638205e60ee22732a5edfef1b1bbb51b1887b1ee42ff453559e8",
     "datasets/books/records.json": "3137a67ce423b998646a5677b1400e4d47576016bb1ed8235bae8267edd8f145",
     "datasets/books/wikidata.json.gz": "e786ec05d56b39900f83194dc51e5113b8a9cbc9819e85311f1ac95a1e8011a3",
     "datasets/geography/countries.json": "4d8dbb5bd9d6c38950b30ae238bdb0f2ffaad0df64c58a13e50897238222fdbb",

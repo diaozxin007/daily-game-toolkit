@@ -1,0 +1,2016 @@
+{
+  "aliases": {
+    "Q1140678": [
+      "The Blue Carbuncle"
+    ],
+    "Q1345004": [
+      "Heart of a Dog"
+    ],
+    "Q1583323": [
+      "One Fish Two Fish Red Fish Blue Fish"
+    ],
+    "Q462373": [
+      "The Yellow Wallpaper"
+    ],
+    "Q46751": [
+      "Goblet of Fire"
+    ],
+    "Q46758": [
+      "Deathly Hallows"
+    ],
+    "Q470937": [
+      "Shining"
+    ],
+    "Q47209": [
+      "Chamber of Secrets"
+    ],
+    "Q5503521": [
+      "Friday Night Lights"
+    ],
+    "Q7637530": [
+      "The Summer of the Swans"
+    ]
+  },
+  "hold": {
+    "Q108848797": "Unresolved Polish collection",
+    "Q125363185": "Russian anthology without a verified English equivalent"
+  },
+  "regional_titles": {
+    "Q169976": [
+      "The Golden Compass"
+    ]
+  },
+  "rename": {
+    "Q124080746": "A Duet with an Occasional Chorus"
+  },
+  "snapshot": "2026-12-29",
+  "tags": {
+    "Q101444549": {
+      "author": [
+        "Christelle Dabos"
+      ],
+      "genres": [
+        "fantasy"
+      ],
+      "languages": [
+        "French",
+        "Italian"
+      ],
+      "series_names": [
+        "The Mirror Visitor"
+      ]
+    },
+    "Q1044767": {
+      "author": [
+        "Apuleius"
+      ],
+      "genres": [
+        "picaresque novel"
+      ],
+      "languages": [
+        "Latin"
+      ]
+    },
+    "Q104876272": {
+      "author": [
+        "Casey McQuiston"
+      ],
+      "genres": [
+        "romance",
+        "LGBT fiction",
+        "new-adult fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q104881034": {
+      "author": [
+        "Richard Osman"
+      ],
+      "genres": [
+        "mystery fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Thursday Murder Club"
+      ],
+      "subjects": [
+        "crime"
+      ]
+    },
+    "Q1067484": {
+      "author": [
+        "Aesop"
+      ],
+      "characters": [
+        "Tortoise",
+        "Hare"
+      ],
+      "genres": [
+        "fable"
+      ],
+      "languages": [
+        "Ancient Greek"
+      ]
+    },
+    "Q108089937": {
+      "author": [
+        "Katherine Arden"
+      ],
+      "genres": [
+        "historical fantasy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Winternight trilogy"
+      ]
+    },
+    "Q111913999": {
+      "author": [
+        "Han Kang"
+      ],
+      "languages": [
+        "Korean"
+      ],
+      "settings": [
+        "Warsaw",
+        "Korean Peninsula"
+      ]
+    },
+    "Q1140678": {
+      "author": [
+        "Arthur Conan Doyle"
+      ],
+      "characters": [
+        "Sherlock Holmes",
+        "Dr. Watson",
+        "Inspector Bradstreet"
+      ],
+      "genres": [
+        "detective fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Adventures of Sherlock Holmes",
+        "canon of Sherlock Holmes"
+      ],
+      "settings": [
+        "London"
+      ]
+    },
+    "Q1147949": {
+      "author": [
+        "Bernard Cornwell"
+      ],
+      "characters": [
+        "King Arthur",
+        "Merlin",
+        "Lancelot",
+        "Guinevere",
+        "Morgan le Fay",
+        "Galahad",
+        "Derfel Cadarn",
+        "Nimue"
+      ],
+      "genres": [
+        "fantasy",
+        "historical fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Warlord Chronicles"
+      ],
+      "settings": [
+        "Great Britain"
+      ]
+    },
+    "Q114868824": {
+      "author": [
+        "Daniel Woodrell"
+      ]
+    },
+    "Q1154340": {
+      "author": [
+        "Mitch Albom"
+      ],
+      "genres": [
+        "biographical novel"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q115802705": {
+      "author": [
+        "Mo Willems"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q1164079": {
+      "author": [
+        "Aristophanes"
+      ],
+      "characters": [
+        "Pisthetaerus"
+      ],
+      "genres": [
+        "Old Comedy"
+      ],
+      "languages": [
+        "Ancient Greek"
+      ],
+      "settings": [
+        "Cloud cuckoo land"
+      ]
+    },
+    "Q1171407": {
+      "author": [
+        "Elizabeth Goudge"
+      ],
+      "genres": [
+        "speculative fiction",
+        "children's novel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "England"
+      ],
+      "subjects": [
+        "orphan"
+      ]
+    },
+    "Q11850": {
+      "author": [
+        "Brothers Grimm",
+        "Jacob Grimm",
+        "Wilhelm Grimm"
+      ],
+      "genres": [
+        "fairy tale"
+      ],
+      "languages": [
+        "German"
+      ]
+    },
+    "Q11868": {
+      "author": [
+        "Hans Christian Andersen"
+      ],
+      "genres": [
+        "fairy tale"
+      ],
+      "languages": [
+        "Danish"
+      ]
+    },
+    "Q11883": {
+      "author": [
+        "Hans Christian Andersen"
+      ],
+      "genres": [
+        "fairy tale",
+        "literary fairy tale"
+      ],
+      "languages": [
+        "Danish"
+      ],
+      "series_names": [
+        "Hans Christian Andersen bibliography"
+      ]
+    },
+    "Q1195308": {
+      "author": [
+        "Aesop"
+      ],
+      "genres": [
+        "fable"
+      ],
+      "languages": [
+        "Ancient Greek"
+      ]
+    },
+    "Q1200454": {
+      "author": [
+        "Hans Christian Andersen"
+      ],
+      "genres": [
+        "fairy tale",
+        "literary fairy tale"
+      ],
+      "languages": [
+        "Danish"
+      ],
+      "series_names": [
+        "Hans Christian Andersen bibliography"
+      ]
+    },
+    "Q1213525": {
+      "author": [
+        "Frederick Forsyth"
+      ],
+      "genres": [
+        "war novel",
+        "thriller novel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "Africa"
+      ]
+    },
+    "Q1215655": {
+      "author": [
+        "Gerhart Hauptmann"
+      ],
+      "genres": [
+        "tragicomedy"
+      ],
+      "languages": [
+        "German"
+      ]
+    },
+    "Q1217608": {
+      "author": [
+        "Henrik Ibsen"
+      ],
+      "characters": [
+        "Bookkeeper Gråberg",
+        "Hedvig Ekdal",
+        "Jensen",
+        "Molvik",
+        "Pettersen",
+        "Hjalmar Ekdal",
+        "Håkon Werle",
+        "Gregers Werle",
+        "Doctor Relling",
+        "Gina Ekdal",
+        "Old Ekdal",
+        "Mrs. Sørby",
+        "Mr. Flor",
+        "Mr. Balle"
+      ],
+      "languages": [
+        "Norwegian"
+      ]
+    },
+    "Q12366899": {
+      "author": [
+        "Oskar Luts"
+      ],
+      "languages": [
+        "Estonian"
+      ]
+    },
+    "Q133308330": {
+      "author": [
+        "Helen Simonson"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q133866887": {
+      "author": [
+        "Hwang Sun-mi"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q134098146": {
+      "author": [
+        "Jennifer McMahon"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q135089431": {
+      "author": [
+        "Mary Pope Osborne"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q135100359": {
+      "languages": [
+        "English"
+      ]
+    },
+    "Q135186267": {
+      "author": [
+        "Craig Davidson"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q13560128": {
+      "author": [
+        "Judith Kerr"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q140800819": {
+      "author": [
+        "Nicci French"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q140800863": {
+      "author": [
+        "Nicci French"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q1448153": {
+      "author": [
+        "Nicholas Evans"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "New York"
+      ],
+      "subjects": [
+        "horsemanship"
+      ]
+    },
+    "Q1583323": {
+      "author": [
+        "Dr. Seuss"
+      ],
+      "genres": [
+        "children's literature"
+      ],
+      "languages": [
+        "American English"
+      ]
+    },
+    "Q16952028": {
+      "author": [
+        "Robert Muchamore"
+      ],
+      "genres": [
+        "spy fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "CHERUB"
+      ]
+    },
+    "Q16956174": {
+      "author": [
+        "Gary D. Schmidt"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q17013093": {
+      "author": [
+        "Elizabeth Kostova"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q18393778": {
+      "author": [
+        "Pierce Brown"
+      ],
+      "genres": [
+        "science fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Red Rising Saga",
+        "Red Rising Trilogy"
+      ]
+    },
+    "Q19902675": {
+      "author": [
+        "Helen Macdonald"
+      ],
+      "genres": [
+        "memoir"
+      ]
+    },
+    "Q1992620": {
+      "author": [
+        "Michael Morpurgo"
+      ],
+      "genres": [
+        "children's literature",
+        "war novel"
+      ],
+      "languages": [
+        "English",
+        "Welsh"
+      ],
+      "settings": [
+        "Devon"
+      ],
+      "subjects": [
+        "World War I"
+      ]
+    },
+    "Q20085225": {
+      "author": [
+        "Penelope Fitzgerald"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q20828600": {
+      "author": [
+        "Eric Carle"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q20967683": {
+      "author": [
+        "Victoria Aveyard"
+      ],
+      "genres": [
+        "young adult fiction",
+        "fantasy"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q21028795": {
+      "author": [
+        "Karen Traviss"
+      ],
+      "genres": [
+        "science fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q21539979": {
+      "author": [
+        "Marissa Meyer"
+      ],
+      "genres": [
+        "science fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Lunar Chronicles"
+      ]
+    },
+    "Q21624970": {
+      "author": [
+        "Maggie Stiefvater"
+      ],
+      "characters": [
+        "Blue Sargent",
+        "Richard Gansey III",
+        "Ronan Lynch",
+        "Adam Parrish"
+      ],
+      "genres": [
+        "fantasy",
+        "urban fantasy",
+        "paranormal fiction",
+        "supernatural fiction",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Raven Cycle"
+      ],
+      "settings": [
+        "Henrietta",
+        "fictional forest"
+      ]
+    },
+    "Q22726": {
+      "author": [
+        "Edgar Allan Poe"
+      ],
+      "genres": [
+        "narrative poetry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q2301826": {
+      "author": [
+        "Aravind Adiga"
+      ],
+      "genres": [
+        "epistolary novel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "India",
+        "Bengaluru"
+      ]
+    },
+    "Q2397469": {
+      "author": [
+        "Nassim Nicholas Taleb"
+      ],
+      "genres": [
+        "epistemology",
+        "essay",
+        "philosophy of science",
+        "randomness"
+      ],
+      "languages": [
+        "English"
+      ],
+      "subjects": [
+        "epistemology",
+        "aesthetics"
+      ]
+    },
+    "Q2410046": {
+      "author": [
+        "Garth Nix"
+      ],
+      "genres": [
+        "fantasy",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Keys to the Kingdom"
+      ]
+    },
+    "Q2541411": {
+      "author": [
+        "C. J. Sansom"
+      ],
+      "genres": [
+        "thriller",
+        "war novel",
+        "spy fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "Spain"
+      ],
+      "subjects": [
+        "Spanish Civil War"
+      ]
+    },
+    "Q2558373": {
+      "author": [
+        "Mary Rodgers"
+      ],
+      "genres": [
+        "fantasy"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q2603401": {
+      "author": [
+        "Jerzy Kosiński"
+      ],
+      "genres": [
+        "war novel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "Eastern Europe"
+      ],
+      "subjects": [
+        "World War II",
+        "The Holocaust"
+      ]
+    },
+    "Q2610619": {
+      "author": [
+        "Rosemary Sutcliff"
+      ],
+      "genres": [
+        "historical fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "Britannia"
+      ]
+    },
+    "Q28419642": {
+      "author": [
+        "Mark Greaney"
+      ],
+      "genres": [
+        "thriller"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Gray Man"
+      ]
+    },
+    "Q28453459": {
+      "author": [
+        "Ali Smith"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q3028046": {
+      "author": [
+        "Garth Nix"
+      ],
+      "genres": [
+        "fantasy",
+        "young adult literature"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Keys to the Kingdom"
+      ]
+    },
+    "Q3062161": {
+      "author": [
+        "Beatrix Potter"
+      ],
+      "genres": [
+        "children's literature"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q3177964": {
+      "author": [
+        "Garth Nix"
+      ],
+      "genres": [
+        "fantasy",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Keys to the Kingdom"
+      ]
+    },
+    "Q3210408": {
+      "author": [
+        "Nancy Farmer"
+      ],
+      "genres": [
+        "science fiction",
+        "dystopian fiction",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "subjects": [
+        "cloning"
+      ]
+    },
+    "Q3235072": {
+      "author": [
+        "Janet Fitch"
+      ],
+      "genres": [
+        "Bildungsroman"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q3267492": {
+      "author": [
+        "Garth Nix"
+      ],
+      "genres": [
+        "fantasy",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Keys to the Kingdom"
+      ]
+    },
+    "Q3294967": {
+      "author": [
+        "Kim Stanley Robinson"
+      ],
+      "genres": [
+        "science fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Mars trilogy"
+      ]
+    },
+    "Q3294969": {
+      "author": [
+        "Kim Stanley Robinson"
+      ],
+      "genres": [
+        "science fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Mars trilogy"
+      ]
+    },
+    "Q3294970": {
+      "author": [
+        "Kim Stanley Robinson"
+      ],
+      "genres": [
+        "science fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Mars trilogy"
+      ]
+    },
+    "Q3306399": {
+      "author": [
+        "Garth Nix"
+      ],
+      "genres": [
+        "fantasy",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Keys to the Kingdom"
+      ]
+    },
+    "Q3428339": {
+      "author": [
+        "Laura Ingalls Wilder"
+      ],
+      "genres": [
+        "children's novel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Little House on the Prairie"
+      ],
+      "settings": [
+        "South Dakota"
+      ]
+    },
+    "Q3470757": {
+      "author": [
+        "Garth Nix"
+      ],
+      "genres": [
+        "fantasy",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Keys to the Kingdom"
+      ]
+    },
+    "Q3489766": {
+      "author": [
+        "Garth Nix"
+      ],
+      "genres": [
+        "fantasy",
+        "young adult fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Keys to the Kingdom"
+      ]
+    },
+    "Q3522145": {
+      "author": [
+        "Edward Lear"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q3548551": {
+      "author": [
+        "Gil Courtemanche"
+      ],
+      "languages": [
+        "French"
+      ],
+      "subjects": [
+        "1994 Genocide against Tutsi"
+      ]
+    },
+    "Q3730865": {
+      "author": [
+        "Paul Gallico"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "Essex"
+      ],
+      "subjects": [
+        "World War II"
+      ]
+    },
+    "Q373536": {
+      "author": [
+        "Richard Bach"
+      ],
+      "genres": [
+        "fiction",
+        "philosophical fable"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q377817": {
+      "author": [
+        "John James Audubon"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q3793481": {
+      "author": [
+        "Alexander McCall Smith"
+      ],
+      "genres": [
+        "philosophical fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Sunday Philosophy Club"
+      ],
+      "settings": [
+        "Edinburgh"
+      ]
+    },
+    "Q3794431": {
+      "author": [
+        "Michael Morpurgo"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q3795974": {
+      "author": [
+        "Edith Nesbit"
+      ],
+      "genres": [
+        "fantasy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "London"
+      ]
+    },
+    "Q4272152": {
+      "author": [
+        "Beatrix Potter"
+      ],
+      "genres": [
+        "fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q461026": {
+      "author": [
+        "Arthur Conan Doyle"
+      ],
+      "characters": [
+        "Sherlock Holmes"
+      ],
+      "genres": [
+        "detective literature"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Adventures of Sherlock Holmes",
+        "canon of Sherlock Holmes"
+      ],
+      "settings": [
+        "London"
+      ]
+    },
+    "Q462373": {
+      "author": [
+        "Charlotte Perkins Gilman"
+      ],
+      "genres": [
+        "fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "United States"
+      ],
+      "subjects": [
+        "mental health"
+      ]
+    },
+    "Q465395": {
+      "author": [
+        "Edgar Allan Poe"
+      ],
+      "genres": [
+        "horror fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q4657543": {
+      "author": [
+        "Barry Hines"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "Yorkshire"
+      ]
+    },
+    "Q4659901": {
+      "author": [
+        "Lois Lowry"
+      ]
+    },
+    "Q4976047": {
+      "author": [
+        "Bill Martin Jr."
+      ],
+      "genres": [
+        "children's literature"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q542305": {
+      "author": [
+        "Brothers Grimm",
+        "Jacob Grimm",
+        "Wilhelm Grimm"
+      ],
+      "genres": [
+        "fairy tale"
+      ],
+      "languages": [
+        "German"
+      ]
+    },
+    "Q5503521": {
+      "author": [
+        "H. G. Bissinger"
+      ],
+      "languages": [
+        "English"
+      ],
+      "subjects": [
+        "Permian High School"
+      ]
+    },
+    "Q55635068": {
+      "author": [
+        "Stephan Talty"
+      ],
+      "characters": [
+        "Joseph Petrosino"
+      ],
+      "genres": [
+        "non-fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "New York City"
+      ]
+    },
+    "Q559330": {
+      "author": [
+        "Ken Follett"
+      ],
+      "genres": [
+        "historical fiction"
+      ],
+      "languages": [
+        "British English"
+      ],
+      "series_names": [
+        "The Century Trilogy"
+      ],
+      "settings": [
+        "England"
+      ],
+      "subjects": [
+        "World War II",
+        "Spanish Civil War"
+      ]
+    },
+    "Q591623": {
+      "author": [
+        "Rachel Carson"
+      ],
+      "genres": [
+        "essay"
+      ],
+      "languages": [
+        "American English"
+      ],
+      "subjects": [
+        "natural environment",
+        "DDT"
+      ]
+    },
+    "Q60749155": {
+      "author": [
+        "Katherine Arden"
+      ],
+      "genres": [
+        "fantasy",
+        "historical fantasy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Winternight trilogy"
+      ]
+    },
+    "Q6445771": {
+      "author": [
+        "Kate DiCamillo"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "Florida"
+      ],
+      "subjects": [
+        "tiger"
+      ]
+    },
+    "Q651532": {
+      "author": [
+        "James Halliwell-Phillipps"
+      ],
+      "genres": [
+        "fable"
+      ],
+      "subjects": [
+        "pig",
+        "property damage",
+        "Big Bad Wolf"
+      ]
+    },
+    "Q652607": {
+      "author": [
+        "Brothers Grimm",
+        "Jacob Grimm",
+        "Wilhelm Grimm"
+      ],
+      "genres": [
+        "fairy tale"
+      ],
+      "languages": [
+        "German"
+      ]
+    },
+    "Q7093534": {
+      "author": [
+        "Jasper Fforde"
+      ],
+      "genres": [
+        "science fiction",
+        "crime fiction"
+      ],
+      "languages": [
+        "English",
+        "British English"
+      ],
+      "series_names": [
+        "Thursday Next"
+      ]
+    },
+    "Q743194": {
+      "author": [
+        "William Shakespeare"
+      ],
+      "characters": [
+        "Perdita",
+        "Leontes",
+        "Florizel"
+      ],
+      "genres": [
+        "comedy drama"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7637251": {
+      "author": [
+        "Edith Wharton"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7637525": {
+      "author": [
+        "Wilson Rawls"
+      ],
+      "genres": [
+        "children's fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7637530": {
+      "author": [
+        "Betsy Byars"
+      ],
+      "genres": [
+        "children's fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7716047": {
+      "author": [
+        "Alice Dalgliesh"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7718461": {
+      "author": [
+        "P. D. James"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Adam Dalgliesh"
+      ]
+    },
+    "Q7738173": {
+      "author": [
+        "Iris Murdoch"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "London"
+      ]
+    },
+    "Q7752511": {
+      "author": [
+        "Beverly Cleary"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "California"
+      ]
+    },
+    "Q7759881": {
+      "author": [
+        "A. A. Milne"
+      ],
+      "genres": [
+        "mystery fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7759949": {
+      "author": [
+        "Anita Diamant"
+      ],
+      "genres": [
+        "historical fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7762325": {
+      "author": [
+        "Elizabeth Enright"
+      ],
+      "genres": [
+        "children's fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "New York City"
+      ]
+    },
+    "Q7764162": {
+      "author": [
+        "Elizabeth George Speare"
+      ],
+      "genres": [
+        "children's literature",
+        "historical fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q7767247": {
+      "author": [
+        "Tove Jansson"
+      ],
+      "genres": [
+        "young adult fiction"
+      ],
+      "languages": [
+        "Swedish"
+      ]
+    },
+    "Q7767261": {
+      "author": [
+        "Guy Gavriel Kay"
+      ],
+      "genres": [
+        "fantasy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "The Fionavar Tapestry"
+      ]
+    },
+    "Q7774551": {
+      "author": [
+        "Philippa Gregory"
+      ],
+      "genres": [
+        "historical fiction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "settings": [
+        "England"
+      ],
+      "subjects": [
+        "Elizabeth Woodville"
+      ]
+    },
+    "Q7774861": {
+      "author": [
+        "Mori Ōgai"
+      ],
+      "genres": [
+        "historical fiction"
+      ],
+      "languages": [
+        "Japanese"
+      ]
+    },
+    "Q7993463": {
+      "author": [
+        "Wilson Rawls"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q854213": {
+      "author": [
+        "E. B. White"
+      ],
+      "genres": [
+        "children's fiction"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q880125": {
+      "author": [
+        "Richard Wright"
+      ],
+      "genres": [
+        "autobiography",
+        "autobiographical novel"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "Q884454": {
+      "author": [
+        "Walter Farley"
+      ],
+      "genres": [
+        "children's novel"
+      ],
+      "languages": [
+        "American English"
+      ]
+    },
+    "Q97194506": {
+      "author": [
+        "Anthony Horowitz"
+      ],
+      "languages": [
+        "English"
+      ],
+      "series_names": [
+        "Susan Ryeland"
+      ]
+    }
+  },
+  "titles": {
+    "Q101444549": [
+      "A Winter's Promise",
+      0
+    ],
+    "Q1044767": [
+      "The Golden Ass",
+      48
+    ],
+    "Q104876272": [
+      "Red, White & Royal Blue",
+      8
+    ],
+    "Q104881034": [
+      "The Thursday Murder Club",
+      10
+    ],
+    "Q1067484": [
+      "The Tortoise and the Hare",
+      32
+    ],
+    "Q108089937": [
+      "The Winter of the Witch",
+      1
+    ],
+    "Q111913999": [
+      "The White Book",
+      7
+    ],
+    "Q1140678": [
+      "The Adventure of the Blue Carbuncle",
+      33
+    ],
+    "Q1147949": [
+      "The Winter King",
+      7
+    ],
+    "Q114868824": [
+      "Winter's Bone",
+      0
+    ],
+    "Q1154340": [
+      "Tuesdays with Morrie",
+      24
+    ],
+    "Q115802705": [
+      "The Pigeon HAS to Go to School!",
+      1
+    ],
+    "Q1164079": [
+      "The Birds",
+      35
+    ],
+    "Q1171407": [
+      "The Little White Horse",
+      12
+    ],
+    "Q11850": [
+      "The Frog Prince",
+      42
+    ],
+    "Q11868": [
+      "The Ugly Duckling",
+      61
+    ],
+    "Q11883": [
+      "The Wild Swans",
+      31
+    ],
+    "Q1195308": [
+      "The Lion and the Mouse",
+      30
+    ],
+    "Q1200454": [
+      "The Nightingale",
+      35
+    ],
+    "Q1213525": [
+      "The Dogs of War",
+      13
+    ],
+    "Q1215655": [
+      "The Rats",
+      7
+    ],
+    "Q1217608": [
+      "The Wild Duck",
+      27
+    ],
+    "Q12366899": [
+      "Spring",
+      6
+    ],
+    "Q133308330": [
+      "The Summer Before the War",
+      0
+    ],
+    "Q133866887": [
+      "The Hen Who Dreamed She Could Fly",
+      0
+    ],
+    "Q134098146": [
+      "The Winter People",
+      0
+    ],
+    "Q135089431": [
+      "Monday with a Mad Genius",
+      0
+    ],
+    "Q135100359": [
+      "The Sunday Wife",
+      1
+    ],
+    "Q135186267": [
+      "The Saturday Night Ghost Club",
+      0
+    ],
+    "Q13560128": [
+      "The Tiger Who Came to Tea",
+      8
+    ],
+    "Q140800819": [
+      "Tuesday's Gone",
+      0
+    ],
+    "Q140800863": [
+      "Waiting for Wednesday",
+      0
+    ],
+    "Q1448153": [
+      "The Horse Whisperer",
+      8
+    ],
+    "Q1583323": [
+      "One Fish, Two Fish, Red Fish, Blue Fish",
+      5
+    ],
+    "Q16952028": [
+      "Black Friday",
+      1
+    ],
+    "Q16956174": [
+      "The Wednesday Wars",
+      3
+    ],
+    "Q17013093": [
+      "The Swan Thieves",
+      3
+    ],
+    "Q18393778": [
+      "Red Rising",
+      10
+    ],
+    "Q19902675": [
+      "H Is for Hawk",
+      4
+    ],
+    "Q1992620": [
+      "War Horse",
+      11
+    ],
+    "Q20085225": [
+      "The Blue Flower",
+      6
+    ],
+    "Q20828600": [
+      "The Very Busy Spider",
+      1
+    ],
+    "Q20967683": [
+      "Red Queen",
+      9
+    ],
+    "Q21028795": [
+      "The Thursday War",
+      1
+    ],
+    "Q21539979": [
+      "Winter",
+      5
+    ],
+    "Q21624970": [
+      "The Raven Boys",
+      1
+    ],
+    "Q22726": [
+      "The Raven",
+      73
+    ],
+    "Q2301826": [
+      "The White Tiger",
+      19
+    ],
+    "Q2397469": [
+      "The Black Swan",
+      16
+    ],
+    "Q2410046": [
+      "Lady Friday",
+      4
+    ],
+    "Q2541411": [
+      "Winter in Madrid",
+      4
+    ],
+    "Q2558373": [
+      "Freaky Friday",
+      9
+    ],
+    "Q2603401": [
+      "The Painted Bird",
+      16
+    ],
+    "Q2610619": [
+      "The Eagle of the Ninth",
+      10
+    ],
+    "Q28419642": [
+      "The Gray Man",
+      7
+    ],
+    "Q28453459": [
+      "Autumn",
+      4
+    ],
+    "Q3028046": [
+      "Lord Sunday",
+      3
+    ],
+    "Q3062161": [
+      "The Tale of the Flopsy Bunnies",
+      7
+    ],
+    "Q3177964": [
+      "Sir Thursday",
+      4
+    ],
+    "Q3210408": [
+      "The House of the Scorpion",
+      6
+    ],
+    "Q3235072": [
+      "White Oleander",
+      7
+    ],
+    "Q3267492": [
+      "Mister Monday",
+      4
+    ],
+    "Q3294967": [
+      "Blue Mars",
+      5
+    ],
+    "Q3294969": [
+      "Red Mars",
+      5
+    ],
+    "Q3294970": [
+      "Green Mars",
+      5
+    ],
+    "Q3306399": [
+      "Drowned Wednesday",
+      3
+    ],
+    "Q3428339": [
+      "The Long Winter",
+      6
+    ],
+    "Q3470757": [
+      "Superior Saturday",
+      3
+    ],
+    "Q3489766": [
+      "Grim Tuesday",
+      3
+    ],
+    "Q3522145": [
+      "The Owl and the Pussy-Cat",
+      10
+    ],
+    "Q3548551": [
+      "A Sunday at the Pool in Kigali",
+      3
+    ],
+    "Q3730865": [
+      "The Snow Goose",
+      6
+    ],
+    "Q373536": [
+      "Jonathan Livingston Seagull",
+      45
+    ],
+    "Q377817": [
+      "The Birds of America",
+      27
+    ],
+    "Q3793481": [
+      "The Sunday Philosophy Club",
+      4
+    ],
+    "Q3794431": [
+      "The Butterfly Lion",
+      3
+    ],
+    "Q3795974": [
+      "The Phoenix and the Carpet",
+      5
+    ],
+    "Q4272152": [
+      "The Tale of Squirrel Nutkin",
+      6
+    ],
+    "Q461026": [
+      "The Red-Headed League",
+      40
+    ],
+    "Q462373": [
+      "The Yellow Wall Paper",
+      20
+    ],
+    "Q465395": [
+      "The Black Cat",
+      45
+    ],
+    "Q4657543": [
+      "A Kestrel for a Knave",
+      2
+    ],
+    "Q4659901": [
+      "A Summer to Die",
+      1
+    ],
+    "Q4976047": [
+      "Brown Bear, Brown Bear, What Do You See?",
+      3
+    ],
+    "Q542305": [
+      "The Goose Girl",
+      21
+    ],
+    "Q5503521": [
+      "Friday Night Lights: A Town, a Team, and a Dream",
+      1
+    ],
+    "Q55635068": [
+      "The Black Hand",
+      2
+    ],
+    "Q559330": [
+      "Winter of the World",
+      11
+    ],
+    "Q591623": [
+      "Silent Spring",
+      41
+    ],
+    "Q60749155": [
+      "The Bear and the Nightingale",
+      2
+    ],
+    "Q6445771": [
+      "The Tiger Rising",
+      5
+    ],
+    "Q651532": [
+      "The Three Little Pigs",
+      55
+    ],
+    "Q652607": [
+      "The Golden Goose",
+      24
+    ],
+    "Q7093534": [
+      "One of Our Thursdays Is Missing",
+      2
+    ],
+    "Q743194": [
+      "The Winter's Tale",
+      46
+    ],
+    "Q7637251": [
+      "Summer",
+      5
+    ],
+    "Q7637525": [
+      "Summer of the Monkeys",
+      3
+    ],
+    "Q7637530": [
+      "Summer of the Swans",
+      1
+    ],
+    "Q7716047": [
+      "The Bears on Hemlock Mountain",
+      2
+    ],
+    "Q7718461": [
+      "The Black Tower",
+      3
+    ],
+    "Q7738173": [
+      "The Green Knight",
+      2
+    ],
+    "Q7752511": [
+      "The Mouse and the Motorcycle",
+      2
+    ],
+    "Q7759881": [
+      "The Red House Mystery",
+      5
+    ],
+    "Q7759949": [
+      "The Red Tent",
+      6
+    ],
+    "Q7762325": [
+      "The Saturdays",
+      1
+    ],
+    "Q7764162": [
+      "The Sign of the Beaver",
+      2
+    ],
+    "Q7767247": [
+      "The Summer Book",
+      6
+    ],
+    "Q7767261": [
+      "The Summer Tree",
+      2
+    ],
+    "Q7774551": [
+      "The White Queen",
+      7
+    ],
+    "Q7774861": [
+      "The Wild Geese",
+      6
+    ],
+    "Q7993463": [
+      "Where the Red Fern Grows",
+      5
+    ],
+    "Q854213": [
+      "The Trumpet of the Swan",
+      10
+    ],
+    "Q880125": [
+      "Black Boy",
+      9
+    ],
+    "Q884454": [
+      "The Black Stallion",
+      9
+    ],
+    "Q97194506": [
+      "Magpie Murders",
+      6
+    ]
+  },
+  "visibility": {
+    "Anne of Avonlea": [
+      "Q1331757",
+      28
+    ],
+    "Futu.re": [
+      "Q16271779",
+      4
+    ],
+    "Mere Christianity": [
+      "Q1078487",
+      18
+    ],
+    "Rilla of Ingleside": [
+      "Q734757",
+      14
+    ],
+    "Text": [
+      "Q48963066",
+      3
+    ],
+    "The Book Thief": [
+      "Q819101",
+      36
+    ],
+    "The Witches": [
+      "Q1422745",
+      31
+    ]
+  }
+}

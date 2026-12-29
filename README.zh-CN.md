@@ -10,7 +10,7 @@
 
 | 开发问题 | 工具包提供什么 |
 |---|---|
-| 题目从哪里来？ | [8 个主题、10 个题包](#packs)共 13,694 道英文题，每个可接受答案都带来源。其中 7,575 道可直接用于稀有度计分玩法。 |
+| 题目从哪里来？ | [8 个主题、10 个题包](#packs)共 13,694 道英文题，每个可接受答案都带来源。其中 7,580 道可直接用于稀有度计分玩法。 |
 | 玩家自由输入，怎样判对？ | [匹配器](#matching)先查名称和别名，再处理重音差异。可选的拼写建议由玩家确认。 |
 | 还没有玩家，怎么知道哪个答案更冷门？ | [计分器](#rarity)比较同一道题里各答案的 Wikimedia 站点链接数，给出 0–100 分奖励。 |
 
@@ -85,7 +85,7 @@ console.log(game.submit(current.id, 'Edinson Cavani'))
 |---|---:|---:|---:| ---: |
 | [movies](bank/movies.json) | 3,873 | 116,163 | 3,861 | 3,860 |
 | [movies-classic](bank/movies-classic.json) | 1,577 | 1,725 | 0 | 0 |
-| [books](bank/books.json) | 365 | 6,831 | 360 | 360 |
+| [books](bank/books.json) | 365 | 7,171 | 365 | 365 |
 | [books-classic](bank/books-classic.json) | 1,520 | 1,563 | 0 | 0 |
 | [history](bank/history.json) | 35 | 89 | 0 | 0 |
 | [soccer](bank/soccer.json) | 2,126 | 13,037 | 1,303 | 1,303 |
@@ -93,7 +93,7 @@ console.log(game.submit(current.id, 'Edinson Cavani'))
 | [basketball](bank/basketball.json) | 1,534 | 7,721 | 814 | 814 |
 | [american-football](bank/american-football.json) | 1,051 | 3,064 | 382 | 377 |
 | [geography](bank/geography.json) | 269 | 2,750 | 269 | 269 |
-| 合计 | 13,694 | 158,359 | 7,585 | 7,575 |
+| 合计 | 13,694 | 158,699 | 7,590 | 7,580 |
 
 **电影选题。** 用 `movies` 根据线索写片名，演员题包含配音。用 `movies-classic` 搭配 `mode: "classic"` 看电影猜导演。完整电影包每局七题至少覆盖四类，演员题最多两道，制片公司题最多一道。混合局的演员题需有至少五部作品各自达到 60 个维基媒体站点链接。该条件仅衡量作品曝光度。自选子集无法凑齐时恢复普通抽题。
 
@@ -112,7 +112,7 @@ console.log(game.submit(current.id, 'Edinson Cavani'))
 - **经典模式** `mode: "classic"` 可用全部 13,694 题，答对固定得 10 分。历史题包使用此模式。
 - **稀有度模式** `mode: "rare-answer"` 是默认玩法。全部 269 道地理题和四个体育题包里的 3,086 道题都能用。
 
-8,063 道多答案题中，478 道缺少一项或多项可比较的[可见度记录](SOURCES.md#visibility-snapshot)，剩下 7,585 道可以计分。其中 9 道球队题和 1 道电影题的所有答案奖励相同。换个答案也不会改变得分，所以默认选题会跳过这 10 道，留下 **7,575 道**。
+8,063 道多答案题中，473 道缺少一项或多项可比较的[可见度记录](SOURCES.md#visibility-snapshot)，剩下 7,590 道可以计分。其中 9 道球队题和 1 道电影题的所有答案奖励相同。换个答案也不会改变得分，所以默认选题会跳过这 10 道，留下 **7,580 道**。
 
 ### 数据怎样收集和清洗？
 

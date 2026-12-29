@@ -91,7 +91,7 @@ def team_names(a, rules):
             a.setdefault('alias_sources', []).append(source)
 
 
-def generate(pack):
+def generate(pack, *, export_entities=False):
     credits = read(DATA/pack/'credits.json') if pack in ('movies','books') else {}
     if pack == 'movies':
         # The Forbidden Journey is an attraction, not a feature film.
@@ -101,12 +101,24 @@ def generate(pack):
     reviewed = read(DATA/'reviewed.json')
     visibility = read(DATA/'visibility.json') if pack in (*SPORTS, 'geography') else None
     country_ids = read(DATA/'geography/countries.json') if pack=='geography' else {}
+    if pack == 'books':
+        patch = read(DATA/'books/book-review.json')
+        for author,items in credits.items():
+            credits[author] = [dict(r,name=patch['rename'].get(r['id'],r['name']))
+                               for r in items if r['id'] not in patch['hold']]
+        works = book_entities(credits, reviewed, patch)
+        if export_entities:
+            (DATA/'books/entities.json').write_text(json.dumps(works,ensure_ascii=False,indent=2)+'\n')
+        else:
+            assert works == read(DATA/'books/entities.json'), 'Rebuild books to refresh entity tags'
+    else:
+        works = {}
     extras = {qid: item for qid, item in reviewed['supplements'].items()
               if qid.startswith(pack+'-')}
     aliases = defaultdict(list)
     for item in reviewed['aliases']:
         aliases[item['name']].append(item)
-    for q in base_questions(pack, reviewed['corrections'], credits):
+    for q in base_questions(pack, reviewed['corrections'], credits, works):
         qid = q['id']
         extra = extras.pop(qid, None)
         if extra:
@@ -119,7 +131,11 @@ def generate(pack):
                 # Preserve published local IDs when a reviewed fact gains a Wikidata ID.
                 match = next((a for a in q['answers'] if norm(a['name'])==norm(entry['name'])), None)
                 if match:
-                    assert pack == 'soccer' and ident.startswith('extra-')
+                    assert ident.startswith('extra-')
+                    if pack == 'books':
+                        assert match['id'] == patch['visibility'][entry['name']][0]
+                    else:
+                        assert pack == 'soccer'
                     match['sources'].append(entry['source'])
                     match['id'] = ident
                 else:
@@ -128,6 +144,20 @@ def generate(pack):
             extend_credits(q['answers'], credits, 'actors' if pack=='movies' else 'author')
             if len(q['answers']) < 3:
                 continue
+        if pack == 'books':
+            for a in q['answers']:
+                if a['id'].startswith('extra-'):
+                    entity,count = patch['visibility'][a['name']]
+                    a.update(visibility=count,visibility_qid=entity)
+                    if works[entity]['source'] not in a['sources']:
+                        a['sources'].append(works[entity]['source'])
+                for alias in patch['aliases'].get(a['id'],[]):
+                    if alias not in a['aliases']:
+                        a['aliases'].append(alias)
+            q['scope'] = 'Literary works in the Daily Game Toolkit collection, including plays, poems and short stories.'
+            if 'animal name' in q['question']:
+                q['scope'] += ' Includes fictional creatures.'
+            q['question'] = q['question'].replace(' in this collection','').replace('a adventure','an adventure')
         if pack == 'movies':
             movie_aliases(q['answers'])
         for a in q['answers']:
@@ -176,6 +206,64 @@ MOVIE_ALIASES = {
     'Q104905': ['WALL E', 'WALLE'],
 }
 
+BOOK_WORDS = {k:set(v) for k,v in TITLE_WORDS.items()}
+BOOK_WORDS['a color word'].update('amber golden bluest'.split())
+BOOK_WORDS['a day of the week'].update(w+'s' for w in TITLE_WORDS['a day of the week'])
+BOOK_WORDS['an animal name'].update(('mockingbird caterpillar hound falcon ass pony stallion giraffe crocodile goldfish bunnies scorpion dragon butterfly tortoise cricket sheep flies beaver squirrel goldfinch nightingale mockingjay swans duckling pelican seagull swan magpie cuckoo phoenix pigeon dove geese trout hen kestrel sparrow donkey piglet ape ant otter snail bee bees kitten kittens puppy seal seals parrot penguin penguins dove hawks owls pigeon wasp camel rhinoceros spiders mole eagle elephant').split())
+
+
+def book_entities(credits, reviewed, patch):
+    rows = corrected(read(DATA/'books/records.json')['records'],reviewed['corrections'])
+    works = {}
+    def register(r, visibility):
+        ident = r['id']
+        entry = works.setdefault(ident,dict(id=ident,name=r['name'],source=r['source'],
+            aliases=[],tags={},extra=dict(sitelinks=visibility)))
+        for label in [*r.get('aliases',[]),*patch['aliases'].get(ident,[])]:
+            if label not in entry['aliases'] and label != entry['name']:
+                entry['aliases'].append(label)
+        return entry
+    for r in rows:
+        e = register(r,r['extra']['sitelinks'])
+        e['tags'] = dict(author=r['people'],year=r['year'],category=r['category'])
+        if 'correction' in r:
+            e['correction'] = r['correction']
+        for field in ('genres','characters','settings','languages','series_names','awards','volume'):
+            if r['extra'].get(field):
+                e['tags'][field] = r['extra'][field]
+    for author,items in credits.items():
+        for r in items:
+            e = register(r,r['visibility'])
+            people = e['tags'].setdefault('author',[])
+            if author not in people:
+                people.append(author)
+            if r.get('year'):
+                e['tags'].setdefault('year',r['year'])
+    for qid,(title,count) in patch['titles'].items():
+        e = register(dict(id=qid,name=title,source='https://www.wikidata.org/wiki/'+qid),count)
+        for field,values in patch['tags'].get(qid,{}).items():
+            e['tags'].setdefault(field,values)
+    for key,item in reviewed['supplements'].items():
+        if key.startswith('books-group-'):
+            for a in item['answers']:
+                qid,count = patch['visibility'][a['name']]
+                e = register(dict(a,id=qid),count)
+                e['review_source'] = a['source']
+                for field,value in a['facts'].items():
+                    if field != 'record_id':
+                        values = e['tags'].setdefault(field,[])
+                        if value not in values:
+                            values.append(value)
+    for e in works.values():
+        for title in [e['name'],*patch['regional_titles'].get(e['id'],[])]:
+            words = set(re.findall(r"[^\W\d_]+",title.casefold()))
+            for theme,lexicon in BOOK_WORDS.items():
+                hits = sorted(words & lexicon)
+                if hits:
+                    e['tags'].setdefault('title_words',{}).setdefault(theme,dict(title=title,words=hits))
+    return works
+
+
 def movie_aliases(answers):
     # Never choose a winner between competing titles or lose sequel numbers.
     taken = {norm(v) for a in answers for v in [a['name'], *a['aliases']]}
@@ -221,7 +309,7 @@ def movie_groups(add, r):
     if numbers:
         add('Name a movie in this collection with a number in its English title.',r,title_words=numbers)
 
-def base_questions(pack, corrections, credits):
+def base_questions(pack, corrections, credits, works):
     if pack == 'geography':
         countries = read(DATA/'geography/countries.json')
         owners = defaultdict(set)
@@ -313,16 +401,12 @@ def base_questions(pack, corrections, credits):
         if movie:
             movie_groups(add,r)
         if pack == 'books':
-            for genre in extra['genres']:
+            for genre in works[rid]['tags'].get('genres',[]):
                 if genre in ('science fiction','fantasy','detective fiction','horror fiction',
                              'historical fiction','crime fiction','dystopian fiction','adventure fiction'):
                     add(f'Name a book in this collection tagged as {genre}.',r,genre=genre)
                     if 1901 <= year <= 2000:
                         add(f'Name a {genre} book in this collection first published in the 20th century.',r,genre=genre,year=year)
-            for theme, words in TITLE_WORDS.items():
-                hits = sorted(set(re.findall('[a-z]+',name.lower())) & words)
-                if hits:
-                    add(f'Name a book in this collection with {theme} in its English title.',r,title_words=hits)
         for person in r['people']:
             add(f'Name a {noun} in this collection {verb} by {person}.',r,**{role:person})
             if movie and extra['runtime_minutes']>=120:
@@ -330,7 +414,7 @@ def base_questions(pack, corrections, credits):
                     r,director=person,minutes=extra['runtime_minutes'])
         fields = {'actors':'featuring','studios':'with production company'} if movie else {'characters':'featuring the character','settings':'set in'}
         for field, phrase in fields.items():
-            for value in extra.get(field,[]):
+            for value in (extra if movie else works[rid]['tags']).get(field,[]):
                 facts = {field:value}
                 if field=='actors' and value in extra.get('voices',[]):
                     facts['credit'] = 'voice'
@@ -384,6 +468,13 @@ def base_questions(pack, corrections, credits):
                                    [answer(r,v,player=name,**{field:v}) for v in values])
         if affiliations:
             raise ValueError(f'Unknown player: {list(affiliations)}')
+    if pack == 'books':
+        for r in works.values():
+            for theme,hit in r['tags'].get('title_words',{}).items():
+                text = f'Name a book in this collection with {theme} in its English title.'
+                title = hit['title']
+                chosen = r if title == r['name'] else dict(r,name=title,aliases=[])
+                add(text,chosen,title_words=hit['words'],title=title)
     for text, members in sorted(groups.items()):
         answers = list(members.values())
         if len(answers)<3 and answers[0]['facts'].get('author') not in credits:
@@ -397,7 +488,13 @@ def base_questions(pack, corrections, credits):
                     a['name'] += f" ({merged[a['id']]['year']})"
         names = {norm(a['name']) for a in answers}
         if len(names)!=len(answers):
-            continue
+            if pack != 'books' or 'title_words' not in answers[0]['facts']:
+                continue
+            # The player submits a title. Keep the first record for identical spellings.
+            unique = {}
+            for a in answers:
+                unique.setdefault(norm(a['name']),a)
+            answers = list(unique.values())
         seen = set(names)
         for a in answers:
             aliases = []
@@ -428,7 +525,7 @@ if __name__ == '__main__':
     (ROOT/'bank').mkdir(exist_ok=True)
     for pack in sys.argv[1:] or PACKS:
         assert pack in PACKS
-        questions = list(generate(pack))
+        questions = list(generate(pack,export_entities=True))
         build(questions)
         (ROOT/'bank'/(pack+'.json')).write_text(json.dumps(questions,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
         print(pack,len(questions),sum(len(q['answers']) for q in questions))
