@@ -81,6 +81,10 @@ Expect `matched` and 30 points. For seven daily questions, pass the full `pack` 
 
 ### Coverage
 
+The [manifest](manifest.json) counts 10 packs across 8 subjects. Books and movies each have two packs. One asks for a title and the Classic pack asks for an author or director. Each prompt counts once. An answer link counts one accepted answer for one prompt, so a work can count several times.
+
+**Scored questions** have enough visibility data to calculate a bonus. **Rare mode** also requires at least two different bonus values. The 10 tied questions remain playable in Classic mode.
+
 | Pack | Prompts | Answer links | Scored questions | Rare mode |
 |---|---:|---:|---:| ---: |
 | [movies](bank/movies.json) | 3,873 | 116,163 | 3,861 | 3,860 |
