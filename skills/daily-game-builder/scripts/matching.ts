@@ -11,6 +11,7 @@ export interface Question {
   id: string
   question: string
   topic?: string
+  kind?: string
   answers: Answer[]
 }
 export type ScoredAnswer = Answer & { rarity: number | null }

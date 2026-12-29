@@ -9,7 +9,7 @@ from urllib.request import urlopen
 
 LOCK = json.loads(Path(__file__).with_name('packs.lock.json').read_text(encoding='utf8'))
 BASE = "https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/" + LOCK['commit']
-PACKS = ('geography', 'history', 'books','books-classic', 'movies', 'soccer', 'basketball',
+PACKS = ('geography', 'history', 'books','books-classic', 'movies','movies-classic', 'soccer', 'basketball',
          'baseball', 'american-football')
 
 
