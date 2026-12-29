@@ -1,6 +1,6 @@
 # Data license
 
-© 2026 Daily List contributors. The designated attribution name is **dailylist.games**.
+© 2026 Daily List contributors. The designated attribution name is [dailylist.games](https://dailylist.games/). Please link this credit to the Daily List homepage wherever reasonably practicable.
 
 To the extent that contributors hold the relevant rights, the original question text, explanations, selection and arrangement of the question bank, and applicable database rights are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode.en). Commercial use and adaptations are permitted. See [attribution instructions](ATTRIBUTION.md).
 

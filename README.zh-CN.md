@@ -195,8 +195,8 @@ python3 -B -m unittest -v
 
 ## 5. 许可与署名
 
-代码和 AI Skill 使用 [MIT](LICENSE)。贡献者有权许可的原创题目和编排适用 [CC BY 4.0](LICENSE-DATA.md)。第三方数据遵循[各自条款](SOURCES.md)。公开分享受许可保护的内容时，请在游戏、关于或致谢页面、随附文档中注明来源。纯文本即可，无需反链。
+代码和 AI Skill 使用 [MIT](LICENSE)。贡献者有权许可的原创题目和编排适用 [CC BY 4.0](LICENSE-DATA.md)。第三方数据遵循[各自条款](SOURCES.md)。公开分享受许可保护的内容时，请在游戏、关于或致谢页面、随附文档中注明来源。在网页和游戏中，请在合理可行时将署名链接到 Daily List 首页。
 
-> Question data from dailylist.games
+> Question data from [dailylist.games](https://dailylist.games/)
 
 请一并保留相关许可、版权声明和修改说明，详见[署名示例](ATTRIBUTION.md)。

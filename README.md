@@ -195,8 +195,8 @@ python3 -B -m unittest -v
 
 ## 5. License and attribution
 
-Code and the AI Skill use [MIT](LICENSE). [CC BY 4.0](LICENSE-DATA.md) covers original questions and compilation rights held by contributors. Third-party material retains [its own terms](SOURCES.md). When sharing covered content publicly, include the following credit in your game, About screen or accompanying documentation. A plain-text domain is fine.
+Code and the AI Skill use [MIT](LICENSE). [CC BY 4.0](LICENSE-DATA.md) covers original questions and compilation rights held by contributors. Third-party material retains [its own terms](SOURCES.md). When sharing covered content publicly, include the following credit in your game, About screen or accompanying documentation. Make the source credit clickable wherever reasonably practicable.
 
-> Question data from dailylist.games
+> Question data from [dailylist.games](https://dailylist.games/)
 
 Keep applicable notices, license details and modification history. See [attribution examples](ATTRIBUTION.md).
