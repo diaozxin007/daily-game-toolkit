@@ -112,3 +112,31 @@ test('geography and sports have evidence-backed rare rounds',()=>{
     }
   }
 })
+
+test('Bookillion author prompts accept title variants and reject contributor credits', () => {
+  const books = build(read('bank/books.json'))
+  function check(author, input, expected, name) {
+    const q = books.find(q => q.answers[0].facts?.author === author && q.id.startsWith('books-group-'))
+    const result = matchAnswer(q, input, true)
+    assert.equal(result.status, expected, input)
+    if (name) {
+      assert.equal(result.answer.name, name)
+      assert.ok(Number.isFinite(result.answer.rarity))
+    }
+  }
+  const tolkien = 'J. R. R. Tolkien'
+  for (const name of ['The Lord of the Rings', 'The Silmarillion', 'The Fellowship of the Ring',
+    'The Two Towers', 'The Return of the King', 'Quenta Silmarillion'])
+    check(tolkien, name, 'matched', name)
+  check(tolkien, 'LOTR', 'matched', 'The Lord of the Rings')
+  check(tolkien, 'THE HOBBIT', 'matched', 'The Hobbit')
+  check(tolkien, 'Hobbitt', 'suggestion', 'The Hobbit')
+  check('J. K. Rowling', "Harry Potter and the Sorcerer’s Stone", 'matched', "Harry Potter and the Philosopher's Stone")
+  check('Jules Verne', 'Around the World in 80 Days', 'matched', 'Around the World in Eighty Days')
+  check('Agatha Christie', 'Murder in the Calais Coach', 'matched', 'Murder on the Orient Express')
+  check('Stephen King', 'cArrIE', 'matched', 'Carrie')
+  check('Neil Gaiman', "Information Doesn't Want to Be Free", 'unknown')
+  check('Neil Gaiman', 'Noisy Outlaws', 'unknown')
+  check('Stephen King', 'Road Rage', 'unknown')
+  check('Stephen King', 'Throttle', 'matched', 'Throttle')
+})

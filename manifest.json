@@ -1,8 +1,8 @@
 {
   "totals": {
     "questions": 17234,
-    "answer_links": 145058,
-    "aliases": 52284,
+    "answer_links": 145057,
+    "aliases": 52303,
     "scored": 6671
   },
   "unique_players": 1434,
@@ -31,8 +31,8 @@
     },
     "books": {
       "questions": 3553,
-      "answer_links": 9478,
-      "aliases": 1952,
+      "answer_links": 9477,
+      "aliases": 1971,
       "scored": 505,
       "hosts": [
         "cr.middlebury.edu",
@@ -45,6 +45,7 @@
         "www.cslewis.com",
         "www.editionsdelondres.com",
         "www.glukhovsky.com",
+        "www.harrypotter.com",
         "www.lemonysnicket.com",
         "www.loc.gov",
         "www.penguinrandomhouse.com",
@@ -53,7 +54,7 @@
         "www.themorgan.org",
         "www.wikidata.org"
       ],
-      "sha256": "606ecc615e874a23ce89bbf9204470beb4bf1b9b147fbc583e40d35fa4dd4064"
+      "sha256": "3547d6c5c3a57e9910937de752320c9df07b6481bce4515953c26ed6a0a66f52"
     },
     "history": {
       "questions": 62,
@@ -167,7 +168,7 @@
     "datasets/basketball/players.json": "6de63410abb0d5ba1269c28f21bf7034e7951ddf656d76f08d56774394867ca7",
     "datasets/basketball/records.json": "1f589881993e1f88ace49452d4dbe6c0527d804510dca4abbb5e4747e8333833",
     "datasets/books/credits-source.json.gz": "fe94ba1e3b57d71084aa243b5001ace2da01a3c785fd1363ba980240d4c53a2d",
-    "datasets/books/credits.json": "600f6433f68790658fe3c6d805e209a6af8dd385c2a21f194dc292cbd3a1504b",
+    "datasets/books/credits.json": "580fc65f5a61d13acd69ceb2a4c8c91fce95caa64ecbf68af97b83fd5e0d7bdf",
     "datasets/books/records.json": "3137a67ce423b998646a5677b1400e4d47576016bb1ed8235bae8267edd8f145",
     "datasets/books/wikidata.json.gz": "e786ec05d56b39900f83194dc51e5113b8a9cbc9819e85311f1ac95a1e8011a3",
     "datasets/geography/countries.json": "4d8dbb5bd9d6c38950b30ae238bdb0f2ffaad0df64c58a13e50897238222fdbb",
@@ -177,7 +178,7 @@
     "datasets/movies/credits.json": "d6d5cdf0ed47d8c0a79df571c82699e8d00e1ec361f7369258ff8cce0842d3cf",
     "datasets/movies/records.json": "a706a943e279631dd28bcee797bd88844deeb8ec9dbd69e1baff30646bc28e47",
     "datasets/movies/wikidata.json.gz": "df5699ae6d2965eaaafd5628a270215abeea7bc5fb4fa7d7e7bd818ad8a6cfcb",
-    "datasets/reviewed.json": "cc5b648b5ac692bed26c7957c203a435203e49f10d4859bf0e44d7557fed4359",
+    "datasets/reviewed.json": "4d87091fb8e209ab8890b3b02009fc14f16bb2f215e7fb99ff14ee1b0ad1d1a2",
     "datasets/soccer/affiliations.json": "02029e711042ddde34c4ead5ca691ba9160d250a1094516b225dc073a83406ee",
     "datasets/soccer/players.json": "855ee062763498f81afc1a47f66c44bbe7337c03f1c54c80a707b62b0fd91e1e",
     "datasets/soccer/records.json": "d51068bf54cbbeb223b2122468ed11f43895cd627e21142d55bc7aba35d5985f",

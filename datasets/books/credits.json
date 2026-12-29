@@ -10527,12 +10527,36 @@
   ],
   "J. R. R. Tolkien": [
     {
-      "aliases": [],
+      "aliases": [
+        "Lord of the Rings",
+        "LOTR",
+        "TLotR"
+      ],
+      "id": "Q15228",
+      "name": "The Lord of the Rings",
+      "source": "https://www.wikidata.org/wiki/Q15228",
+      "visibility": 150,
+      "year": 1954
+    },
+    {
+      "aliases": [
+        "Hobbit"
+      ],
       "id": "Q74287",
       "name": "The Hobbit",
       "source": "https://www.wikidata.org/wiki/Q74287",
       "visibility": 118,
       "year": 1937
+    },
+    {
+      "aliases": [
+        "Silmarillion"
+      ],
+      "id": "Q79762",
+      "name": "The Silmarillion",
+      "source": "https://www.wikidata.org/wiki/Q79762",
+      "visibility": 67,
+      "year": 1977
     },
     {
       "aliases": [],
@@ -17256,14 +17280,6 @@
     },
     {
       "aliases": [],
-      "id": "Q30325326",
-      "name": "Information Doesn't Want to Be Free",
-      "source": "https://www.wikidata.org/wiki/Q30325326",
-      "visibility": 2,
-      "year": 2014
-    },
-    {
-      "aliases": [],
       "id": "Q4930224",
       "name": "Blueberry Girl",
       "source": "https://www.wikidata.org/wiki/Q4930224",
@@ -17325,14 +17341,6 @@
       "source": "https://www.wikidata.org/wiki/Q5183667",
       "visibility": 1,
       "year": 2004
-    },
-    {
-      "aliases": [],
-      "id": "Q7047769",
-      "name": "Noisy Outlaws",
-      "source": "https://www.wikidata.org/wiki/Q7047769",
-      "visibility": 1,
-      "year": 2005
     },
     {
       "aliases": [],
@@ -22085,14 +22093,6 @@
       "source": "https://www.wikidata.org/wiki/Q64156913",
       "visibility": 1,
       "year": 1999
-    },
-    {
-      "aliases": [],
-      "id": "Q7339374",
-      "name": "Road Rage",
-      "source": "https://www.wikidata.org/wiki/Q7339374",
-      "visibility": 1,
-      "year": 2009
     },
     {
       "aliases": [],

@@ -20,6 +20,8 @@
 
 [Bookillion](https://bookillion.app/) 是一款已接入 Daily Game Toolkit TypeScript SDK 的每日文学问答游戏。每天 7 道题，凭记忆写出书名或角色名。答对时，答案越冷门，火箭就飞得越远。
 
+在仓库根目录执行 `npm ci` 后，运行 `npm run build && node examples/bookillion.mjs` 查看 [Bookillion 接入示例](examples/bookillion.mjs)。示例只选至少有 15 个答案、稀有度加分有差异的作者作品题，每局 7 道。
+
 ## 1. 快速开始
 
 > 运行 TypeScript 脚本需要 Node.js 22.18+ 或 24+。SDK 无第三方运行时依赖。
@@ -82,14 +84,14 @@ console.log(game.submit(current.id, 'Edinson Cavani'))
 | 题包 | 英文题目 | 答案关联 | 可算稀有度的题 | 冷门模式可用 |
 |---|---:|---:|---:| ---: |
 | [movies](bank/movies.json) | 6,794 | 112,400 | 3,738 | 3,737 |
-| [books](bank/books.json) | 3,553 | 9,478 | 505 | 505 |
+| [books](bank/books.json) | 3,553 | 9,477 | 505 | 505 |
 | [history](bank/history.json) | 62 | 90 | 0 | 0 |
 | [soccer](bank/soccer.json) | 2,090 | 8,778 | 840 | 840 |
 | [baseball](bank/baseball.json) | 1,518 | 3,877 | 423 | 419 |
 | [basketball](bank/basketball.json) | 1,655 | 5,309 | 564 | 564 |
 | [american-football](bank/american-football.json) | 1,311 | 2,620 | 350 | 345 |
 | [geography](bank/geography.json) | 251 | 2,506 | 251 | 251 |
-| 合计 | 17,234 | 145,058 | 6,671 | 6,661 |
+| 合计 | 17,234 | 145,057 | 6,671 | 6,661 |
 
 下列实体数量按核心样本统计。[补充书目、演员片目及球队履历](SOURCES.md#relationship-coverage)用于扩展可接受答案，其中部分作品只有关系记录。
 

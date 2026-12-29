@@ -20,6 +20,8 @@ You build the interface, save progress and handle sharing. The SDK selects quest
 
 [Play Bookillion](https://bookillion.app/), a daily book trivia game that uses the Daily Game Toolkit TypeScript SDK. Name books and characters from memory across seven prompts. The rarer your correct answers, the farther your rocket flies.
 
+Run the [Bookillion example](examples/bookillion.mjs) with `npm run build && node examples/bookillion.mjs` from a checkout after `npm ci`. It selects author prompts with at least 15 answers and distinct rarity bonuses, then starts a seven-question round.
+
 ## 1. Quick start
 
 > Use Node.js 22.18+ or 24+ to run the TypeScript scripts. The SDK has no third-party runtime dependencies.
@@ -82,14 +84,14 @@ Expect `matched` and 30 points. For seven daily questions, pass the full `pack` 
 | Pack | Prompts | Answer links | Scored questions | Rare mode |
 |---|---:|---:|---:| ---: |
 | [movies](bank/movies.json) | 6,794 | 112,400 | 3,738 | 3,737 |
-| [books](bank/books.json) | 3,553 | 9,478 | 505 | 505 |
+| [books](bank/books.json) | 3,553 | 9,477 | 505 | 505 |
 | [history](bank/history.json) | 62 | 90 | 0 | 0 |
 | [soccer](bank/soccer.json) | 2,090 | 8,778 | 840 | 840 |
 | [baseball](bank/baseball.json) | 1,518 | 3,877 | 423 | 419 |
 | [basketball](bank/basketball.json) | 1,655 | 5,309 | 564 | 564 |
 | [american-football](bank/american-football.json) | 1,311 | 2,620 | 350 | 345 |
 | [geography](bank/geography.json) | 251 | 2,506 | 251 | 251 |
-| Total | 17,234 | 145,058 | 6,671 | 6,661 |
+| Total | 17,234 | 145,057 | 6,671 | 6,661 |
 
 Profile counts below refer to the core sample. [Supplemental credits and team histories](SOURCES.md#relationship-coverage) expand accepted answers without requiring full profiles.
 

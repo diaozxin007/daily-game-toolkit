@@ -12,9 +12,25 @@ P577 years. Reject P629 editions, screen book forms by description, and exclude
 titles already represented for that author by normalized name or alias.
 For duplicate new titles prefer the higher sitelink count. Visibility is the
 work's Wikidata sitelink count, including zero. No guessed aliases or dates.
-The resulting 3,051 credits cover 3,015 works across 311 author labels.
+The resulting 3,050 credits cover 3,014 works across 311 author labels.
 
 These are metadata matches, not independently reviewed complete bibliographies.
 Descriptions may misclassify book forms. P50 can include collaborations and
 P577 may describe serialization. No evidence of credit is inferred from a
 blind answer, from a family relationship or from editing a manuscript.
+
+## Reviewed author prompts
+
+Use the author of the whole work, including co-authors. A foreword or one
+contribution to a multi-author anthology is insufficient. Apply these decisions
+only to the listed author/work pairs when rebuilding the snapshot.
+
+* Keep Tolkien’s [The Lord of the Rings](https://www.wikidata.org/wiki/Q15228)
+  as a separate answer from its volumes, and [The Silmarillion](https://www.wikidata.org/wiki/Q79762)
+  separately from Quenta Silmarillion. The generic description filter drops
+  both works. Use their recorded sitelink counts. Accept LOTR for the whole
+  work and Hobbit for [The Hobbit](https://www.wikidata.org/wiki/Q74287).
+* Exclude Neil Gaiman’s [foreword for Cory Doctorow](https://craphound.com/news/2014/12/10/information-doesnt-want-to-be-free-the-audiobook-read-by-wil-wheaton-if-you-were-to-share-this-id-consider-it-a-personal-favor/)
+  and his contribution to [Noisy Outlaws](https://store.mcsweeneys.net/products/noisy-outlaws-unfriendly-blobs-and-some-other-things-dot-dot-dot).
+* Exclude [Road Rage](https://stephenking.com/works/audiobook/road-rage.html)
+  for Stephen King. He co-wrote Throttle, one of the two stories.

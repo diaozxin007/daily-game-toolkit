@@ -52,15 +52,23 @@ def build():
     known={r['id'] for r in snapshot}
     assert len(set(authors.values())) == len(authors)
     assert {x['a'] for x in rows}==set(ids)
+    # Reviewed author/work pairs and sources are documented in credits.md.
+    excluded = {('Q210059','Q30325326'), ('Q210059','Q7047769'), ('Q39829','Q7339374')}
+    tolkien = {'Q15228':['Lord of the Rings','LOTR','TLotR'],
+               'Q79762':['Silmarillion'], 'Q74287':['Hobbit']}
     for x in sorted(rows,key=lambda x:(-links.get(x['b'],0),x['b'])):
         q,t,d,y=x['b'],x['title'],x['description'].lower(),int(x.get('year',0))
         if q in known or not 1600<=y<=2026 or not re.search('[a-zA-Z]',t) or not t.isprintable():
             continue
-        if not re.search(r'\b(novel|novella|book|memoir|autobiography|biography|short story collection|collection of short stories|essay collection)\b',d):
+        if (x['a'],q) in excluded:
             continue
-        if re.search(r'\b(film|series|edition|adaptation|play|comic|trilogy|unfinished|song|chapter|volume of|excerpt|translation|audiobook)\b',d):
-            continue
-        entry=dict(name=t,source='https://www.wikidata.org/wiki/'+q,id=q,year=y,aliases=[])
+        aliases = tolkien.get(q,[]) if x['a']=='Q892' else []
+        if not aliases:
+            if not re.search(r'\b(novel|novella|book|memoir|autobiography|biography|short story collection|collection of short stories|essay collection)\b',d):
+                continue
+            if re.search(r'\b(film|series|edition|adaptation|play|comic|trilogy|unfinished|song|chapter|volume of|excerpt|translation|audiobook)\b',d):
+                continue
+        entry=dict(name=t,source='https://www.wikidata.org/wiki/'+q,id=q,year=y,aliases=aliases)
         if q in links:
             entry['visibility']=links[q]
         add(authors[x['a']],entry)
