@@ -4,7 +4,9 @@
 
 Build a Krillion-like daily trivia game with the **AI Skill and TypeScript SDK** from [Daily List](https://dailylist.games/). Everyone gets the same seven questions each day and 25 seconds to type each answer. A correct answer earns 10 points, plus a bonus for picking a less familiar answer.
 
-> **Name a soccer player born in 1987.** Our pack accepts 23 players. Lionel Messi earns 10 points. Edinson Cavani earns 30. Both are correct. The difference comes from [how familiar each player is relative to the other 22](#rarity).
+> **Name a character from Harry Potter and the Philosopher’s Stone.**
+>
+> Harry Potter scores **10 points**. Hermione Granger scores **14**. Oliver Wood scores **77**. All three are correct. Can you beat 77? [See how rarity works](#rarity).
 
 ### What does the toolkit handle?
 
@@ -36,17 +38,17 @@ npm install daily-game-toolkit
 import { createDailyGame } from 'daily-game-toolkit'
 import { loadPack } from 'daily-game-toolkit/packs'
 
-const pack = await loadPack('soccer')
+const pack = await loadPack('books')
 const game = createDailyGame({ pack, questions: 7, timeLimit: 25, typos: true })
 console.log(game.currentQuestion())
 ```
 
 Each call to `loadPack` downloads the selected pack from GitHub and checks its SHA-256 and question count. Reuse the loaded pack across games. For competitive play, submit answers on the server and send only the current prompt to the browser. Full datasets, the AI Skill, CLI and experimental calendars live in the [GitHub repository](https://github.com/diaozxin007/daily-game-toolkit). Use a checkout for the local examples below.
 
-**Try one question offline.** From a full checkout, run this command and enter `Edinson Cavani`. The CLI prints `matched`, the [source record](https://www.wikidata.org/wiki/Q167790) and `Rarity: 20`. The SDK example in C adds the 10 base points.
+**Try the opening question offline.** Run the command below from the repository root and type `Oliver Wood`. The CLI shows `matched`, the [source](https://www.wikidata.org/wiki/Q3306068) and `Rarity: 67`. The SDK adds 10 base points. This [48-answer sample](skills/daily-game-builder/scripts/character.json) ships with the Skill separately from the books pack.
 
 ```sh
-node skills/daily-game-builder/scripts/cli.ts play bank/soccer.json soccer-group-5101aa10c1492b51
+node skills/daily-game-builder/scripts/cli.ts play skills/daily-game-builder/scripts/character.json cast-Q43361
 ```
 
 ### A. Build with the AI Skill (recommended)
@@ -59,15 +61,15 @@ npx skills add diaozxin007/daily-game-toolkit --skill daily-game-builder
 
 Append `-a codex` to install for Codex only. Then give your assistant this prompt.
 
-> Use daily-game-builder to download the soccer pack and build a Krillion-like soccer game. Pick seven distinct English questions per UTC day, the same for everyone. Allow 25 seconds per question. Choose only questions with multiple correct answers and distinct rarity scores. Accept typed answers, award base points for a match, then add a rarity bonus. Show the score and source after each round.
+> Use daily-game-builder to build a daily book trivia game. Start with the bundled character.json practice question. Check that Harry Potter scores 10 and Oliver Wood scores 77. For daily play, download books and select seven distinct English prompts per UTC day with at least 15 answers and varied rarity bonuses. Prefer familiar authors and title clues. Avoid exact dates. Give players 25 seconds to type an answer, then show the source and score breakdown.
 
 ### B. Download packs and play in the terminal
 
-With a project-local Codex install, these commands download soccer and books, then run one soccer question offline. The downloader checks SHA-256 and question counts and stops before overwriting a different local file.
+With a project-local Codex install, download the books pack for daily rounds and play the separate character sample offline.
 
 ```sh
-node .agents/skills/daily-game-builder/scripts/cli.ts download soccer books
-node .agents/skills/daily-game-builder/scripts/cli.ts play bank/soccer.json
+node .agents/skills/daily-game-builder/scripts/cli.ts download books
+node .agents/skills/daily-game-builder/scripts/cli.ts play .agents/skills/daily-game-builder/scripts/character.json cast-Q43361
 ```
 
 #### Pack integrity
@@ -76,21 +78,21 @@ The [bundled lockfile](skills/daily-game-builder/scripts/packs.lock.json) pins a
 
 ### C. Integrate with TypeScript
 
-Save this as `demo.mts` in the repository root and run `node demo.mts`. The demo fixes the question to “Name a soccer player in this collection born in 1987.”
+Save this as `demo.mts` in the repository root and run `node demo.mts` to score the opening question.
 
 ```ts
 import { readFileSync } from 'node:fs'
 import { build, createDailyGame } from './skills/daily-game-builder/scripts/index.ts'
 
-const pack = build(JSON.parse(readFileSync('bank/soccer.json', 'utf8')))
-const demo = pack.filter(q => q.id === 'soccer-group-5101aa10c1492b51')
-const game = createDailyGame({ pack: demo, questions: 1, timeLimit: 25, typos: true })
+const pack = build(JSON.parse(readFileSync('skills/daily-game-builder/scripts/character.json', 'utf8')))
+
+const game = createDailyGame({ pack, questions: 1, timeLimit: 25, typos: true })
 const current = game.currentQuestion()!
 console.log(current.question)
-console.log(game.submit(current.id, 'Edinson Cavani'))
+console.log(game.submit(current.id, 'Oliver Wood'))
 ```
 
-Expect `matched` and 30 points. For seven daily questions, pass the full `pack` and set `questions: 7`. Submit player input on the server and keep the answer key there.
+Expect `matched` and 77 points. For a seven-question round, use the full books pack and set `questions: 7`. Keep the answer key and scoring on the server for competitive games.
 
 <a id="packs"></a>
 
@@ -141,7 +143,7 @@ Of 8,063 questions with multiple answers, 473 lack comparable [visibility data](
 |---|---|
 | Collect | Books, films and sports use Wikidata snapshots. History retains dates, relationships and revision IDs. Geography combines CLDR, GeoNames, World Bank indicators and other sources. |
 | Clean | Stable IDs distinguish namesakes. Apply [reviewed corrections](datasets/reviewed.json) to frozen records at build time. Scope aliases to a prompt or question family. |
-| Generate | Group by a property or relationship, such as year of birth. Keep evidence for each answer. A new team affiliation only extends relevant prompts. |
+| Generate | Group by a property or relationship, such as a shared author. Keep evidence for each answer. Adding a book only extends relevant prompts. |
 | Verify | `verify.py` checks rebuilt data, citations and hashes. `npm run parity` compares TypeScript and Python match status, IDs and rarity. |
 
 ### How often did the matcher accept an answer?
@@ -183,20 +185,20 @@ Typo suggestions require at least five characters on both sides. Allow one inser
 
 Before you have player data, use the number of Wikimedia sitelinks for each candidate as a visibility proxy. Fewer links earn a higher bonus within that question. The score measures neither player response frequency nor question difficulty.
 
-The question about soccer players born in 1987 has 23 players. Here are four, ranked against all 23.
+The practice question accepts 48 characters from the first Harry Potter book, including named creatures. Here are four answers ranked against the full set.
 
 Let H count answers with higher visibility, T count **other** answers tied with this one, and N count all accepted answers. Round exact halves to even.
 
 `rarity = round(100 × (H + 0.5 × T) / (N − 1))`
 
-| Player | Sitelinks | Rarity | With 10 base points |
+| Character | Sitelinks | Rarity | With 10 base points |
 |---|---:|---:|---:|
-| Lionel Messi | 228 | 0 | 10 |
-| Luis Suárez | 113 | 5 | 15 |
-| Edinson Cavani | 86 | 20 | 30 |
-| Cesc Fàbregas | 86 | 20 | 30 |
+| Harry Potter | 90 | 0 | 10 |
+| Hermione Granger | 82 | 4 | 14 |
+| Oliver Wood | 21 | 67 | 77 |
+| Fang | 5 | 99 | 109 |
 
-Four players rank above Cavani and one ties him. His bonus is `100 × (4 + 0.5 × 1) ÷ (23 − 1)`, rounded to 20.
+Oliver Wood has 21 sitelinks. Of the other 47 characters, 31 have more links and one ties with him. His bonus is `100 × (31 + 0.5 × 1) ÷ 47`, rounded to 67.
 
 A measured `visibility: 0` belongs to the rarest tier. A missing value means there is no observation. The SDK skips the entire question in rare mode if any count is missing or all bonuses tie.
 

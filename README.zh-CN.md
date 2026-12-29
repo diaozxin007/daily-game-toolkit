@@ -4,7 +4,9 @@
 
 用 [Daily List](https://dailylist.games/) 的 **AI Skill 和 TypeScript SDK** 做一款类似《Krillion》的每日问答游戏。每天所有玩家拿到相同的 7 道题，每题 25 秒，自由填写答案。答对得 10 分，越冷门的答案加分越多。
 
-> **说出一位出生于 1987 年的足球运动员。** 这道题收录了 23 位球员。答 Lionel Messi 得 10 分，答 Edinson Cavani 得 30 分。两人都答对了，差别来自他们在这道题里的[相对知名度](#rarity)。
+> **说出一个《哈利·波特与魔法石》中的角色。**
+>
+> Harry Potter 得 **10 分**，Hermione Granger 得 **14 分**，Oliver Wood 得 **77 分**。三个答案都对。你能想出比 77 分更高的答案吗？[查看稀有度算法](#rarity)。
 
 ### 开发一款这样的游戏，要解决哪三个问题？
 
@@ -36,17 +38,17 @@ npm install daily-game-toolkit
 import { createDailyGame } from 'daily-game-toolkit'
 import { loadPack } from 'daily-game-toolkit/packs'
 
-const pack = await loadPack('soccer')
+const pack = await loadPack('books')
 const game = createDailyGame({ pack, questions: 7, timeLimit: 25, typos: true })
 console.log(game.currentQuestion())
 ```
 
 首次运行需要联网。每次调用 `loadPack` 都会从 GitHub 下载指定题包并核对 SHA-256 和题目总数。可复用已加载的题包。竞技模式请在服务端判分，仅向浏览器发送当前题目。npm 包不含完整题库、AI Skill、CLI 或实验日历。后面的本地示例请在 [GitHub 仓库](https://github.com/diaozxin007/daily-game-toolkit) 中运行。
 
-**先离线试一题。** 如果已下载完整仓库，在根目录运行这条命令，输入 `Edinson Cavani`。终端会显示 `matched`、[球员来源](https://www.wikidata.org/wiki/Q167790) 和 `Rarity: 20`。下方 C 的完整计分示例会再加 10 分基础分。
+**离线试玩开场题。** 在仓库根目录执行下面的命令，输入 `Oliver Wood`。终端会显示 `matched`、[角色来源](https://www.wikidata.org/wiki/Q3306068) 和 `Rarity: 67`。SDK 另加 10 分基础分。这道[含 48 个答案的示例题](skills/daily-game-builder/scripts/character.json)随 Skill 提供，独立于 books 题包。
 
 ```sh
-node skills/daily-game-builder/scripts/cli.ts play bank/soccer.json soccer-group-5101aa10c1492b51
+node skills/daily-game-builder/scripts/cli.ts play skills/daily-game-builder/scripts/character.json cast-Q43361
 ```
 
 ### A. 通过 AI Skill 辅助生成（推荐）
@@ -59,15 +61,15 @@ npx skills add diaozxin007/daily-game-toolkit --skill daily-game-builder
 
 只安装到 Codex 可追加 `-a codex`。安装后，把这段话发给 AI。
 
-> 用 daily-game-builder 下载 soccer 题包，做一款 Krillion 式足球问答游戏。每天按 UTC 固定 7 道不同的英文题，每题 25 秒。只选有多个正确答案且稀有度有差异的题。玩家自由输入，答对得基础分，再按稀有度加分。每题结束后展示得分和答案来源。
+> 用 daily-game-builder 构建每日图书问答游戏。先用随附的 character.json 做练习题，验证 Harry Potter 得 10 分、Oliver Wood 得 77 分。正式每日局下载 books，每个 UTC 日期固定抽取 7 道不同的英文题，每题至少有 15 个答案且稀有度有差异。优先选熟悉的作者和书名线索，避开精确日期。每题限时 25 秒，允许自由输入，提交后展示来源和得分明细。
 
 ### B. 手动下载题包与命令行试玩
 
-如果在 Codex 项目中安装了 Skill，可以用下面两条命令下载足球和图书题包，再离线试玩一道足球题。下载器会校验 SHA-256 和题目数，遇到内容不同的本地文件会停止。
+在项目内安装 Codex Skill 后，下载每日局使用的图书题包，再离线试玩独立的角色示例。
 
 ```sh
-node .agents/skills/daily-game-builder/scripts/cli.ts download soccer books
-node .agents/skills/daily-game-builder/scripts/cli.ts play bank/soccer.json
+node .agents/skills/daily-game-builder/scripts/cli.ts download books
+node .agents/skills/daily-game-builder/scripts/cli.ts play .agents/skills/daily-game-builder/scripts/character.json cast-Q43361
 ```
 
 #### 题包校验
@@ -76,21 +78,21 @@ node .agents/skills/daily-game-builder/scripts/cli.ts play bank/soccer.json
 
 ### C. 集成 TypeScript SDK
 
-将以下代码保存为完整仓库根目录的 `demo.mts`，执行 `node demo.mts`。示例固定使用“说出一位出生于 1987 年的足球运动员”这道题。
+在仓库根目录保存为 `demo.mts`，运行 `node demo.mts`，复现开场题的计分。
 
 ```ts
 import { readFileSync } from 'node:fs'
 import { build, createDailyGame } from './skills/daily-game-builder/scripts/index.ts'
 
-const pack = build(JSON.parse(readFileSync('bank/soccer.json', 'utf8')))
-const demo = pack.filter(q => q.id === 'soccer-group-5101aa10c1492b51')
-const game = createDailyGame({ pack: demo, questions: 1, timeLimit: 25, typos: true })
+const pack = build(JSON.parse(readFileSync('skills/daily-game-builder/scripts/character.json', 'utf8')))
+
+const game = createDailyGame({ pack, questions: 1, timeLimit: 25, typos: true })
 const current = game.currentQuestion()!
 console.log(current.question)
-console.log(game.submit(current.id, 'Edinson Cavani'))
+console.log(game.submit(current.id, 'Oliver Wood'))
 ```
 
-预期返回 `matched` 和 30 分。要启用每日七题，将 `pack: demo` 改为 `pack`，并设置 `questions: 7`。线上游戏请在服务端保留答案并执行判题。
+预期返回 `matched` 和 77 分。每日七题请改用完整的 books 题包，并设置 `questions: 7`。竞技游戏请在服务端保存答案并判分。
 
 <a id="packs"></a>
 
@@ -141,7 +143,7 @@ console.log(game.submit(current.id, 'Edinson Cavani'))
 |---|---|
 | 采集 | 图书、电影和体育使用 Wikidata 结构化记录快照。历史保留事件日期、人物关系和记录修订版本。地理整合 CLDR、GeoNames、世界银行等来源。 |
 | 清洗 | 用实体 ID 区分同名项。保留原始快照，构建时应用[已复核修订](datasets/reviewed.json)。别名限定在对应题目或题型内。 |
-| 出题 | 按属性或关系分组，每个答案保留证据。例如按出生年份筛选球员。补充一条球队履历只影响相关题目。 |
+| 出题 | 按属性或关系分组，每个答案保留证据。例如按作者归集作品。补充一本书只影响与它相关的题目。 |
 | 校验 | `verify.py` 核对重建结果、来源字段和哈希值。`npm run parity` 单独对比 Python 与 TypeScript 的匹配状态、实体 ID 和稀有度。 |
 
 ### 盲测中，有多少回答能直接匹配？
@@ -183,20 +185,20 @@ console.log(game.submit(current.id, 'Edinson Cavani'))
 
 新游戏没有玩家答题统计。内置题包用同一题中各候选实体的 Wikimedia 站点链接数作为知名度参考。链接越少，答案在这道题里越冷门。分数不代表作答概率，也不衡量题目难度。
 
-以上面的足球题为例，题包收录了 23 位出生于 1987 年的球员。以下展示其中 4 位，按全部 23 人排名。
+开场练习题收录《哈利·波特与魔法石》中出场的 48 个角色，包括有名字的动物。下表展示其中 4 个答案在全题中的得分。
 
 H 是可见度更高的答案数，T 是与当前答案并列的**其他**答案数，N 是全部正确答案数。恰好位于两个整数中间时取偶数。
 
 `rarity = round(100 × (H + 0.5 × T) / (N − 1))`
 
-| 球员 | 站点链接数 | 稀有度 | 加 10 分基础分后 |
+| 角色 | 站点链接数 | 稀有度 | 加 10 分基础分后 |
 |---|---:|---:|---:|
-| Lionel Messi | 228 | 0 | 10 |
-| Luis Suárez | 113 | 5 | 15 |
-| Edinson Cavani | 86 | 20 | 30 |
-| Cesc Fàbregas | 86 | 20 | 30 |
+| Harry Potter | 90 | 0 | 10 |
+| Hermione Granger | 82 | 4 | 14 |
+| Oliver Wood | 21 | 67 | 77 |
+| Fang | 5 | 99 | 109 |
 
-卡瓦尼前面有 4 人，另有 1 人与他并列。计算 `100 × (4 + 0.5 × 1) ÷ (23 − 1)` 得 20.45，取整为 20。
+Oliver Wood 有 21 个站点链接。其余 47 个角色中，31 个比他多，1 个与他并列。稀有度加分为 `100 × (31 + 0.5 × 1) ÷ 47`，取整后为 67 分。
 
 实测 `visibility: 0` 属于最冷门的一档。字段缺失表示没有观测值。任一候选缺少数据或所有奖励同分时，冷门模式会跳过这道题。
 
