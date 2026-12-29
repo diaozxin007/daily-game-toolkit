@@ -254,7 +254,24 @@ def book_entities(credits, reviewed, patch):
                         values = e['tags'].setdefault(field,[])
                         if value not in values:
                             values.append(value)
+    subjects = read(DATA/'books/subjects.json')
     for e in works.values():
+        tags = e['tags']
+        evidence = defaultdict(list)
+        for qid in subjects['works'].get(e['id'],[]):
+            subject = subjects['labels'][qid]
+            if subject not in tags.setdefault('subjects',[]):
+                tags['subjects'].append(subject)
+            tag = subjects['subject_tags'].get(qid)
+            if tag:
+                evidence[tag].append({'property':'P921','id':qid})
+        for genre in tags.get('genres',[]):
+            tag = subjects['genre_tags'].get(genre)
+            if tag:
+                evidence[tag].append({'property':'P136','genre':genre})
+        if evidence:
+            tags['content'] = sorted(evidence)
+            e['content_evidence'] = dict(evidence)
         for title in [e['name'],*patch['regional_titles'].get(e['id'],[])]:
             words = set(re.findall(r"[^\W\d_]+",title.casefold()))
             for theme,lexicon in BOOK_WORDS.items():

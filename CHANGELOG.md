@@ -2,6 +2,8 @@
 
 ## Unreleased · Book entities and title clues
 
+- Added 96 [content tags](datasets/books/credits.md#book-content-tags) across 671 works, with separate evidence for subject statements and genre mappings. Existing question packs are unchanged by this tagging step.
+
 - Added a [work index](datasets/books/entities.json) with separate title, genre, subject, character and location tags. Four title prompts now include 425 answer links.
 - Replayed [193 title gaps](datasets/books/title-audit.csv). Accepted 167, held 25 for evidence and excluded one compound word. These are curated inputs, not a sample of player submissions.
 - Restored four scoped short titles and visibility for seven reviewed records. All 365 multi-answer book prompts now have distinct scores. Kept scope separate from display text.

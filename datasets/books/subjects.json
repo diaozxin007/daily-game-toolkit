@@ -1,0 +1,4328 @@
+{
+  "checked": 4648,
+  "date": "2026-12-29",
+  "genre_tags": {
+    "Bildungsroman": "coming of age",
+    "alternate history": "alternate history",
+    "coming-of-age fiction": "coming of age",
+    "crime fiction": "crime",
+    "crime literature": "crime",
+    "detective fiction": "detective investigation",
+    "dystopian fiction": "dystopia",
+    "dystopian literature": "dystopia",
+    "family saga": "family",
+    "locked room mystery": "locked room mystery",
+    "lost world fiction": "lost world",
+    "military fiction": "military",
+    "pirate fiction": "piracy",
+    "political fiction": "politics",
+    "post-apocalyptic fiction": "post-apocalypse",
+    "post-apocalyptic literature": "post-apocalypse",
+    "romance novel": "romance",
+    "spy fiction": "espionage",
+    "supernatural fiction": "supernatural",
+    "time-travel fiction": "time travel",
+    "utopian fiction": "utopia",
+    "vampire fiction": "vampire",
+    "war fiction": "war",
+    "war novel": "war"
+  },
+  "labels": {
+    "Q100257507": "Z War",
+    "Q101065": "puberty",
+    "Q10268802": "illegal drug",
+    "Q10294": "poverty",
+    "Q1029421": "prostitution of children",
+    "Q1033": "Nigeria",
+    "Q1034411": "efficiency",
+    "Q1044835": "culture of the United States",
+    "Q104871": "A Midsummer Night's Dream",
+    "Q1050837": "Ship of Theseus",
+    "Q105434": "hypochondriasis",
+    "Q105567132": "Sinuhe",
+    "Q1056721": "chivalry",
+    "Q105839683": "unhappiness",
+    "Q105888744": "sexual morality",
+    "Q105985": "judiciary",
+    "Q1060330": "subversion",
+    "Q1063": "evolution",
+    "Q1064739": "exploration of the Moon",
+    "Q106511462": "fictional play",
+    "Q10659189": "robber",
+    "Q1066801": "white trash",
+    "Q1068314": "Jack Ryan",
+    "Q1070872": "love triangle",
+    "Q1072723": "travel literature",
+    "Q107286031": "octarine",
+    "Q10737": "suicide",
+    "Q107425": "landscape",
+    "Q107782882": "bisexual fiction",
+    "Q10791": "nudity",
+    "Q10797504": "good and evil",
+    "Q10806": "September 11 attacks",
+    "Q108413": "Wounded Knee Massacre",
+    "Q10859": "Spanish Civil War",
+    "Q10859333": "authorship",
+    "Q10884": "tree",
+    "Q109018571": "Claude Gueux",
+    "Q10927187": "autofiction",
+    "Q10931": "revolution",
+    "Q110088311": "romantic relationship",
+    "Q110292677": "gay fiction",
+    "Q11032": "newspaper",
+    "Q11038979": "cult",
+    "Q11042": "culture",
+    "Q110660": "creature in Harry Potter",
+    "Q11084414": "modernity",
+    "Q1115221": "mores",
+    "Q11190": "medicine",
+    "Q1121558": "politics of France",
+    "Q112735956": "unknown soldier",
+    "Q112741246": "forbidden love",
+    "Q1129401": "primitive communism",
+    "Q112983": "memoir",
+    "Q1130390": "state of nature",
+    "Q1132131": "loyalty",
+    "Q1134237": "royal court",
+    "Q11361859": "Furyō Kōi Kabe Shōnen",
+    "Q1136194": "Northeast Region",
+    "Q1139051": "regression",
+    "Q11399": "rock music",
+    "Q11409": "apartheid",
+    "Q11424": "film",
+    "Q1143847": "art criticism",
+    "Q114413233": "gothic horror",
+    "Q11451": "agriculture",
+    "Q11468": "nanotechnology",
+    "Q1153563": "dead man's switch",
+    "Q115473": "Hazaras",
+    "Q1154986": "perfect crime",
+    "Q116": "monarch",
+    "Q116434": "phonograph",
+    "Q11647990": "Kinkaku-ji arson incident",
+    "Q11660": "artificial intelligence",
+    "Q11714847": "isolation",
+    "Q117320": "Moscow Trials",
+    "Q11755949": "history of England",
+    "Q11756": "prehistory",
+    "Q11759": "Stone Age",
+    "Q11768": "Ancient Egypt",
+    "Q118382": "slavery in the United States",
+    "Q1186": "Kerala",
+    "Q1189047": "romantic love",
+    "Q1191575": "hebephilia",
+    "Q11940200": "Wolf Leader",
+    "Q1195509": "sensibility",
+    "Q1204290": "history of Germany (1945–1990)",
+    "Q12060881": "Chinese Empire",
+    "Q12078": "cancer",
+    "Q120877": "cloning",
+    "Q12099161": "mining in France",
+    "Q12136": "disease",
+    "Q12147": "health",
+    "Q12151852": "nostalgia",
+    "Q12152973": "orphanhood",
+    "Q12204": "tuberculosis",
+    "Q122100": "Continuation War",
+    "Q122173": "Roman mythology",
+    "Q12230963": "Islamic thought",
+    "Q12271": "architecture",
+    "Q123432": "aristocracy",
+    "Q124378": "earthworm",
+    "Q124490": "violence",
+    "Q124734": "rebellion",
+    "Q12544": "Byzantine Empire",
+    "Q12546": "Crusades",
+    "Q12560": "Ottoman Empire",
+    "Q1261621": "imagined community",
+    "Q126306": "Decembrist revolt",
+    "Q1269342": "somnophilia",
+    "Q12724": "Canton of Ticino",
+    "Q1274115": "responsibility",
+    "Q12760": "steam engine",
+    "Q127683": "incest",
+    "Q127751": "Wars of the Roses",
+    "Q128135": "totalitarianism",
+    "Q128581": "breast cancer",
+    "Q1286": "Alps",
+    "Q128758": "satire",
+    "Q1289": "Grenoble",
+    "Q12893838": "order",
+    "Q129026": "great white shark",
+    "Q1290338": "the Exodus",
+    "Q130283": "Macbeth",
+    "Q130436": "history of Japan",
+    "Q130851": "Much Ado About Nothing",
+    "Q1309633": "immigration to the United States",
+    "Q131110": "history of the United States",
+    "Q131138": "joke",
+    "Q131156": "utopia",
+    "Q131192": "Migration Period",
+    "Q131297": "1994 Genocide against Tutsi",
+    "Q131361": "irony",
+    "Q131395": "dialogue",
+    "Q131538": "capybara",
+    "Q131539": "children's literature",
+    "Q1315911": "discipline",
+    "Q131755": "bipolar disorder",
+    "Q131774": "adolescence",
+    "Q131841": "idea",
+    "Q1321250": "vanity",
+    "Q132821": "murder",
+    "Q132987": "anthropomorphism",
+    "Q133156": "colony",
+    "Q133182": "superstition",
+    "Q1331972": "domestic robot",
+    "Q133212": "tumor",
+    "Q133215": "casino",
+    "Q1334052": "parent–child relationship",
+    "Q133492": "letter",
+    "Q133780": "plague",
+    "Q133829902": "power elite",
+    "Q1339137": "psychological abuse",
+    "Q13430107": "Black Book",
+    "Q1344": "opera",
+    "Q1345314": "good governance",
+    "Q134737": "nobility",
+    "Q1356411": "fantasy",
+    "Q13604751": "lovesickness",
+    "Q1361911": "hypermodernism",
+    "Q136472": "historical fiction",
+    "Q1365331": "man-eater",
+    "Q1367434": "classical mythology",
+    "Q1369583": "tyrannicide",
+    "Q138796": "resistance movement",
+    "Q1394": "Vladimir Lenin",
+    "Q1395219": "skepticism",
+    "Q139874243": "Morality and the Distinctiveness of Human Action",
+    "Q1401607": "cowardice",
+    "Q1402016": "magic in Harry Potter",
+    "Q142": "France",
+    "Q1423622": "rural gentry",
+    "Q1427": "Hadrian",
+    "Q143": "Esperanto",
+    "Q1436734": "adventure",
+    "Q144": "dog",
+    "Q1458155": "Sicilian Mafia",
+    "Q146": "cat",
+    "Q1473823": "space elevator",
+    "Q14756018": "twins",
+    "Q148401": "magician",
+    "Q14841174": "first contact fiction",
+    "Q1492": "Barcelona",
+    "Q1496": "Ferdinand Magellan",
+    "Q14993524": "Spanish Civil War in Catalonia",
+    "Q1508663": "social criticism",
+    "Q1509934": "children's game",
+    "Q1517206": "1980s in video gaming",
+    "Q1518716": "social order",
+    "Q152081": "concentration camp",
+    "Q152100": "tobacco use disorder",
+    "Q152142": "Bombing of Dresden",
+    "Q15262301": "class society",
+    "Q1527023": "seduction",
+    "Q1527275": "self-knowledge",
+    "Q15278684": "global warming controversy",
+    "Q15290": "good",
+    "Q15292": "evil",
+    "Q15298259": "wizard in the Harry Potter universe",
+    "Q152989": "Western Front",
+    "Q1531622": "global catastrophic risk",
+    "Q15326": "alcoholism",
+    "Q154031": "German Peasants' War",
+    "Q154100": "Pugachev's Rebellion",
+    "Q154136": "human sexuality",
+    "Q1542815": "monomyth",
+    "Q154681": "Anschluss",
+    "Q1549811": "generosity",
+    "Q155": "Brazil",
+    "Q1558": "Kansas",
+    "Q156312": "history of Earth",
+    "Q1570600": "death drive",
+    "Q15777": "C",
+    "Q157811": "virtue",
+    "Q15843470": "Roman Palestine",
+    "Q159236": "genetic engineering",
+    "Q159408": "hibernation",
+    "Q1595931": "homesickness",
+    "Q159810": "economy",
+    "Q16001522": "accelerationism",
+    "Q16003532": "middle school student",
+    "Q160637": "New Left",
+    "Q161272": "social psychology",
+    "Q1616828": "witch",
+    "Q161733": "criminology",
+    "Q161790": "Asperger syndrome",
+    "Q161936": "Death",
+    "Q16205873": "Catholic Church and Nazi Germany during World War II",
+    "Q162304": "Chinese space program",
+    "Q16247567": "humor studies",
+    "Q1627417": "gallantry",
+    "Q163648": "DDT",
+    "Q1646073": "War of the Ring",
+    "Q16463": "lyceum",
+    "Q164847": "Child of Divorce",
+    "Q165": "sea",
+    "Q165058": "Holodomor",
+    "Q165769": "Penelope",
+    "Q165950": "espionage",
+    "Q166005": "xenophobia",
+    "Q1660307": "theory of imperialism",
+    "Q1662118": "industrial city",
+    "Q166314": "chaos theory",
+    "Q1665970": "interdependence",
+    "Q167187": "perspectivism",
+    "Q167191": "child abuse",
+    "Q167312": "dualism",
+    "Q167651": "Maoism",
+    "Q16861871": "job training",
+    "Q168796": "spirituality",
+    "Q16917": "hospital",
+    "Q169207": "discrimination",
+    "Q169566": "H. P. Lovecraft",
+    "Q17": "Japan",
+    "Q170547": "Anthony the Great",
+    "Q170774": "miracle",
+    "Q171180": "taboo",
+    "Q1712140": "revenge",
+    "Q171995": "individualism",
+    "Q1726563": "self-discovery",
+    "Q173282": "Khazars",
+    "Q1734400": "careerism",
+    "Q17413599": "diamond",
+    "Q174396": "elf",
+    "Q1744607": "class struggle",
+    "Q174526": "cyberpunk",
+    "Q174589": "agoraphobia",
+    "Q1747689": "Ancient Rome",
+    "Q1749879": "pensioner",
+    "Q175173": "massively multiplayer online role-playing game",
+    "Q175185": "rural area",
+    "Q1752412": "nation-building",
+    "Q1753311": "Silver Legion of America",
+    "Q1759439": "horsemanship",
+    "Q1761": "Dublin",
+    "Q1762165": "action fiction",
+    "Q176483": "Gothic architecture",
+    "Q1772698": "affair",
+    "Q177626": "human migration",
+    "Q177826": "clergy",
+    "Q178354": "reason",
+    "Q1784733": "correspondence",
+    "Q178540": "Pre-Socratic philosophy",
+    "Q178715": "rhyme",
+    "Q1787424": "chaos",
+    "Q17884": "LGBTQ",
+    "Q17888": "sexual orientation",
+    "Q178885": "deity",
+    "Q178934": "occultism",
+    "Q179250": "French invasion of Russia",
+    "Q17936": "Rationalization",
+    "Q17946": "public opinion",
+    "Q17955": "criticism",
+    "Q179723": "sacrifice",
+    "Q179742": "prejudice",
+    "Q17991521": "tale",
+    "Q1800439": "church history",
+    "Q180046": "space exploration",
+    "Q180472": "adoption",
+    "Q1807663": "caprice",
+    "Q180774": "dystopia",
+    "Q180910": "leisure",
+    "Q181020": "solipsism",
+    "Q1810941": "conduct of life",
+    "Q181257": "prostate cancer",
+    "Q181508": "extraterrestrial life",
+    "Q181598": "King Lear",
+    "Q181784": "human trafficking",
+    "Q182015": "thriller",
+    "Q182053": "philosopher's stone",
+    "Q182154": "time travel",
+    "Q18220961": "First Francoism",
+    "Q183": "Germany",
+    "Q183140": "ozone depletion",
+    "Q183225": "toleration",
+    "Q1841": "Catholicism",
+    "Q1845": "Bible",
+    "Q184940": "bullfighting",
+    "Q18498": "grey wolf",
+    "Q185030": "genius",
+    "Q185467": "socialization",
+    "Q18550": "mafia",
+    "Q185867": "film noir",
+    "Q18608406": "mushing",
+    "Q18642400": "Animali",
+    "Q187117": "lobbying",
+    "Q187234": "haughtiness",
+    "Q187588": "social class",
+    "Q1880695": "national identity",
+    "Q188670": "anarcho-communism",
+    "Q188681": "resurrection",
+    "Q188728": "privacy",
+    "Q188739": "envy",
+    "Q188798": "Evaristo Carriego",
+    "Q188830": "wife",
+    "Q188863": "exile",
+    "Q1889": "diplomacy",
+    "Q188976": "counterculture",
+    "Q18915146": "libertinism",
+    "Q1899269": "political repression",
+    "Q189970": "social status",
+    "Q190": "God",
+    "Q1900281": "perspective",
+    "Q19097": "sect",
+    "Q19116554": "youth subculture",
+    "Q19135033": "Bankwesen",
+    "Q1918366": "John Clark",
+    "Q192424": "anarcho-capitalism",
+    "Q192447": "utopian socialism",
+    "Q192482": "Telemachus",
+    "Q192571": "child labour",
+    "Q192614": "God is dead",
+    "Q192630": "past",
+    "Q192841": "Julio-Claudian dynasty",
+    "Q192962": "ball lightning",
+    "Q193078": "injury in humans",
+    "Q1931364": "climate change denial",
+    "Q193279": "orphan",
+    "Q193606": "horror literature",
+    "Q193942": "immortality",
+    "Q194100": "transhumanism",
+    "Q194112": "value",
+    "Q1941338": "burgher",
+    "Q19691902": "gold miner",
+    "Q198": "war",
+    "Q19809": "Christmas",
+    "Q19819200": "Death's domain",
+    "Q19831524": "Battle of Musa Dagh",
+    "Q19837": "Steve Jobs",
+    "Q19939": "tiger",
+    "Q199657": "reading",
+    "Q1996993": "police brutality",
+    "Q20007367": "themes of The Stolen Bacillus and Other Cases",
+    "Q2002653": "amor fati",
+    "Q2003212": "unrequited love",
+    "Q200464": "Portuguese Empire",
+    "Q200764": "book vendor",
+    "Q2009": "Yukon",
+    "Q201486": "history of science",
+    "Q201650": "hypocrisy",
+    "Q201662": "alter ego",
+    "Q203986": "speciesism",
+    "Q2051667": "parallel universe",
+    "Q2055205": "cold case",
+    "Q205555": "feeling",
+    "Q206400": "The Merchant of Venice",
+    "Q2071479": "Fellowship of the Ring",
+    "Q207162": "Bourbon Restoration in France",
+    "Q207175": "bohemianism",
+    "Q207365": "Samhom",
+    "Q20820180": "outsider",
+    "Q2090033": "miscegenation",
+    "Q209041": "platonic love",
+    "Q209502": "Mary Boleyn",
+    "Q21": "England",
+    "Q210272": "cultural heritage",
+    "Q210890": "Francoism",
+    "Q211686": "Númenor",
+    "Q21201": "sociology",
+    "Q212262": "Golden Fleece",
+    "Q213051": "non-fiction",
+    "Q213449": "eating",
+    "Q213457": "Beat Generation",
+    "Q214244": "affirmative action",
+    "Q2142613": "social distance",
+    "Q215085": "golem",
+    "Q215112": "Second Boer War",
+    "Q215948": "neurolinguistics",
+    "Q216545": "Christian theology",
+    "Q2166722": "betrayal",
+    "Q216774": "destiny",
+    "Q217249": "sublimation",
+    "Q21802675": "adventure fiction",
+    "Q220": "Rome",
+    "Q22074483": "fictional android",
+    "Q22082330": "tyranny",
+    "Q2211650": "sadomasochism",
+    "Q221211": "Twelfth Night",
+    "Q221284": "conformity",
+    "Q2230888": "disrepute",
+    "Q223393": "literary genre",
+    "Q223642": "interpersonal relationship",
+    "Q2254571": "personal identity",
+    "Q22649": "antisemitism",
+    "Q22688": "freedom of the press",
+    "Q22702": "book burning",
+    "Q2277": "Roman Empire",
+    "Q229214": "Elizabeth Woodville",
+    "Q2293082": "escapology",
+    "Q229390": "3D film",
+    "Q230533": "decolonization",
+    "Q231443": "yellow journalism",
+    "Q232042": "The Two Gentlemen of Verona",
+    "Q2329": "chemistry",
+    "Q233762": "American literature",
+    "Q234213": "adultery",
+    "Q2350166": "War of Canudos",
+    "Q23548": "National Aeronautics and Space Administration",
+    "Q235858": "traditional folk music",
+    "Q2360816": "professional networking",
+    "Q2367867": "Big Bad Wolf",
+    "Q237572": "As You Like It",
+    "Q238350": "egoism",
+    "Q2415901": "allied-occupied Germany",
+    "Q241625": "wish",
+    "Q2447078": "alien invasion",
+    "Q2466441": "Lower Canada Rebellion",
+    "Q2472587": "people",
+    "Q247792": "progress (history)",
+    "Q2487": "Thirty Years' War",
+    "Q2492923": "Geralt of Rivia",
+    "Q25107": "power",
+    "Q251868": "Halloween",
+    "Q25271": "International Space Station",
+    "Q253613": "personal finance",
+    "Q2537344": "beast species in the Harry Potter universe",
+    "Q25384748": "spaceflight fiction",
+    "Q254106": "Crimean War",
+    "Q254435": "poison words",
+    "Q25669": "inquisitorial system",
+    "Q258146": "feral child",
+    "Q259745": "witchcraft",
+    "Q2604": "Pius XII",
+    "Q2621062": "anticonformism",
+    "Q2632041": "metaverse",
+    "Q263443": "totem",
+    "Q2636437": "Spacer",
+    "Q26383": "atomic physics",
+    "Q265425": "postcolonialism",
+    "Q26553": "child sexual abuse",
+    "Q2672163": "gender role",
+    "Q267505": "dying",
+    "Q26833": "Othello",
+    "Q268378": "work",
+    "Q26841": "anthropocene",
+    "Q269770": "boarding school",
+    "Q27": "Republic of Ireland",
+    "Q270983": "Kinkaku-ji Temple",
+    "Q272506": "The Phantom of the Opera",
+    "Q273182": "gold rush",
+    "Q27443": "hunter-gatherer",
+    "Q2747456": "prince",
+    "Q2754997": "Dirk Gently",
+    "Q276258": "childhood",
+    "Q2763": "The Holocaust",
+    "Q276453": "monster",
+    "Q27654": "history of philosophy",
+    "Q277569": "freedom of thought",
+    "Q277760": "gatehouse",
+    "Q2783852": "class action",
+    "Q28100974": "captivity",
+    "Q282049": "career",
+    "Q28439795": "toxic masculinity",
+    "Q284641": "Timon of Athens",
+    "Q28513": "Austria–Hungary",
+    "Q286238": "Thaïs",
+    "Q2873500": "adventurer",
+    "Q2886622": "Narnia",
+    "Q28997": "sled dog",
+    "Q290": "sex",
+    "Q29017603": "control",
+    "Q2918164": "Land of Oz",
+    "Q2936570": "cantatrice",
+    "Q294435": "Thomas Cromwell",
+    "Q29468934": "Beijing–Washington hotline",
+    "Q29485": "error",
+    "Q29496": "leukemia",
+    "Q296313": "Kim Philby",
+    "Q2979": "liberty",
+    "Q2986234": "slave trade",
+    "Q3": "life",
+    "Q30": "United States",
+    "Q30198": "marsh",
+    "Q302": "Jesus Christ",
+    "Q3042783": "societal collapse",
+    "Q3043188": "sexuality",
+    "Q304922": "social dynamics",
+    "Q3050262": "over exploitation",
+    "Q305561": "Quidditch",
+    "Q3071551": "pride",
+    "Q309": "history",
+    "Q3107329": "The Hitchhiker's Guide to the Galaxy",
+    "Q3107378": "scientific progress",
+    "Q31173630": "Spiritual Journey",
+    "Q313422": "Imperial German Army",
+    "Q315796": "Santa Claus",
+    "Q316": "love",
+    "Q316648": "history of Peru",
+    "Q317": "dictatorship",
+    "Q317309": "mental health",
+    "Q318296": "kidnapping",
+    "Q3205903": "hypothetical Axis victory in World War II",
+    "Q323996": "demonology",
+    "Q3244512": "Harry Potter",
+    "Q32492": "comparative politics",
+    "Q3257270": "Discworld",
+    "Q326259": "death march",
+    "Q3271469": "Léona Delcourt",
+    "Q3276239": "hell in Christianity",
+    "Q3306661": "anguish",
+    "Q3317029": "misery",
+    "Q332387": "The Taming of the Shrew",
+    "Q3327": "Lourdes",
+    "Q3327819": "multiverse",
+    "Q3328821": "narration",
+    "Q332885": "Faust",
+    "Q333": "astronomy",
+    "Q3332994": "melomania",
+    "Q3333051": "Genetic memory",
+    "Q333625": "absurdism",
+    "Q334401": "surveillance",
+    "Q334425": "surveillance state",
+    "Q3348959": "Sannyasi Rebellion",
+    "Q335046": "passion",
+    "Q33580": "Fermi paradox",
+    "Q336": "science",
+    "Q3367001": "giving birth",
+    "Q33753": "metamorphosis",
+    "Q338": "cosmology",
+    "Q3404008": "Inca civilization",
+    "Q3424088": "Germany–Poland relations",
+    "Q34266": "Russian Empire",
+    "Q34516": "imagination",
+    "Q34726": "Greek mythology",
+    "Q34770": "language",
+    "Q34956": "vitamin",
+    "Q35054": "post office",
+    "Q3519050": "eroticism",
+    "Q3519259": "count",
+    "Q3519556": "death anxiety",
+    "Q352": "Adolf Hitler",
+    "Q35277": "metaphysics",
+    "Q35724": "1960s",
+    "Q35760": "essay",
+    "Q35986": "aesthetics",
+    "Q361": "World War I",
+    "Q36192": "folklore",
+    "Q362": "World War II",
+    "Q36279": "biography",
+    "Q363": "World War III",
+    "Q36348": "dream",
+    "Q364340": "will",
+    "Q366": "corruption",
+    "Q36633": "prostitution",
+    "Q366435": "sociability",
+    "Q366886": "psychopathy",
+    "Q36790": "Sumerian",
+    "Q368949": "exoticism",
+    "Q3689650": "social convention",
+    "Q3707571": "giant",
+    "Q370775": "ABQ BioPark Zoo",
+    "Q37230": "Central Intelligence Agency",
+    "Q37260": "writing",
+    "Q3754526": "government administration",
+    "Q379693": "deportation",
+    "Q38": "Italy",
+    "Q38066": "existentialism",
+    "Q3811649": "juvenile fantasy",
+    "Q38404": "autism",
+    "Q385557": "slaughterhouse",
+    "Q39": "Switzerland",
+    "Q39246": "Richard Feynman",
+    "Q392651": "intelligence agent",
+    "Q392933": "arms industry",
+    "Q396246": "rural sociology",
+    "Q4": "death",
+    "Q40178": "acid rain",
+    "Q40348": "lawyer",
+    "Q40357": "prison",
+    "Q405": "Moon",
+    "Q41112": "schizophrenia",
+    "Q41127": "Poseidon",
+    "Q41150": "Way of Saint James",
+    "Q413": "physics",
+    "Q41304": "Weimar Republic",
+    "Q41397": "genocide",
+    "Q41493": "ancient history",
+    "Q41567": "Hamlet",
+    "Q41630": "psychoanalysis",
+    "Q4169": "outer space",
+    "Q4184": "autobiography",
+    "Q42297105": "rail safety",
+    "Q42418": "Taliban",
+    "Q42844": "major depressive disorder",
+    "Q42976": "October Revolution",
+    "Q430": "dinosaur",
+    "Q43015": "finance",
+    "Q43100": "Kashmir",
+    "Q43200": "bisexuality",
+    "Q4327996": "Númenóreans",
+    "Q43499": "Erasmus",
+    "Q4359289": "Peruvians",
+    "Q43616": "mummy",
+    "Q43619": "natural environment",
+    "Q43871596": "Quidditch Through the Ages",
+    "Q4421": "forest",
+    "Q4430235": "social hierarchy",
+    "Q4431094": "library special collection",
+    "Q44512": "epidemic",
+    "Q44613": "monastery",
+    "Q4470": "The Wheel of Time",
+    "Q45393": "sea piracy",
+    "Q454": "peace",
+    "Q45996": "mysticism",
+    "Q46": "Europe",
+    "Q46124": "sanatorium",
+    "Q463796": "impact event",
+    "Q464705": "domestic worker",
+    "Q464780": "mint",
+    "Q46721": "vampire",
+    "Q468158": "German American Bund",
+    "Q468804": "Camorra",
+    "Q46952": "organized crime",
+    "Q47092": "rape",
+    "Q472940": "bolshevism",
+    "Q47365": "Marie Antoinette",
+    "Q47407603": "artistic creation",
+    "Q47433": "banknote",
+    "Q478301": "Hussite Wars",
+    "Q48": "Asia",
+    "Q482": "poetry",
+    "Q4825937": "authority",
+    "Q48277": "gender",
+    "Q48282": "student",
+    "Q483024": "rationalism",
+    "Q4830453": "business",
+    "Q48324": "morality",
+    "Q483372": "paradox",
+    "Q484105": "autonomy",
+    "Q484188": "serial killer",
+    "Q48422": "corpse",
+    "Q484416": "caste",
+    "Q484967": "epistemological anarchism",
+    "Q485537": "odor",
+    "Q4884527": "belongingness",
+    "Q490": "Milan",
+    "Q49085": "African Americans",
+    "Q491": "friendship",
+    "Q492": "memory",
+    "Q49367": "ice age",
+    "Q4936971": "body swap",
+    "Q49390": "space tourism",
+    "Q49757": "poet",
+    "Q49776": "strike",
+    "Q4989857": "emigrant",
+    "Q4994861": "fiction writing",
+    "Q5": "human",
+    "Q504069": "Sweden Democrats",
+    "Q5043": "Christianity",
+    "Q505619": "insanity",
+    "Q506126": "chimney sweep",
+    "Q506505": "The Comedy of Errors",
+    "Q506865": "All's Well That Ends Well",
+    "Q5115471": "Amityville affair",
+    "Q51159762": "deliberate poisoning",
+    "Q513550": "hermitage",
+    "Q5159237": "Condition of England question",
+    "Q51655": "Third Crusade",
+    "Q523680": "Appin Murder",
+    "Q5252737": "mind–body dualism",
+    "Q527628": "holography",
+    "Q52948": "interaction",
+    "Q5338825": "contempt",
+    "Q5369": "baseball",
+    "Q5410500": "faith",
+    "Q5420663": "exorcism in Christianity",
+    "Q543": "censorship",
+    "Q5431887": "social inequality",
+    "Q544830": "telepresence",
+    "Q545825": "social alienation",
+    "Q5499105": "Frederick William Sanderson",
+    "Q552284": "distributive justice",
+    "Q5537564": "George C. Marshall Institute",
+    "Q554774": "property damage",
+    "Q55808081": "werewolf hunter",
+    "Q5599260": "Great Gold Robbery",
+    "Q55996": "naturalism",
+    "Q5694585": "Heaven in Christianity",
+    "Q571": "book",
+    "Q571571": "insult",
+    "Q575": "night",
+    "Q579021": "perfumer",
+    "Q5816": "Mao Zedong",
+    "Q5838": "Kabul",
+    "Q584729": "Pericles, Prince of Tyre",
+    "Q5869384": "Social and Political Front",
+    "Q58734": "pollution",
+    "Q58854": "literary criticism",
+    "Q5891": "philosophy",
+    "Q589977": "Jack Reacher",
+    "Q5916": "spaceflight",
+    "Q592592": "enlightenment",
+    "Q5937792": "crime fiction",
+    "Q59816": "racial segregation",
+    "Q60": "New York City",
+    "Q60227": "sin",
+    "Q6047961": "internalized racism",
+    "Q6048309": "obsession",
+    "Q607699": "three-body problem",
+    "Q608": "human sexual behavior",
+    "Q6097": "tea",
+    "Q61509": "travel",
+    "Q6186": "communism",
+    "Q61895854": "externalization",
+    "Q6199": "anarchism",
+    "Q621184": "problem",
+    "Q622059": "April Uprising of 1876",
+    "Q6223": "fascism",
+    "Q6229": "authoritarianism",
+    "Q6235": "nationalism",
+    "Q62394333": "fascism in the United States",
+    "Q624349": "imprinting",
+    "Q628939": "guilt",
+    "Q631489": "Klondike Gold Rush",
+    "Q638": "music",
+    "Q64": "Berlin",
+    "Q647349": "green flash",
+    "Q6498453": "self-help",
+    "Q6498477": "lust",
+    "Q650118": "unreliable narrator",
+    "Q650459": "fear of commitment",
+    "Q65088268": "gender relations",
+    "Q651205": "sensationism",
+    "Q654426": "psychological trauma",
+    "Q6545811": "jealousy",
+    "Q656186": "Fronde",
+    "Q6585139": "mystery fiction",
+    "Q6625963": "novelist",
+    "Q6636": "homosexuality",
+    "Q6640235": "The forty-five guards",
+    "Q665446": "Measure for Measure",
+    "Q66672517": "Gusty Winds May Exist (La Bajada)",
+    "Q6668": "Pippi Longstocking",
+    "Q6674": "devil",
+    "Q668": "India",
+    "Q681449": "individuation",
+    "Q681737": "coming of age",
+    "Q692": "William Shakespeare",
+    "Q69339": "Nathaniel Hawthorne",
+    "Q6955": "19th century",
+    "Q696482": "Great Depression in the United States",
+    "Q699": "fairy tale",
+    "Q7015": "18th century",
+    "Q7061": "12th century",
+    "Q7066": "atheism",
+    "Q7076": "individualist anarchism",
+    "Q70972": "Kingdom of France",
+    "Q7150": "ecology",
+    "Q715768": "Arthurian romance",
+    "Q7163": "politics",
+    "Q7167": "colonialism",
+    "Q7169324": "Permian High School",
+    "Q718": "chess",
+    "Q7188": "government",
+    "Q72296": "man in the Iron Mask",
+    "Q7242": "beauty",
+    "Q72468": "bureaucracy",
+    "Q7252": "feminism",
+    "Q7257": "ideology",
+    "Q725898": "Lúthien",
+    "Q725935": "Beren",
+    "Q726": "horse",
+    "Q7260": "imperialism",
+    "Q7264": "Marxism",
+    "Q7268795": "quality of working life",
+    "Q7269": "monarchy",
+    "Q7272": "socialism",
+    "Q7283": "terrorism",
+    "Q729": "animal",
+    "Q730212": "Cymbeline",
+    "Q7310": "Nazism",
+    "Q7318": "Nazi Germany",
+    "Q7325": "Jewish people",
+    "Q732870": "Hebrew Bible",
+    "Q7341": "Auschwitz",
+    "Q735": "art",
+    "Q738473": "romance",
+    "Q742609": "human nature",
+    "Q743194": "The Winter's Tale",
+    "Q745077": "Vito Corleone",
+    "Q748": "Buddhism",
+    "Q7481907": "irrationalism",
+    "Q748474": "Corvallis",
+    "Q750652": "mourning",
+    "Q751876": "château",
+    "Q754602": "Sentimentalism",
+    "Q7551293": "Social orphan",
+    "Q75561": "Catechism of the Catholic Church",
+    "Q75617": "petite bourgeoisie",
+    "Q7571815": "Soviet women in World War II",
+    "Q757554": "nuclear submarine",
+    "Q759676": "task",
+    "Q76048": "Congo Free State",
+    "Q765277": "Plymouth Fury",
+    "Q766875": "ethnic conflict",
+    "Q7708739": "recreational drug use",
+    "Q7742": "Louis XIV of France",
+    "Q7781": "history of Spain",
+    "Q7790": "history of Portugal",
+    "Q7792": "Sakhalin",
+    "Q781973": "Rust Belt",
+    "Q781980": "It Came from Outer Space",
+    "Q782044": "cat behavior",
+    "Q7832904": "train robbery",
+    "Q784843": "peer pressure",
+    "Q785290": "simulated reality",
+    "Q7860": "nature",
+    "Q7867": "psychiatry",
+    "Q787": "pig",
+    "Q790024": "extrasensory perception",
+    "Q7908493": "vagina loquens",
+    "Q7934": "Frank Herbert",
+    "Q7949": "truth",
+    "Q79782": "motion",
+    "Q7998316": "wickedness",
+    "Q8": "happiness",
+    "Q80006": "computer programming",
+    "Q80034": "Armenian Genocide",
+    "Q8030589": "fictional wolf",
+    "Q8032075": "Wonka's Chocolate Factory",
+    "Q80837": "supernatural",
+    "Q80895": "guerrilla warfare",
+    "Q80930": "tragedy",
+    "Q8134": "economics",
+    "Q815962": "colonization",
+    "Q8162": "linguistics",
+    "Q81738": "Tolkien's legendarium",
+    "Q81741": "magic",
+    "Q81825": "caterpillar",
+    "Q82180": "Mata Hari",
+    "Q8242": "literature",
+    "Q825": "God in Christianity",
+    "Q8253972": "fiction",
+    "Q8261": "novel",
+    "Q82821": "tradition",
+    "Q830183": "Eve",
+    "Q831648": "fear, uncertainty and doubt",
+    "Q83186": "Romeo and Juliet",
+    "Q83229": "Edward VI of England",
+    "Q83267": "crime",
+    "Q8341": "jazz",
+    "Q835154": "Michael Corleone",
+    "Q836": "Myanmar",
+    "Q8388": "pedophilia",
+    "Q838950": "colonization of Mars",
+    "Q83944": "human evolution",
+    "Q84": "London",
+    "Q840396": "ideal",
+    "Q841236": "imprisonment",
+    "Q8425": "society",
+    "Q842782": "detective",
+    "Q8432": "civilization",
+    "Q843281": "hobo",
+    "Q8434": "education",
+    "Q8436": "family",
+    "Q843877": "solar luminosity",
+    "Q8445": "marriage",
+    "Q844569": "identity",
+    "Q844586": "gentry",
+    "Q8452": "abortion",
+    "Q8454": "capital punishment",
+    "Q8458": "human rights",
+    "Q8460327": "Unseen University",
+    "Q8461": "racism",
+    "Q8463": "slavery",
+    "Q8465": "civil war",
+    "Q849680": "American Indian Wars",
+    "Q8502": "mountain",
+    "Q853516": "human skin color",
+    "Q85817140": "Zombie animal",
+    "Q8588": "Schrödinger's cat",
+    "Q859884": "social exploitation",
+    "Q8605": "Simón Bolívar",
+    "Q864007": "Deep South",
+    "Q86440": "The Tempest",
+    "Q865211": "The Man Who Laughs",
+    "Q865354": "scientific socialism",
+    "Q866081": "femininity",
+    "Q86661793": "middle grade fiction",
+    "Q8676": "American Civil War",
+    "Q8683": "Cold War",
+    "Q8690": "Cultural Revolution",
+    "Q870": "train",
+    "Q8729": "Russian Revolution",
+    "Q8733": "Qing dynasty",
+    "Q8740": "Vietnam War",
+    "Q878070": "duty",
+    "Q881762": "Samoan Civil War",
+    "Q889": "Afghanistan",
+    "Q892": "J. R. R. Tolkien",
+    "Q896323": "inner emigration",
+    "Q898449": "escapism",
+    "Q90": "Paris",
+    "Q900214": "shark attack",
+    "Q900406": "reform",
+    "Q906343": "dysfunctional family",
+    "Q908802": "Basilica of Our Lady of the Sea",
+    "Q9134": "mythology",
+    "Q9165": "soul",
+    "Q9174": "religion",
+    "Q9215": "Sigmund Freud",
+    "Q924171": "Kanun",
+    "Q930420": "secret identity",
+    "Q931092": "practical joke",
+    "Q93190": "divorce",
+    "Q93200": "sexism",
+    "Q9358": "Friedrich Nietzsche",
+    "Q937255": "Polish-Lithuanian-Teutonic War",
+    "Q939935": "Finnish mythology",
+    "Q9410": "werewolf",
+    "Q941225": "sociopathy",
+    "Q941796": "psychological repression",
+    "Q9418": "psychology",
+    "Q9420": "thought",
+    "Q9458": "Muhammad",
+    "Q94643648": "degradation",
+    "Q9465": "ethics",
+    "Q9471": "epistemology",
+    "Q9476": "free will",
+    "Q9510": "reality",
+    "Q955043": "meatpacking industry",
+    "Q96053117": "tobacco industry playbook",
+    "Q98040930": "Sex",
+    "Q987664": "grandiose delusions",
+    "Q989365": "memory loss",
+    "Q99690093": "extraterrestrial microorganism",
+    "Q997428": "Achilles and Patroclus"
+  },
+  "property": "P921",
+  "subject_tags": {
+    "Q10294": "poverty",
+    "Q1070872": "love triangle",
+    "Q10797504": "good and evil",
+    "Q10859": "Spanish Civil War",
+    "Q10931": "revolution",
+    "Q11660": "artificial intelligence",
+    "Q118382": "slavery",
+    "Q120877": "cloning",
+    "Q12136": "disease",
+    "Q122173": "Roman mythology",
+    "Q124490": "violence",
+    "Q131156": "utopia",
+    "Q131774": "adolescence",
+    "Q132821": "murder",
+    "Q1367434": "classical mythology",
+    "Q1402016": "magic",
+    "Q14841174": "first contact",
+    "Q159236": "genetic engineering",
+    "Q165950": "espionage",
+    "Q1712140": "revenge",
+    "Q1726563": "self-discovery",
+    "Q177626": "human migration",
+    "Q179742": "prejudice",
+    "Q180046": "space exploration",
+    "Q180774": "dystopia",
+    "Q181508": "extraterrestrial life",
+    "Q182154": "time travel",
+    "Q187588": "social class",
+    "Q188863": "exile",
+    "Q193279": "orphan",
+    "Q193942": "immortality",
+    "Q198": "war",
+    "Q19809": "Christmas",
+    "Q2055205": "cold case",
+    "Q216774": "destiny",
+    "Q2254571": "personal identity",
+    "Q234213": "adultery",
+    "Q2447078": "alien invasion",
+    "Q25384748": "spaceflight",
+    "Q259745": "witchcraft",
+    "Q2632041": "metaverse",
+    "Q2672163": "gender role",
+    "Q276258": "childhood",
+    "Q2763": "The Holocaust",
+    "Q276453": "monster",
+    "Q316": "love",
+    "Q317309": "mental health",
+    "Q34726": "Greek mythology",
+    "Q361": "World War I",
+    "Q362": "World War II",
+    "Q366": "corruption",
+    "Q4": "death",
+    "Q40357": "prison",
+    "Q4169": "outer space",
+    "Q44512": "epidemic",
+    "Q46721": "vampire",
+    "Q48324": "morality",
+    "Q484188": "serial killer",
+    "Q491": "friendship",
+    "Q543": "censorship",
+    "Q5916": "spaceflight",
+    "Q61509": "travel",
+    "Q6223": "fascism",
+    "Q628939": "guilt",
+    "Q638": "music",
+    "Q6545811": "jealousy",
+    "Q681737": "coming of age",
+    "Q7163": "politics",
+    "Q7167": "colonialism",
+    "Q7252": "feminism",
+    "Q7283": "terrorism",
+    "Q750652": "mourning",
+    "Q7860": "nature",
+    "Q8": "happiness",
+    "Q81741": "magic",
+    "Q83267": "crime",
+    "Q8434": "education",
+    "Q8436": "family",
+    "Q8445": "marriage",
+    "Q8461": "racism",
+    "Q8463": "slavery",
+    "Q8465": "civil war",
+    "Q8676": "American Civil War",
+    "Q8683": "Cold War",
+    "Q8729": "Russian Revolution",
+    "Q8740": "Vietnam War",
+    "Q9174": "religion",
+    "Q9410": "werewolf",
+    "Q9465": "ethics",
+    "Q989365": "memory loss"
+  },
+  "works": {
+    "Q100324275": [
+      "Q223642",
+      "Q989365"
+    ],
+    "Q101434082": [
+      "Q134737",
+      "Q3519259"
+    ],
+    "Q101515663": [
+      "Q124734",
+      "Q5891"
+    ],
+    "Q102045488": [
+      "Q1496"
+    ],
+    "Q102067945": [
+      "Q18498",
+      "Q18642400"
+    ],
+    "Q102109549": [
+      "Q309"
+    ],
+    "Q102109850": [
+      "Q277760",
+      "Q309",
+      "Q90"
+    ],
+    "Q102115276": [
+      "Q170547"
+    ],
+    "Q102127322": [
+      "Q1056721"
+    ],
+    "Q102242510": [
+      "Q482"
+    ],
+    "Q102280055": [
+      "Q7860"
+    ],
+    "Q104881034": [
+      "Q83267"
+    ],
+    "Q1051965": [
+      "Q1029421"
+    ],
+    "Q1052268": [
+      "Q46721"
+    ],
+    "Q105704813": [
+      "Q22074483"
+    ],
+    "Q1061693": [
+      "Q192614",
+      "Q2002653"
+    ],
+    "Q1062814": [
+      "Q362"
+    ],
+    "Q106852836": [
+      "Q1401607",
+      "Q1531622",
+      "Q181508",
+      "Q49367",
+      "Q843877"
+    ],
+    "Q10685834": [
+      "Q504069"
+    ],
+    "Q10685835": [
+      "Q504069"
+    ],
+    "Q1069956": [
+      "Q6047961",
+      "Q93200"
+    ],
+    "Q107490750": [
+      "Q26841"
+    ],
+    "Q107626030": [
+      "Q1402016"
+    ],
+    "Q1078487": [
+      "Q5043"
+    ],
+    "Q10800532": [
+      "Q126306"
+    ],
+    "Q1084201": [
+      "Q10797504",
+      "Q241625",
+      "Q4",
+      "Q759676"
+    ],
+    "Q1087239": [
+      "Q12136",
+      "Q188863",
+      "Q6223",
+      "Q7163"
+    ],
+    "Q1091079": [
+      "Q199657",
+      "Q37260"
+    ],
+    "Q1093483": [
+      "Q12078"
+    ],
+    "Q1102212": [
+      "Q41150"
+    ],
+    "Q1107000": [
+      "Q1044835"
+    ],
+    "Q1108957": [
+      "Q362"
+    ],
+    "Q1113513": [
+      "Q1845",
+      "Q5043"
+    ],
+    "Q112731328": [
+      "Q211686",
+      "Q4327996"
+    ],
+    "Q1130546": [
+      "Q187234",
+      "Q2230888",
+      "Q48324",
+      "Q571571"
+    ],
+    "Q1132230": [
+      "Q127683",
+      "Q17",
+      "Q234213",
+      "Q48",
+      "Q6097",
+      "Q628939",
+      "Q82821"
+    ],
+    "Q11349205": [
+      "Q361"
+    ],
+    "Q1135521": [
+      "Q193279"
+    ],
+    "Q1136864": [
+      "Q9215",
+      "Q9358"
+    ],
+    "Q1137873": [
+      "Q177626"
+    ],
+    "Q1137974": [
+      "Q15777"
+    ],
+    "Q1138346": [
+      "Q36633",
+      "Q55996"
+    ],
+    "Q114232": [
+      "Q352"
+    ],
+    "Q1142887": [
+      "Q132821",
+      "Q1558",
+      "Q30",
+      "Q83267",
+      "Q8454"
+    ],
+    "Q114342488": [
+      "Q107782882",
+      "Q110292677",
+      "Q122173",
+      "Q131539",
+      "Q1367434",
+      "Q1762165",
+      "Q21802675",
+      "Q34726",
+      "Q3811649",
+      "Q86661793"
+    ],
+    "Q1144655": [
+      "Q10659189",
+      "Q491",
+      "Q7860"
+    ],
+    "Q1145932": [
+      "Q362"
+    ],
+    "Q1146642": [
+      "Q11084414",
+      "Q187588",
+      "Q3689650",
+      "Q5159237"
+    ],
+    "Q1147005": [
+      "Q2090033",
+      "Q22649"
+    ],
+    "Q1150160": [
+      "Q17884"
+    ],
+    "Q1153598": [
+      "Q19809"
+    ],
+    "Q1156003": [
+      "Q130436"
+    ],
+    "Q1156969": [
+      "Q16463"
+    ],
+    "Q1163227": [
+      "Q7061"
+    ],
+    "Q1165753": [
+      "Q8683"
+    ],
+    "Q1168659": [
+      "Q193279"
+    ],
+    "Q116926527": [
+      "Q1394"
+    ],
+    "Q1170617": [
+      "Q7252"
+    ],
+    "Q1171407": [
+      "Q193279"
+    ],
+    "Q1171604": [
+      "Q128581"
+    ],
+    "Q117358011": [
+      "Q333"
+    ],
+    "Q11762857": [
+      "Q3327"
+    ],
+    "Q1187628": [
+      "Q193279"
+    ],
+    "Q11882496": [
+      "Q9174"
+    ],
+    "Q1190888": [
+      "Q14841174"
+    ],
+    "Q1192798": [
+      "Q571",
+      "Q6674"
+    ],
+    "Q1193108": [
+      "Q7076"
+    ],
+    "Q1193210": [
+      "Q5420663"
+    ],
+    "Q1193400": [
+      "Q193279"
+    ],
+    "Q1193680": [
+      "Q46721"
+    ],
+    "Q1193847": [
+      "Q8605"
+    ],
+    "Q1194558": [
+      "Q1660307",
+      "Q7260",
+      "Q7264"
+    ],
+    "Q1194969": [
+      "Q1136194",
+      "Q155",
+      "Q2350166"
+    ],
+    "Q1195112": [
+      "Q106511462",
+      "Q505619",
+      "Q80837"
+    ],
+    "Q1195639": [
+      "Q8683"
+    ],
+    "Q1195668": [
+      "Q12893838",
+      "Q131156",
+      "Q1508663",
+      "Q194112",
+      "Q2254571",
+      "Q28513",
+      "Q361",
+      "Q483024",
+      "Q7481907"
+    ],
+    "Q1196149": [
+      "Q80895"
+    ],
+    "Q1196792": [
+      "Q127751"
+    ],
+    "Q1197590": [
+      "Q55996"
+    ],
+    "Q1197765": [
+      "Q1129401"
+    ],
+    "Q1197926": [
+      "Q9174"
+    ],
+    "Q1197989": [
+      "Q361"
+    ],
+    "Q119804912": [
+      "Q738473"
+    ],
+    "Q1198113": [
+      "Q131138",
+      "Q16247567",
+      "Q41630"
+    ],
+    "Q1198186": [
+      "Q101065",
+      "Q193279",
+      "Q4"
+    ],
+    "Q1198641": [
+      "Q1050837",
+      "Q1889"
+    ],
+    "Q1198883": [
+      "Q647349"
+    ],
+    "Q1199417": [
+      "Q8261",
+      "Q8454"
+    ],
+    "Q1199651": [
+      "Q8740"
+    ],
+    "Q120595": [
+      "Q362"
+    ],
+    "Q120755152": [
+      "Q4936971"
+    ],
+    "Q1209658": [
+      "Q105839683",
+      "Q10931",
+      "Q124490",
+      "Q131395",
+      "Q133182",
+      "Q15292",
+      "Q157811",
+      "Q1784733",
+      "Q188739",
+      "Q201650",
+      "Q205555",
+      "Q216774",
+      "Q22082330",
+      "Q364340",
+      "Q44613",
+      "Q48324",
+      "Q5043",
+      "Q52948",
+      "Q575",
+      "Q5891",
+      "Q60227",
+      "Q651205",
+      "Q750652",
+      "Q8436",
+      "Q878070",
+      "Q9165",
+      "Q9510"
+    ],
+    "Q1210353": [
+      "Q133182",
+      "Q178934",
+      "Q323996",
+      "Q81741"
+    ],
+    "Q1210734": [
+      "Q2211650"
+    ],
+    "Q1210997": [
+      "Q7781"
+    ],
+    "Q1211497": [
+      "Q8134"
+    ],
+    "Q1211785": [
+      "Q362"
+    ],
+    "Q12120405": [
+      "Q30"
+    ],
+    "Q1212160": [
+      "Q362"
+    ],
+    "Q12121692": [
+      "Q165058"
+    ],
+    "Q1212348": [
+      "Q2466441"
+    ],
+    "Q1212645": [
+      "Q182154"
+    ],
+    "Q1212773": [
+      "Q193279"
+    ],
+    "Q1213085": [
+      "Q10737",
+      "Q10927187",
+      "Q131755",
+      "Q30",
+      "Q42844",
+      "Q60",
+      "Q7252",
+      "Q7867"
+    ],
+    "Q1214091": [
+      "Q316",
+      "Q638"
+    ],
+    "Q1214098": [
+      "Q937255"
+    ],
+    "Q1214391": [
+      "Q48422"
+    ],
+    "Q1214462": [
+      "Q7283"
+    ],
+    "Q1215713": [
+      "Q200464",
+      "Q7790"
+    ],
+    "Q1215982": [
+      "Q254435"
+    ],
+    "Q1216082": [
+      "Q105985",
+      "Q40348"
+    ],
+    "Q1218232": [
+      "Q5916"
+    ],
+    "Q1218663": [
+      "Q7908493"
+    ],
+    "Q1219239": [
+      "Q8676"
+    ],
+    "Q1219303": [
+      "Q8463"
+    ],
+    "Q1231505": [
+      "Q8683"
+    ],
+    "Q123278270": [
+      "Q146"
+    ],
+    "Q1233795": [
+      "Q1427"
+    ],
+    "Q1233830": [
+      "Q131156"
+    ],
+    "Q1239133": [
+      "Q8683"
+    ],
+    "Q1247666": [
+      "Q6199",
+      "Q7283"
+    ],
+    "Q1247865": [
+      "Q136472"
+    ],
+    "Q1248947": [
+      "Q178540"
+    ],
+    "Q1249082": [
+      "Q193279"
+    ],
+    "Q1249199": [
+      "Q16001522"
+    ],
+    "Q1249536": [
+      "Q930420"
+    ],
+    "Q1249747": [
+      "Q80006"
+    ],
+    "Q127149": [
+      "Q1191575",
+      "Q167191",
+      "Q181020",
+      "Q47407603",
+      "Q48324",
+      "Q8388"
+    ],
+    "Q1279437": [
+      "Q5891"
+    ],
+    "Q1292533": [
+      "Q362"
+    ],
+    "Q129289": [
+      "Q10737",
+      "Q107425",
+      "Q1115221",
+      "Q1130390",
+      "Q1143847",
+      "Q12136",
+      "Q1286",
+      "Q131156",
+      "Q131395",
+      "Q15292",
+      "Q157811",
+      "Q159810",
+      "Q170774",
+      "Q171995",
+      "Q178354",
+      "Q179742",
+      "Q183225",
+      "Q187588",
+      "Q1900281",
+      "Q205555",
+      "Q21",
+      "Q216774",
+      "Q25107",
+      "Q276258",
+      "Q2979",
+      "Q3",
+      "Q316",
+      "Q335046",
+      "Q4",
+      "Q454",
+      "Q482",
+      "Q48324",
+      "Q5",
+      "Q5043",
+      "Q60227",
+      "Q61509",
+      "Q621184",
+      "Q628939",
+      "Q651205",
+      "Q7066",
+      "Q7163",
+      "Q750652",
+      "Q754602",
+      "Q7860",
+      "Q8",
+      "Q80930",
+      "Q840396",
+      "Q8425",
+      "Q8434",
+      "Q8436",
+      "Q878070",
+      "Q90",
+      "Q900406",
+      "Q9165",
+      "Q9174",
+      "Q9510"
+    ],
+    "Q1296168": [
+      "Q105888744",
+      "Q1115221",
+      "Q282049",
+      "Q316",
+      "Q628939",
+      "Q8445"
+    ],
+    "Q129778": [
+      "Q41397",
+      "Q7167"
+    ],
+    "Q129929": [
+      "Q131774",
+      "Q178885",
+      "Q38066"
+    ],
+    "Q1300587": [
+      "Q1068314",
+      "Q37230",
+      "Q392651"
+    ],
+    "Q130295": [
+      "Q193279"
+    ],
+    "Q1304286": [
+      "Q361"
+    ],
+    "Q1305106": [
+      "Q131156"
+    ],
+    "Q130581281": [
+      "Q25271",
+      "Q4169"
+    ],
+    "Q1307144": [
+      "Q177826",
+      "Q190",
+      "Q25669",
+      "Q9174"
+    ],
+    "Q1318749": [
+      "Q193279"
+    ],
+    "Q13220357": [
+      "Q352"
+    ],
+    "Q1322449": [
+      "Q129026",
+      "Q900214"
+    ],
+    "Q1327411": [
+      "Q1064739"
+    ],
+    "Q1329470": [
+      "Q105839683",
+      "Q10931",
+      "Q157811",
+      "Q205555",
+      "Q3519050",
+      "Q4",
+      "Q52948",
+      "Q575",
+      "Q5891",
+      "Q83267"
+    ],
+    "Q1336786": [
+      "Q110088311",
+      "Q1115221",
+      "Q128758",
+      "Q131395",
+      "Q1508663",
+      "Q15290",
+      "Q213449",
+      "Q216774",
+      "Q238350",
+      "Q25107",
+      "Q276258",
+      "Q366435",
+      "Q37260",
+      "Q43015",
+      "Q48324",
+      "Q5338825",
+      "Q575",
+      "Q5891",
+      "Q592592",
+      "Q7188",
+      "Q7242",
+      "Q7257",
+      "Q735",
+      "Q7949",
+      "Q8425",
+      "Q8434",
+      "Q9510"
+    ],
+    "Q1339541": [
+      "Q108413",
+      "Q131110",
+      "Q849680"
+    ],
+    "Q134292261": [
+      "Q361"
+    ],
+    "Q134585528": [
+      "Q142",
+      "Q8242"
+    ],
+    "Q13476115": [
+      "Q9420"
+    ],
+    "Q135215": [
+      "Q192841",
+      "Q2277"
+    ],
+    "Q135406457": [
+      "Q107782882",
+      "Q110292677",
+      "Q122173",
+      "Q131539",
+      "Q1367434",
+      "Q1762165",
+      "Q21802675",
+      "Q34726",
+      "Q3811649",
+      "Q86661793"
+    ],
+    "Q135515": [
+      "Q864007"
+    ],
+    "Q1355487": [
+      "Q10294",
+      "Q84",
+      "Q90"
+    ],
+    "Q13614474": [
+      "Q543"
+    ],
+    "Q1366348": [
+      "Q1361911"
+    ],
+    "Q1374339": [
+      "Q8733"
+    ],
+    "Q137869": [
+      "Q12099161",
+      "Q49776"
+    ],
+    "Q13912": [
+      "Q276453"
+    ],
+    "Q1396889": [
+      "Q128135"
+    ],
+    "Q140036": [
+      "Q193279"
+    ],
+    "Q1409198": [
+      "Q188681"
+    ],
+    "Q141062700": [
+      "Q58854"
+    ],
+    "Q141495550": [
+      "Q34770"
+    ],
+    "Q141495650": [
+      "Q58854"
+    ],
+    "Q141593995": [
+      "Q198",
+      "Q738473"
+    ],
+    "Q141594024": [
+      "Q198"
+    ],
+    "Q1418731": [
+      "Q842782"
+    ],
+    "Q1422745": [
+      "Q1616828"
+    ],
+    "Q1426258": [
+      "Q193279"
+    ],
+    "Q143931": [
+      "Q216545"
+    ],
+    "Q144569": [
+      "Q154100"
+    ],
+    "Q1448153": [
+      "Q1759439"
+    ],
+    "Q1456546": [
+      "Q133829902",
+      "Q21201",
+      "Q30"
+    ],
+    "Q1457297": [
+      "Q333"
+    ],
+    "Q1470593": [
+      "Q1753311",
+      "Q362",
+      "Q468158",
+      "Q62394333"
+    ],
+    "Q1476462": [
+      "Q1365331",
+      "Q3707571"
+    ],
+    "Q147787": [
+      "Q10737",
+      "Q1423622",
+      "Q1772698",
+      "Q2166722",
+      "Q316",
+      "Q34266",
+      "Q5410500",
+      "Q8436",
+      "Q8445",
+      "Q870"
+    ],
+    "Q1478870": [
+      "Q5869384"
+    ],
+    "Q1513820": [
+      "Q11714847",
+      "Q154681",
+      "Q654426",
+      "Q718",
+      "Q7318"
+    ],
+    "Q151883": [
+      "Q10737",
+      "Q13604751"
+    ],
+    "Q152267": [
+      "Q18498",
+      "Q185467",
+      "Q193078",
+      "Q624349",
+      "Q8030589"
+    ],
+    "Q1524588": [
+      "Q2763"
+    ],
+    "Q1533058": [
+      "Q8740"
+    ],
+    "Q1536034": [
+      "Q361"
+    ],
+    "Q1538984": [
+      "Q193279",
+      "Q8452"
+    ],
+    "Q1542194": [
+      "Q22649",
+      "Q7283",
+      "Q766875",
+      "Q8461"
+    ],
+    "Q1565837": [
+      "Q198"
+    ],
+    "Q1567505": [
+      "Q638",
+      "Q7252"
+    ],
+    "Q1570068": [
+      "Q193279"
+    ],
+    "Q157360": [
+      "Q2886622"
+    ],
+    "Q1581581": [
+      "Q363",
+      "Q7283",
+      "Q8683"
+    ],
+    "Q15909011": [
+      "Q192962"
+    ],
+    "Q161531": [
+      "Q179250"
+    ],
+    "Q16154159": [
+      "Q1033",
+      "Q177626",
+      "Q30",
+      "Q8461",
+      "Q853516"
+    ],
+    "Q16158655": [
+      "Q715768"
+    ],
+    "Q16204596": [
+      "Q159236",
+      "Q27443",
+      "Q3042783",
+      "Q650459"
+    ],
+    "Q16239161": [
+      "Q128758"
+    ],
+    "Q1626551": [
+      "Q10806"
+    ],
+    "Q16272119": [
+      "Q168796"
+    ],
+    "Q1629456": [
+      "Q48277"
+    ],
+    "Q1637773": [
+      "Q198",
+      "Q235858",
+      "Q48277"
+    ],
+    "Q16385423": [
+      "Q79782"
+    ],
+    "Q16385821": [
+      "Q144"
+    ],
+    "Q16386522": [
+      "Q5891"
+    ],
+    "Q1639633": [
+      "Q656186"
+    ],
+    "Q164932": [
+      "Q638"
+    ],
+    "Q165318": [
+      "Q132821",
+      "Q3306661"
+    ],
+    "Q1659447": [
+      "Q2918164"
+    ],
+    "Q1660671": [
+      "Q361"
+    ],
+    "Q16608025": [
+      "Q58854"
+    ],
+    "Q16661356": [
+      "Q7742"
+    ],
+    "Q16878130": [
+      "Q361",
+      "Q8729"
+    ],
+    "Q16955607": [
+      "Q1063"
+    ],
+    "Q16965264": [
+      "Q12271"
+    ],
+    "Q16981142": [
+      "Q881762"
+    ],
+    "Q17018103": [
+      "Q213051"
+    ],
+    "Q17018607": [
+      "Q20820180",
+      "Q316"
+    ],
+    "Q170583": [
+      "Q1423622",
+      "Q1518716",
+      "Q1527275",
+      "Q167187",
+      "Q187588",
+      "Q3071551",
+      "Q8",
+      "Q8445",
+      "Q866081"
+    ],
+    "Q1706363": [
+      "Q131774",
+      "Q134737",
+      "Q47365",
+      "Q4825937"
+    ],
+    "Q17111624": [
+      "Q162304",
+      "Q23548",
+      "Q5916",
+      "Q838950"
+    ],
+    "Q17184129": [
+      "Q9410"
+    ],
+    "Q174596": [
+      "Q1712140"
+    ],
+    "Q1754282": [
+      "Q36279"
+    ],
+    "Q1755376": [
+      "Q8683"
+    ],
+    "Q175570": [
+      "Q361"
+    ],
+    "Q1758811": [
+      "Q22649"
+    ],
+    "Q1760382": [
+      "Q5891",
+      "Q9174"
+    ],
+    "Q1762079": [
+      "Q836"
+    ],
+    "Q17635420": [
+      "Q182154"
+    ],
+    "Q1765450": [
+      "Q692"
+    ],
+    "Q1766899": [
+      "Q276258"
+    ],
+    "Q176734": [
+      "Q1542815",
+      "Q9134"
+    ],
+    "Q1767769": [
+      "Q5891"
+    ],
+    "Q1768303": [
+      "Q333"
+    ],
+    "Q1772398": [
+      "Q1807663",
+      "Q484105",
+      "Q4884527"
+    ],
+    "Q178688": [
+      "Q193279"
+    ],
+    "Q1788243": [
+      "Q112735956",
+      "Q122100"
+    ],
+    "Q1807346": [
+      "Q174396",
+      "Q185030",
+      "Q83267"
+    ],
+    "Q18112421": [
+      "Q361"
+    ],
+    "Q18162235": [
+      "Q12078"
+    ],
+    "Q1816820": [
+      "Q3271469"
+    ],
+    "Q18190912": [
+      "Q19809"
+    ],
+    "Q18209556": [
+      "Q843281"
+    ],
+    "Q182961": [
+      "Q193279"
+    ],
+    "Q183565": [
+      "Q165"
+    ],
+    "Q18398416": [
+      "Q296313"
+    ],
+    "Q1859505": [
+      "Q75561"
+    ],
+    "Q1865620": [
+      "Q188728",
+      "Q7283"
+    ],
+    "Q189509": [
+      "Q193279",
+      "Q258146"
+    ],
+    "Q190192": [
+      "Q11042",
+      "Q25107",
+      "Q4169",
+      "Q7150",
+      "Q8425",
+      "Q8432",
+      "Q9174"
+    ],
+    "Q19020125": [
+      "Q8465"
+    ],
+    "Q191380": [
+      "Q1115221",
+      "Q176483",
+      "Q210272"
+    ],
+    "Q191949": [
+      "Q1034411",
+      "Q1315911",
+      "Q180774",
+      "Q29017603",
+      "Q334401",
+      "Q8425"
+    ],
+    "Q192258": [
+      "Q305561",
+      "Q43871596"
+    ],
+    "Q192649": [
+      "Q1734400",
+      "Q201650",
+      "Q207162",
+      "Q316"
+    ],
+    "Q1934257": [
+      "Q112741246"
+    ],
+    "Q194424": [
+      "Q110660",
+      "Q2537344"
+    ],
+    "Q1947770": [
+      "Q5891",
+      "Q9418"
+    ],
+    "Q1970223": [
+      "Q184940"
+    ],
+    "Q1975638": [
+      "Q2763"
+    ],
+    "Q1985932": [
+      "Q7163",
+      "Q754602"
+    ],
+    "Q19893361": [
+      "Q26383"
+    ],
+    "Q1990880": [
+      "Q144",
+      "Q2621062",
+      "Q931092"
+    ],
+    "Q1992620": [
+      "Q361"
+    ],
+    "Q1994566": [
+      "Q699"
+    ],
+    "Q1994576": [
+      "Q2447078"
+    ],
+    "Q1995458": [
+      "Q173282"
+    ],
+    "Q19961830": [
+      "Q1261621",
+      "Q1752412",
+      "Q1880695",
+      "Q230533",
+      "Q6235"
+    ],
+    "Q1996856": [
+      "Q11424"
+    ],
+    "Q1996868": [
+      "Q11768"
+    ],
+    "Q1997545": [
+      "Q8676"
+    ],
+    "Q199774": [
+      "Q5891"
+    ],
+    "Q200920": [
+      "Q10859"
+    ],
+    "Q202009": [
+      "Q1060330",
+      "Q221284",
+      "Q22702",
+      "Q6229"
+    ],
+    "Q2020225": [
+      "Q8460327"
+    ],
+    "Q202975": [
+      "Q316"
+    ],
+    "Q2034135": [
+      "Q12078",
+      "Q12136",
+      "Q16917",
+      "Q276258",
+      "Q825",
+      "Q9174"
+    ],
+    "Q2039900": [
+      "Q1269342"
+    ],
+    "Q2042129": [
+      "Q362"
+    ],
+    "Q2045474": [
+      "Q2492923"
+    ],
+    "Q2054880": [
+      "Q19809"
+    ],
+    "Q20647835": [
+      "Q939935"
+    ],
+    "Q20656726": [
+      "Q4184"
+    ],
+    "Q2068643": [
+      "Q146",
+      "Q782044"
+    ],
+    "Q206870": [
+      "Q42976"
+    ],
+    "Q2070594": [
+      "Q6585139"
+    ],
+    "Q2071975": [
+      "Q193279"
+    ],
+    "Q207332": [
+      "Q152989",
+      "Q313422",
+      "Q361"
+    ],
+    "Q2078525": [
+      "Q692"
+    ],
+    "Q2078564": [
+      "Q185867"
+    ],
+    "Q208002": [
+      "Q2071479"
+    ],
+    "Q2081254": [
+      "Q1492",
+      "Q908802"
+    ],
+    "Q2084358": [
+      "Q198"
+    ],
+    "Q208460": [
+      "Q128135",
+      "Q277569",
+      "Q334425",
+      "Q8458"
+    ],
+    "Q208622": [
+      "Q361"
+    ],
+    "Q20874923": [
+      "Q4184"
+    ],
+    "Q2089569": [
+      "Q8463"
+    ],
+    "Q208971": [
+      "Q11038979",
+      "Q8253972",
+      "Q9510"
+    ],
+    "Q2092261": [
+      "Q10859",
+      "Q1712140",
+      "Q200764",
+      "Q40357"
+    ],
+    "Q20972873": [
+      "Q10931",
+      "Q1134237",
+      "Q1143847",
+      "Q131395",
+      "Q179742",
+      "Q18915146",
+      "Q205555",
+      "Q3043188",
+      "Q316",
+      "Q3519050",
+      "Q35277",
+      "Q48324",
+      "Q5043",
+      "Q52948",
+      "Q5891",
+      "Q7269",
+      "Q8436",
+      "Q9174"
+    ],
+    "Q21088242": [
+      "Q7571815"
+    ],
+    "Q21162257": [
+      "Q8740"
+    ],
+    "Q21189971": [
+      "Q997428"
+    ],
+    "Q212340": [
+      "Q8461"
+    ],
+    "Q212898": [
+      "Q12136",
+      "Q12204",
+      "Q198",
+      "Q361",
+      "Q39",
+      "Q4",
+      "Q46",
+      "Q46124",
+      "Q8502"
+    ],
+    "Q213019": [
+      "Q2447078",
+      "Q7167"
+    ],
+    "Q2133301": [
+      "Q318296",
+      "Q545825",
+      "Q841236"
+    ],
+    "Q2136077": [
+      "Q1068314",
+      "Q37230"
+    ],
+    "Q215410": [
+      "Q118382"
+    ],
+    "Q215983": [
+      "Q696482"
+    ],
+    "Q2163561": [
+      "Q2329"
+    ],
+    "Q217073": [
+      "Q2254571"
+    ],
+    "Q217352": [
+      "Q10797504",
+      "Q167312",
+      "Q48324",
+      "Q61895854",
+      "Q742609",
+      "Q941796"
+    ],
+    "Q2181982": [
+      "Q118382"
+    ],
+    "Q2184501": [
+      "Q174396",
+      "Q185030"
+    ],
+    "Q218950": [
+      "Q193279",
+      "Q2886622"
+    ],
+    "Q219552": [
+      "Q193279"
+    ],
+    "Q22090538": [
+      "Q76048"
+    ],
+    "Q2222": [
+      "Q118382"
+    ],
+    "Q22263533": [
+      "Q1744607",
+      "Q491"
+    ],
+    "Q2251594": [
+      "Q6955"
+    ],
+    "Q2265950": [
+      "Q11409"
+    ],
+    "Q2267287": [
+      "Q323996"
+    ],
+    "Q2268391": [
+      "Q182154"
+    ],
+    "Q2269371": [
+      "Q207175"
+    ],
+    "Q2274025": [
+      "Q182154",
+      "Q193942"
+    ],
+    "Q2280031": [
+      "Q924171"
+    ],
+    "Q2293012": [
+      "Q1195509",
+      "Q157811",
+      "Q175185",
+      "Q216774",
+      "Q368949",
+      "Q4",
+      "Q735",
+      "Q7860",
+      "Q8",
+      "Q8436",
+      "Q8463"
+    ],
+    "Q2293598": [
+      "Q830183"
+    ],
+    "Q2300607": [
+      "Q6640235"
+    ],
+    "Q2326672": [
+      "Q3276239",
+      "Q5694585"
+    ],
+    "Q2342080": [
+      "Q1274115",
+      "Q16861871",
+      "Q1726563",
+      "Q2254571",
+      "Q784843",
+      "Q81741",
+      "Q987664"
+    ],
+    "Q2342159": [
+      "Q253613"
+    ],
+    "Q2348190": [
+      "Q193279"
+    ],
+    "Q2349094": [
+      "Q193279",
+      "Q523680"
+    ],
+    "Q2357179": [
+      "Q1063"
+    ],
+    "Q2357201": [
+      "Q12060881"
+    ],
+    "Q2357235": [
+      "Q1344",
+      "Q638"
+    ],
+    "Q235795": [
+      "Q361"
+    ],
+    "Q2378518": [
+      "Q1121558"
+    ],
+    "Q2383856": [
+      "Q11032"
+    ],
+    "Q2387225": [
+      "Q1787424",
+      "Q1810941",
+      "Q316"
+    ],
+    "Q2388084": [
+      "Q1070872"
+    ],
+    "Q2397469": [
+      "Q35986",
+      "Q9471"
+    ],
+    "Q2410203": [
+      "Q182154"
+    ],
+    "Q2426764": [
+      "Q3367001"
+    ],
+    "Q243556": [
+      "Q1458155",
+      "Q18550",
+      "Q745077",
+      "Q835154"
+    ],
+    "Q2436699": [
+      "Q732870"
+    ],
+    "Q2447051": [
+      "Q7310"
+    ],
+    "Q2447776": [
+      "Q166005",
+      "Q3050262",
+      "Q4421",
+      "Q5916",
+      "Q7167"
+    ],
+    "Q2453934": [
+      "Q8463"
+    ],
+    "Q2467206": [
+      "Q7283"
+    ],
+    "Q2469019": [
+      "Q19135033",
+      "Q215085",
+      "Q464780",
+      "Q47433"
+    ],
+    "Q247364": [
+      "Q138796",
+      "Q179723",
+      "Q3327819"
+    ],
+    "Q248745": [
+      "Q1068314",
+      "Q7283"
+    ],
+    "Q2493587": [
+      "Q478301"
+    ],
+    "Q2494608": [
+      "Q1154986"
+    ],
+    "Q250123": [
+      "Q765277"
+    ],
+    "Q250125": [
+      "Q183"
+    ],
+    "Q2511421": [
+      "Q14841174"
+    ],
+    "Q2518946": [
+      "Q11647990",
+      "Q270983"
+    ],
+    "Q2521042": [
+      "Q37230"
+    ],
+    "Q25338": [
+      "Q2747456"
+    ],
+    "Q2541411": [
+      "Q10859"
+    ],
+    "Q25438763": [
+      "Q122173",
+      "Q34726"
+    ],
+    "Q25551": [
+      "Q5431887",
+      "Q58734"
+    ],
+    "Q256635": [
+      "Q48324",
+      "Q7163",
+      "Q738473"
+    ],
+    "Q2568639": [
+      "Q152081",
+      "Q2763"
+    ],
+    "Q2572480": [
+      "Q5115471"
+    ],
+    "Q2577334": [
+      "Q259745",
+      "Q36192"
+    ],
+    "Q258953": [
+      "Q131156"
+    ],
+    "Q259168": [
+      "Q7283"
+    ],
+    "Q2599080": [
+      "Q7551293"
+    ],
+    "Q2600763": [
+      "Q46721"
+    ],
+    "Q260205": [
+      "Q1309633",
+      "Q385557",
+      "Q7268795",
+      "Q7272",
+      "Q955043"
+    ],
+    "Q2603313": [
+      "Q182154"
+    ],
+    "Q2603401": [
+      "Q2763",
+      "Q362"
+    ],
+    "Q2604167": [
+      "Q25384748"
+    ],
+    "Q26158129": [
+      "Q223642",
+      "Q989365"
+    ],
+    "Q2621164": [
+      "Q45393"
+    ],
+    "Q2623505": [
+      "Q3519556"
+    ],
+    "Q2632297": [
+      "Q361"
+    ],
+    "Q2637037": [
+      "Q19691902",
+      "Q273182",
+      "Q30"
+    ],
+    "Q2649025": [
+      "Q193279"
+    ],
+    "Q26505": [
+      "Q165"
+    ],
+    "Q2657795": [
+      "Q294435"
+    ],
+    "Q2658238": [
+      "Q9465"
+    ],
+    "Q265954": [
+      "Q152142",
+      "Q182154",
+      "Q362"
+    ],
+    "Q266232": [
+      "Q608",
+      "Q8445"
+    ],
+    "Q2668054": [
+      "Q622059"
+    ],
+    "Q2678988": [
+      "Q182154"
+    ],
+    "Q268112": [
+      "Q8683"
+    ],
+    "Q2703898": [
+      "Q159236"
+    ],
+    "Q2706700": [
+      "Q139874243"
+    ],
+    "Q2712995": [
+      "Q362"
+    ],
+    "Q2713340": [
+      "Q161936"
+    ],
+    "Q271697": [
+      "Q193279"
+    ],
+    "Q2717946": [
+      "Q8676"
+    ],
+    "Q272506": [
+      "Q272506"
+    ],
+    "Q2743592": [
+      "Q39246"
+    ],
+    "Q27536588": [
+      "Q10859",
+      "Q210890",
+      "Q317"
+    ],
+    "Q27536725": [
+      "Q1066801",
+      "Q396246",
+      "Q781973"
+    ],
+    "Q27544": [
+      "Q5816"
+    ],
+    "Q2755160": [
+      "Q182154"
+    ],
+    "Q2756710": [
+      "Q286238"
+    ],
+    "Q278208": [
+      "Q362"
+    ],
+    "Q27912": [
+      "Q178715",
+      "Q17991521"
+    ],
+    "Q27921600": [
+      "Q131156"
+    ],
+    "Q2806845": [
+      "Q193279"
+    ],
+    "Q281502": [
+      "Q5369"
+    ],
+    "Q28172": [
+      "Q100257507"
+    ],
+    "Q2870": [
+      "Q8676"
+    ],
+    "Q2873306": [
+      "Q11759",
+      "Q201662",
+      "Q3333051",
+      "Q83944"
+    ],
+    "Q2880168": [
+      "Q5937792"
+    ],
+    "Q289130": [
+      "Q2886622"
+    ],
+    "Q289770": [
+      "Q11190",
+      "Q505619"
+    ],
+    "Q289815": [
+      "Q4989857"
+    ],
+    "Q2905480": [
+      "Q7283"
+    ],
+    "Q2915384": [
+      "Q10884",
+      "Q1549811",
+      "Q491"
+    ],
+    "Q2943868": [
+      "Q22688",
+      "Q6223"
+    ],
+    "Q29581260": [
+      "Q7998316"
+    ],
+    "Q2976327": [
+      "Q143"
+    ],
+    "Q2977508": [
+      "Q109018571"
+    ],
+    "Q2985609": [
+      "Q1423622"
+    ],
+    "Q3005035": [
+      "Q699"
+    ],
+    "Q3017080": [
+      "Q815962",
+      "Q8463"
+    ],
+    "Q3030194": [
+      "Q35277"
+    ],
+    "Q303526": [
+      "Q11399",
+      "Q638"
+    ],
+    "Q304493": [
+      "Q2055205",
+      "Q234213",
+      "Q51159762",
+      "Q6545811"
+    ],
+    "Q3055720": [
+      "Q405"
+    ],
+    "Q3065390": [
+      "Q154031"
+    ],
+    "Q306619": [
+      "Q362",
+      "Q6625963"
+    ],
+    "Q3080495": [
+      "Q193279"
+    ],
+    "Q309019": [
+      "Q81738"
+    ],
+    "Q3090602": [
+      "Q43100",
+      "Q6545811",
+      "Q668",
+      "Q7283"
+    ],
+    "Q30907404": [
+      "Q82180"
+    ],
+    "Q30914579": [
+      "Q3257270"
+    ],
+    "Q30925": [
+      "Q42976",
+      "Q472940",
+      "Q6186",
+      "Q8729"
+    ],
+    "Q311449": [
+      "Q2763",
+      "Q628939"
+    ],
+    "Q3124055": [
+      "Q3348959"
+    ],
+    "Q313030": [
+      "Q12544",
+      "Q12546",
+      "Q12560",
+      "Q131192",
+      "Q2277",
+      "Q9458"
+    ],
+    "Q3140584": [
+      "Q463796"
+    ],
+    "Q3141640": [
+      "Q188670",
+      "Q6199"
+    ],
+    "Q3179522": [
+      "Q1712140",
+      "Q47092"
+    ],
+    "Q3180997": [
+      "Q15326"
+    ],
+    "Q3182997": [
+      "Q362"
+    ],
+    "Q3191131": [
+      "Q1800439",
+      "Q302"
+    ],
+    "Q320372": [
+      "Q133780",
+      "Q44512"
+    ],
+    "Q3205402": [
+      "Q1056721",
+      "Q1345314",
+      "Q1518716",
+      "Q1726563",
+      "Q8434"
+    ],
+    "Q3205703": [
+      "Q7792"
+    ],
+    "Q3209703": [
+      "Q11756"
+    ],
+    "Q3210408": [
+      "Q120877"
+    ],
+    "Q3213249": [
+      "Q12151852",
+      "Q192630"
+    ],
+    "Q32136": [
+      "Q107286031"
+    ],
+    "Q3222334": [
+      "Q392933"
+    ],
+    "Q3225854": [
+      "Q168796"
+    ],
+    "Q3258338": [
+      "Q19809"
+    ],
+    "Q3267350": [
+      "Q182154"
+    ],
+    "Q326909": [
+      "Q4830453",
+      "Q735",
+      "Q8425",
+      "Q8436",
+      "Q8445",
+      "Q9174",
+      "Q94643648"
+    ],
+    "Q3281243": [
+      "Q193279"
+    ],
+    "Q3284451": [
+      "Q7283"
+    ],
+    "Q3292809": [
+      "Q36279"
+    ],
+    "Q3298671": [
+      "Q5937792"
+    ],
+    "Q3312551": [
+      "Q366"
+    ],
+    "Q331651": [
+      "Q81738"
+    ],
+    "Q331656": [
+      "Q2886622"
+    ],
+    "Q331669": [
+      "Q2886622"
+    ],
+    "Q3321978": [
+      "Q638"
+    ],
+    "Q332388": [
+      "Q81738"
+    ],
+    "Q332581": [
+      "Q1646073",
+      "Q81738"
+    ],
+    "Q3348329": [
+      "Q1845"
+    ],
+    "Q334896": [
+      "Q13430107",
+      "Q6186"
+    ],
+    "Q3363072": [
+      "Q361"
+    ],
+    "Q3365242": [
+      "Q6199",
+      "Q90"
+    ],
+    "Q339852": [
+      "Q631489"
+    ],
+    "Q340401": [
+      "Q81738"
+    ],
+    "Q3433406": [
+      "Q484188"
+    ],
+    "Q3435337": [
+      "Q131774",
+      "Q1509934",
+      "Q276258"
+    ],
+    "Q3508717": [
+      "Q156312"
+    ],
+    "Q3548551": [
+      "Q131297"
+    ],
+    "Q3566371": [
+      "Q19819200"
+    ],
+    "Q36393": [
+      "Q167651"
+    ],
+    "Q3656073": [
+      "Q160637"
+    ],
+    "Q3657739": [
+      "Q15326",
+      "Q182015",
+      "Q790024"
+    ],
+    "Q36673350": [
+      "Q124490",
+      "Q19097",
+      "Q2051667",
+      "Q290",
+      "Q316"
+    ],
+    "Q3667415": [
+      "Q2003212",
+      "Q316",
+      "Q43200",
+      "Q681737"
+    ],
+    "Q3730865": [
+      "Q362"
+    ],
+    "Q3735241": [
+      "Q188798"
+    ],
+    "Q373601": [
+      "Q638"
+    ],
+    "Q3746976": [
+      "Q25107",
+      "Q34770"
+    ],
+    "Q3751494": [
+      "Q215112"
+    ],
+    "Q377710": [
+      "Q19809"
+    ],
+    "Q378786": [
+      "Q1186",
+      "Q14756018",
+      "Q189970",
+      "Q1996993",
+      "Q4430235",
+      "Q484416",
+      "Q668",
+      "Q93190"
+    ],
+    "Q3790642": [
+      "Q2783852"
+    ],
+    "Q3793017": [
+      "Q20007367"
+    ],
+    "Q3793400": [
+      "Q1749879"
+    ],
+    "Q3795070": [
+      "Q19809"
+    ],
+    "Q3795983": [
+      "Q12078"
+    ],
+    "Q3798465": [
+      "Q112983"
+    ],
+    "Q3818271": [
+      "Q207365",
+      "Q251868"
+    ],
+    "Q3818322": [
+      "Q132821",
+      "Q40357",
+      "Q505619",
+      "Q7867",
+      "Q83267",
+      "Q9418"
+    ],
+    "Q3823559": [
+      "Q124490",
+      "Q1334052",
+      "Q217249",
+      "Q2672163",
+      "Q3043188",
+      "Q638"
+    ],
+    "Q3824974": [
+      "Q729"
+    ],
+    "Q3828573": [
+      "Q8436"
+    ],
+    "Q382862": [
+      "Q182154"
+    ],
+    "Q384160": [
+      "Q326259"
+    ],
+    "Q3906523": [
+      "Q1517206",
+      "Q175173",
+      "Q2632041",
+      "Q785290"
+    ],
+    "Q393142": [
+      "Q1060330",
+      "Q2621062",
+      "Q6668"
+    ],
+    "Q3940410": [
+      "Q220"
+    ],
+    "Q396602": [
+      "Q267505",
+      "Q4"
+    ],
+    "Q3983319": [
+      "Q112983"
+    ],
+    "Q4015745": [
+      "Q1068314",
+      "Q1918366",
+      "Q7283"
+    ],
+    "Q401619": [
+      "Q1369583",
+      "Q7188",
+      "Q9174"
+    ],
+    "Q4043834": [
+      "Q1072723"
+    ],
+    "Q4105840": [
+      "Q362"
+    ],
+    "Q41542": [
+      "Q154136",
+      "Q276453",
+      "Q44512"
+    ],
+    "Q4163995": [
+      "Q10859"
+    ],
+    "Q4180222": [
+      "Q19809",
+      "Q315796"
+    ],
+    "Q4186950": [
+      "Q180046",
+      "Q5916"
+    ],
+    "Q421615": [
+      "Q192482"
+    ],
+    "Q427331": [
+      "Q182154"
+    ],
+    "Q427827": [
+      "Q143"
+    ],
+    "Q428680": [
+      "Q10737",
+      "Q1339137",
+      "Q17888",
+      "Q2672163",
+      "Q8242",
+      "Q906343"
+    ],
+    "Q43361": [
+      "Q148401",
+      "Q182053"
+    ],
+    "Q4337552": [
+      "Q5599260",
+      "Q7832904"
+    ],
+    "Q4355253": [
+      "Q725898",
+      "Q725935"
+    ],
+    "Q4356519": [
+      "Q165769"
+    ],
+    "Q4376560": [
+      "Q11940200"
+    ],
+    "Q4385108": [
+      "Q2873500"
+    ],
+    "Q4411127": [
+      "Q182154"
+    ],
+    "Q451491": [
+      "Q98040930"
+    ],
+    "Q455305": [
+      "Q38"
+    ],
+    "Q457289": [
+      "Q1726563",
+      "Q31173630",
+      "Q5891",
+      "Q748"
+    ],
+    "Q457977": [
+      "Q491",
+      "Q696482"
+    ],
+    "Q459303": [
+      "Q1289",
+      "Q3317029",
+      "Q485537",
+      "Q579021",
+      "Q6048309",
+      "Q7015"
+    ],
+    "Q461303": [
+      "Q30",
+      "Q35724",
+      "Q464705",
+      "Q49085",
+      "Q59816"
+    ],
+    "Q462373": [
+      "Q317309"
+    ],
+    "Q463108": [
+      "Q1356411",
+      "Q17936",
+      "Q2293082",
+      "Q3328821",
+      "Q364340",
+      "Q492",
+      "Q5252737",
+      "Q681449"
+    ],
+    "Q4658926": [
+      "Q543"
+    ],
+    "Q4659481": [
+      "Q309"
+    ],
+    "Q466057": [
+      "Q14841174",
+      "Q2447078"
+    ],
+    "Q466196": [
+      "Q182154"
+    ],
+    "Q466504": [
+      "Q366886",
+      "Q47092",
+      "Q484188"
+    ],
+    "Q467225": [
+      "Q748474"
+    ],
+    "Q46758": [
+      "Q1402016",
+      "Q3244512"
+    ],
+    "Q467720": [
+      "Q6199"
+    ],
+    "Q468071": [
+      "Q8683"
+    ],
+    "Q468135": [
+      "Q131538",
+      "Q146",
+      "Q2754997",
+      "Q370775",
+      "Q66672517",
+      "Q8588"
+    ],
+    "Q4686689": [
+      "Q209041",
+      "Q6498477",
+      "Q6636"
+    ],
+    "Q4691050": [
+      "Q201486",
+      "Q484967"
+    ],
+    "Q4694178": [
+      "Q492"
+    ],
+    "Q469862": [
+      "Q10791",
+      "Q1331972",
+      "Q174589",
+      "Q2142613",
+      "Q2636437",
+      "Q544830"
+    ],
+    "Q470044": [
+      "Q209502"
+    ],
+    "Q470057": [
+      "Q181257"
+    ],
+    "Q470937": [
+      "Q124490",
+      "Q41112"
+    ],
+    "Q471726": [
+      "Q338"
+    ],
+    "Q47209": [
+      "Q148401"
+    ],
+    "Q472194": [
+      "Q105434"
+    ],
+    "Q472291": [
+      "Q2986234"
+    ],
+    "Q473389": [
+      "Q2763"
+    ],
+    "Q4749991": [
+      "Q17955"
+    ],
+    "Q47598": [
+      "Q1402016",
+      "Q15298259"
+    ],
+    "Q476871": [
+      "Q18608406",
+      "Q2009",
+      "Q28997",
+      "Q631489"
+    ],
+    "Q477831": [
+      "Q2886622"
+    ],
+    "Q4806995": [
+      "Q309"
+    ],
+    "Q4817192": [
+      "Q413"
+    ],
+    "Q4820509": [
+      "Q361",
+      "Q8729"
+    ],
+    "Q4821966": [
+      "Q361"
+    ],
+    "Q482438": [
+      "Q9471"
+    ],
+    "Q485093": [
+      "Q2886622"
+    ],
+    "Q486385": [
+      "Q552284"
+    ],
+    "Q48772100": [
+      "Q55808081"
+    ],
+    "Q491657": [
+      "Q213449",
+      "Q33753",
+      "Q81825"
+    ],
+    "Q5051290": [
+      "Q361"
+    ],
+    "Q50857": [
+      "Q161733",
+      "Q468804",
+      "Q46952"
+    ],
+    "Q509209": [
+      "Q7163"
+    ],
+    "Q509858": [
+      "Q192447",
+      "Q865354"
+    ],
+    "Q513036": [
+      "Q99690093"
+    ],
+    "Q514002": [
+      "Q1941338",
+      "Q2415901"
+    ],
+    "Q514694": [
+      "Q14993524"
+    ],
+    "Q51530290": [
+      "Q6498453",
+      "Q9418"
+    ],
+    "Q5190294": [
+      "Q16205873",
+      "Q2604"
+    ],
+    "Q523076": [
+      "Q10294",
+      "Q131774",
+      "Q1665970",
+      "Q8",
+      "Q8436"
+    ],
+    "Q5255573": [
+      "Q757554",
+      "Q8683"
+    ],
+    "Q525738": [
+      "Q45393"
+    ],
+    "Q526884": [
+      "Q193606"
+    ],
+    "Q52910": [
+      "Q18220961"
+    ],
+    "Q5291841": [
+      "Q3107329"
+    ],
+    "Q530406": [
+      "Q29468934",
+      "Q34956",
+      "Q49390",
+      "Q8032075"
+    ],
+    "Q5306564": [
+      "Q7934"
+    ],
+    "Q53346279": [
+      "Q268378"
+    ],
+    "Q53592": [
+      "Q180046",
+      "Q5916"
+    ],
+    "Q5372004": [
+      "Q193279"
+    ],
+    "Q54012334": [
+      "Q11755949"
+    ],
+    "Q54216228": [
+      "Q7252"
+    ],
+    "Q543562": [
+      "Q11468"
+    ],
+    "Q5454116": [
+      "Q5891"
+    ],
+    "Q54548": [
+      "Q1189047",
+      "Q170774",
+      "Q213449",
+      "Q366435",
+      "Q4",
+      "Q575",
+      "Q61509",
+      "Q7860"
+    ],
+    "Q5503521": [
+      "Q7169324"
+    ],
+    "Q5563645": [
+      "Q142",
+      "Q187588",
+      "Q43200",
+      "Q6636",
+      "Q8341",
+      "Q90"
+    ],
+    "Q5569570": [
+      "Q362"
+    ],
+    "Q559330": [
+      "Q10859",
+      "Q362"
+    ],
+    "Q5605505": [
+      "Q165950",
+      "Q8683"
+    ],
+    "Q5617374": [
+      "Q185030"
+    ],
+    "Q56290967": [
+      "Q133215",
+      "Q1662118"
+    ],
+    "Q565911": [
+      "Q180472",
+      "Q193279",
+      "Q34516"
+    ],
+    "Q56605000": [
+      "Q309"
+    ],
+    "Q567884": [
+      "Q16003532"
+    ],
+    "Q5685558": [
+      "Q69339"
+    ],
+    "Q579794": [
+      "Q48324"
+    ],
+    "Q582472": [
+      "Q11451",
+      "Q15262301",
+      "Q49776",
+      "Q859884"
+    ],
+    "Q582811": [
+      "Q8683"
+    ],
+    "Q5832104": [
+      "Q169207",
+      "Q1712140"
+    ],
+    "Q5835240": [
+      "Q43499"
+    ],
+    "Q589197": [
+      "Q104871",
+      "Q130283",
+      "Q130851",
+      "Q181598",
+      "Q206400",
+      "Q221211",
+      "Q232042",
+      "Q237572",
+      "Q26833",
+      "Q284641",
+      "Q332387",
+      "Q41567",
+      "Q506505",
+      "Q506865",
+      "Q584729",
+      "Q665446",
+      "Q730212",
+      "Q743194",
+      "Q83186",
+      "Q86440"
+    ],
+    "Q591623": [
+      "Q163648",
+      "Q43619"
+    ],
+    "Q592503": [
+      "Q2763"
+    ],
+    "Q594567": [
+      "Q7283"
+    ],
+    "Q595128": [
+      "Q35054"
+    ],
+    "Q5976130": [
+      "Q8463"
+    ],
+    "Q60161": [
+      "Q2329"
+    ],
+    "Q605790": [
+      "Q1395219"
+    ],
+    "Q607112": [
+      "Q11660",
+      "Q14841174",
+      "Q2447078",
+      "Q3107378",
+      "Q607699",
+      "Q8690"
+    ],
+    "Q607276": [
+      "Q1153563",
+      "Q11660",
+      "Q14841174",
+      "Q159408",
+      "Q181508",
+      "Q2447078",
+      "Q3107378",
+      "Q33580",
+      "Q5916"
+    ],
+    "Q6075902": [
+      "Q131138"
+    ],
+    "Q6091615": [
+      "Q781980"
+    ],
+    "Q61324": [
+      "Q27654"
+    ],
+    "Q625645": [
+      "Q19837"
+    ],
+    "Q6271013": [
+      "Q361"
+    ],
+    "Q627333": [
+      "Q182154"
+    ],
+    "Q62879": [
+      "Q182154",
+      "Q19809"
+    ],
+    "Q629452": [
+      "Q105839683",
+      "Q10931",
+      "Q1143847",
+      "Q157811",
+      "Q177626",
+      "Q18915146",
+      "Q205555",
+      "Q316",
+      "Q52948",
+      "Q5891",
+      "Q61509",
+      "Q750652",
+      "Q80930"
+    ],
+    "Q634288": [
+      "Q2763",
+      "Q362"
+    ],
+    "Q637839": [
+      "Q115473",
+      "Q177626",
+      "Q187588",
+      "Q26553",
+      "Q42418",
+      "Q491",
+      "Q5838",
+      "Q628939",
+      "Q889"
+    ],
+    "Q642635": [
+      "Q543"
+    ],
+    "Q6445771": [
+      "Q19939"
+    ],
+    "Q645906": [
+      "Q12078"
+    ],
+    "Q646668": [
+      "Q1899269",
+      "Q316",
+      "Q40357",
+      "Q491",
+      "Q6636"
+    ],
+    "Q647268": [
+      "Q254106"
+    ],
+    "Q649015": [
+      "Q4936971"
+    ],
+    "Q650297": [
+      "Q14841174"
+    ],
+    "Q65052886": [
+      "Q46721"
+    ],
+    "Q65063529": [
+      "Q105985",
+      "Q28439795",
+      "Q30198",
+      "Q513550",
+      "Q7860"
+    ],
+    "Q650949": [
+      "Q182154"
+    ],
+    "Q6511": [
+      "Q1761",
+      "Q27",
+      "Q7325"
+    ],
+    "Q651532": [
+      "Q2367867",
+      "Q554774",
+      "Q787"
+    ],
+    "Q651682": [
+      "Q180046"
+    ],
+    "Q6532814": [
+      "Q19809"
+    ],
+    "Q655296": [
+      "Q193279",
+      "Q258146"
+    ],
+    "Q658375": [
+      "Q133212"
+    ],
+    "Q659548": [
+      "Q10294",
+      "Q12724",
+      "Q181784",
+      "Q192571",
+      "Q490",
+      "Q506126",
+      "Q6955"
+    ],
+    "Q665830": [
+      "Q61509"
+    ],
+    "Q6720594": [
+      "Q12230963"
+    ],
+    "Q675265": [
+      "Q198",
+      "Q7167",
+      "Q7260"
+    ],
+    "Q675609": [
+      "Q133156",
+      "Q335046",
+      "Q505619",
+      "Q61509",
+      "Q8452"
+    ],
+    "Q6818448": [
+      "Q152100",
+      "Q15278684",
+      "Q17946",
+      "Q183140",
+      "Q1931364",
+      "Q40178",
+      "Q5537564",
+      "Q831648",
+      "Q96053117"
+    ],
+    "Q682733": [
+      "Q3306661",
+      "Q3754526",
+      "Q72468",
+      "Q751876"
+    ],
+    "Q687357": [
+      "Q316"
+    ],
+    "Q690744": [
+      "Q203986",
+      "Q214244"
+    ],
+    "Q692557": [
+      "Q10268802",
+      "Q19116554",
+      "Q650118",
+      "Q941225",
+      "Q9476"
+    ],
+    "Q694245": [
+      "Q10294",
+      "Q40357",
+      "Q41304",
+      "Q64",
+      "Q83267"
+    ],
+    "Q6944993": [
+      "Q35760"
+    ],
+    "Q699107": [
+      "Q19831524",
+      "Q80034"
+    ],
+    "Q700288": [
+      "Q193279"
+    ],
+    "Q700483": [
+      "Q154136",
+      "Q194100"
+    ],
+    "Q7027053": [
+      "Q1063"
+    ],
+    "Q705839": [
+      "Q2487"
+    ],
+    "Q708490": [
+      "Q193279"
+    ],
+    "Q7133713": [
+      "Q483372"
+    ],
+    "Q72182733": [
+      "Q4431094"
+    ],
+    "Q7261426": [
+      "Q8465"
+    ],
+    "Q728104": [
+      "Q131841",
+      "Q205555",
+      "Q309",
+      "Q7163"
+    ],
+    "Q7285157": [
+      "Q12760"
+    ],
+    "Q732060": [
+      "Q182154"
+    ],
+    "Q732842": [
+      "Q8683"
+    ],
+    "Q7339710": [
+      "Q42297105"
+    ],
+    "Q734757": [
+      "Q361"
+    ],
+    "Q7355141": [
+      "Q25384748"
+    ],
+    "Q73580": [
+      "Q117320"
+    ],
+    "Q73706": [
+      "Q193279"
+    ],
+    "Q741222": [
+      "Q463796"
+    ],
+    "Q741570": [
+      "Q193279"
+    ],
+    "Q742226": [
+      "Q85817140"
+    ],
+    "Q74287": [
+      "Q81738"
+    ],
+    "Q743180": [
+      "Q188976",
+      "Q213457"
+    ],
+    "Q743223": [
+      "Q118382"
+    ],
+    "Q7444147": [
+      "Q37260"
+    ],
+    "Q7447686": [
+      "Q133492"
+    ],
+    "Q7447689": [
+      "Q133492"
+    ],
+    "Q7447692": [
+      "Q133492"
+    ],
+    "Q745760": [
+      "Q81741"
+    ],
+    "Q7458355": [
+      "Q48282"
+    ],
+    "Q748075": [
+      "Q638"
+    ],
+    "Q749783": [
+      "Q6223"
+    ],
+    "Q751348": [
+      "Q131774"
+    ],
+    "Q7532913": [
+      "Q8162"
+    ],
+    "Q756866": [
+      "Q159236",
+      "Q166314",
+      "Q430"
+    ],
+    "Q759559": [
+      "Q25384748"
+    ],
+    "Q7605967": [
+      "Q10859333"
+    ],
+    "Q761474": [
+      "Q8465"
+    ],
+    "Q7628058": [
+      "Q233762"
+    ],
+    "Q7646051": [
+      "Q223393",
+      "Q681737"
+    ],
+    "Q768389": [
+      "Q174526",
+      "Q192424",
+      "Q215948",
+      "Q2632041",
+      "Q36790",
+      "Q45996"
+    ],
+    "Q768605": [
+      "Q1070872",
+      "Q116434",
+      "Q229390",
+      "Q2936570",
+      "Q3332994",
+      "Q527628"
+    ],
+    "Q7687041": [
+      "Q361"
+    ],
+    "Q769001": [
+      "Q72296"
+    ],
+    "Q7714277": [
+      "Q638"
+    ],
+    "Q7714450": [
+      "Q4994861"
+    ],
+    "Q7722445": [
+      "Q223642",
+      "Q989365"
+    ],
+    "Q772435": [
+      "Q7708739"
+    ],
+    "Q7728900": [
+      "Q193279"
+    ],
+    "Q7730087": [
+      "Q17413599"
+    ],
+    "Q7733531": [
+      "Q132821",
+      "Q188830"
+    ],
+    "Q7733752": [
+      "Q10859"
+    ],
+    "Q774233": [
+      "Q361"
+    ],
+    "Q7743210": [
+      "Q43616"
+    ],
+    "Q7746344": [
+      "Q19809"
+    ],
+    "Q7747200": [
+      "Q302"
+    ],
+    "Q7760107": [
+      "Q29485",
+      "Q3107378"
+    ],
+    "Q7761425": [
+      "Q35986"
+    ],
+    "Q7762404": [
+      "Q193279"
+    ],
+    "Q7766818": [
+      "Q5499105"
+    ],
+    "Q7767876": [
+      "Q1290338"
+    ],
+    "Q7771331": [
+      "Q638"
+    ],
+    "Q7774551": [
+      "Q229214"
+    ],
+    "Q7775425": [
+      "Q9410"
+    ],
+    "Q7776158": [
+      "Q4470"
+    ],
+    "Q780131": [
+      "Q169566"
+    ],
+    "Q7833176": [
+      "Q61509"
+    ],
+    "Q7847758": [
+      "Q4830453"
+    ],
+    "Q7857661": [
+      "Q28100974"
+    ],
+    "Q786025": [
+      "Q1473823"
+    ],
+    "Q788513": [
+      "Q1132131",
+      "Q11361859",
+      "Q19809",
+      "Q269770"
+    ],
+    "Q7933336": [
+      "Q638"
+    ],
+    "Q79762": [
+      "Q81738"
+    ],
+    "Q7997840": [
+      "Q32492"
+    ],
+    "Q8059138": [
+      "Q112983"
+    ],
+    "Q814169": [
+      "Q1068314",
+      "Q37230",
+      "Q392651"
+    ],
+    "Q814765": [
+      "Q29496"
+    ],
+    "Q816528": [
+      "Q15843470",
+      "Q1712140",
+      "Q1747689",
+      "Q2277",
+      "Q302",
+      "Q41493",
+      "Q5043",
+      "Q7325"
+    ],
+    "Q81810": [
+      "Q362"
+    ],
+    "Q819101": [
+      "Q362",
+      "Q4",
+      "Q7318"
+    ],
+    "Q825220": [
+      "Q19809"
+    ],
+    "Q825718": [
+      "Q2360816"
+    ],
+    "Q82915": [
+      "Q892"
+    ],
+    "Q830643": [
+      "Q105567132"
+    ],
+    "Q835469": [
+      "Q130436"
+    ],
+    "Q83599": [
+      "Q316648",
+      "Q3404008",
+      "Q4359289"
+    ],
+    "Q836036": [
+      "Q152081",
+      "Q198",
+      "Q2763",
+      "Q362",
+      "Q379693",
+      "Q7310",
+      "Q7325",
+      "Q7341"
+    ],
+    "Q836841": [
+      "Q336",
+      "Q638"
+    ],
+    "Q838776": [
+      "Q316",
+      "Q4",
+      "Q491"
+    ],
+    "Q840125": [
+      "Q484188"
+    ],
+    "Q841315": [
+      "Q1204290",
+      "Q231443"
+    ],
+    "Q843400": [
+      "Q132987"
+    ],
+    "Q845167": [
+      "Q3205903"
+    ],
+    "Q848612": [
+      "Q182154"
+    ],
+    "Q851988": [
+      "Q159810"
+    ],
+    "Q858331": [
+      "Q12147"
+    ],
+    "Q862050": [
+      "Q123432",
+      "Q1321250",
+      "Q1527023",
+      "Q157811",
+      "Q1784733",
+      "Q18915146",
+      "Q1900281",
+      "Q205555",
+      "Q25107",
+      "Q304922",
+      "Q316",
+      "Q366",
+      "Q48324",
+      "Q52948",
+      "Q5891",
+      "Q70972",
+      "Q8",
+      "Q83267",
+      "Q8425",
+      "Q844586"
+    ],
+    "Q862816": [
+      "Q9465"
+    ],
+    "Q865211": [
+      "Q865211"
+    ],
+    "Q86667105": [
+      "Q2055205",
+      "Q989365"
+    ],
+    "Q869725": [
+      "Q83229"
+    ],
+    "Q874381": [
+      "Q1034411",
+      "Q12152973",
+      "Q180910"
+    ],
+    "Q87449551": [
+      "Q6585139"
+    ],
+    "Q876848": [
+      "Q131774",
+      "Q161790",
+      "Q164847",
+      "Q38404"
+    ],
+    "Q880092": [
+      "Q726"
+    ],
+    "Q880993": [
+      "Q46721"
+    ],
+    "Q899334": [
+      "Q1139051",
+      "Q1274115",
+      "Q1570600",
+      "Q1841",
+      "Q3424088",
+      "Q628939",
+      "Q7310",
+      "Q75617",
+      "Q896323",
+      "Q898449"
+    ],
+    "Q901384": [
+      "Q212262",
+      "Q34726",
+      "Q41127"
+    ],
+    "Q902712": [
+      "Q182154",
+      "Q638"
+    ],
+    "Q90409793": [
+      "Q931092"
+    ],
+    "Q905112": [
+      "Q362"
+    ],
+    "Q90694587": [
+      "Q931092"
+    ],
+    "Q910769": [
+      "Q171180",
+      "Q263443"
+    ],
+    "Q911224": [
+      "Q589977"
+    ],
+    "Q917790": [
+      "Q124378"
+    ],
+    "Q921128": [
+      "Q11084414",
+      "Q1595931",
+      "Q188863",
+      "Q265425",
+      "Q65088268",
+      "Q844569"
+    ],
+    "Q921487": [
+      "Q114413233",
+      "Q46721"
+    ],
+    "Q922621": [
+      "Q187117",
+      "Q30",
+      "Q37230"
+    ],
+    "Q9251424": [
+      "Q10797504",
+      "Q161272"
+    ],
+    "Q925723": [
+      "Q19809"
+    ],
+    "Q927768": [
+      "Q332885"
+    ],
+    "Q945216": [
+      "Q131361",
+      "Q131395",
+      "Q142",
+      "Q1436734",
+      "Q157811",
+      "Q1627417",
+      "Q1712140",
+      "Q177626",
+      "Q187588",
+      "Q205555",
+      "Q213449",
+      "Q2472587",
+      "Q247792",
+      "Q2979",
+      "Q309",
+      "Q316",
+      "Q3519050",
+      "Q366435",
+      "Q48324",
+      "Q52948",
+      "Q575",
+      "Q5891",
+      "Q61509",
+      "Q621184",
+      "Q651205",
+      "Q750652",
+      "Q8425",
+      "Q9174",
+      "Q9510"
+    ],
+    "Q951587": [
+      "Q491"
+    ],
+    "Q952340": [
+      "Q51655"
+    ],
+    "Q958560": [
+      "Q282049"
+    ],
+    "Q966732": [
+      "Q316",
+      "Q49757",
+      "Q735"
+    ],
+    "Q971767": [
+      "Q118382"
+    ],
+    "Q975304": [
+      "Q120877"
+    ],
+    "Q976992": [
+      "Q17",
+      "Q333625",
+      "Q36348",
+      "Q48"
+    ],
+    "Q977055": [
+      "Q116",
+      "Q309"
+    ],
+    "Q979609": [
+      "Q362"
+    ]
+  }
+}

@@ -44,3 +44,18 @@ Run `python3 -B build.py books` to rebuild [entities.json](entities.json) and th
 The four title prompts group by whole Unicode words in the display title or an approved regional title. Weekday plurals and possessives count. Fictional animals, plays, short stories and poems are in scope. A word in a title never implies a plot tag. Identical normalized titles within a prompt retain one answer. The [audit](title-audit.csv) covers 193 prior misses, not the entire catalog.
 
 The US title [The Golden Compass](https://www.wikidata.org/wiki/Q169976) supplies its own color clue. Four short inputs are editorial aliases scoped to individual works. [A Duet with an Occasional Chorus](https://www.gutenberg.org/files/5260/5260-h/5260-h.htm) corrects the spelling on Q124080746. Q108848797 and Q125363185 remain in raw credits only until English equivalents can be established.
+
+## Book content tags
+
+[subjects.json](subjects.json) freezes English-labeled Wikidata P921 statements for the 4,648 work IDs checked on 2026-12-29 (CC0). To repeat the lookup, substitute batches of work IDs in this query.
+
+```sparql
+SELECT DISTINCT ?work ?subject ?label WHERE {
+  VALUES ?work { wd:Q104881034 }
+  ?work wdt:P921 ?subject .
+  ?subject rdfs:label ?label .
+  FILTER(LANG(?label)="en")
+}
+```
+
+Keep raw subjects in `tags.subjects`. Use `tags.content` to group works by reader interests. Each label has one or more entries in `content_evidence`. P921 identifies a subject by ID. P136 identifies an editorial mapping from a specific genre. Neither is a verified plot summary. Missing tags mean unknown. Title tokens never assign content. Check evidence before making an answer key.

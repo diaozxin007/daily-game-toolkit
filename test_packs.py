@@ -114,3 +114,27 @@ class BookEntityTests(unittest.TestCase):
         self.assertNotIn('title_words',next(w for w in works.values() if w['name']=='Madeleine Férat')['tags'])
         self.assertFalse({'Q108848797','Q125363185'} & works.keys())
         self.assertIn('Occasional',works['Q124080746']['name'])
+
+    def test_content_tags(self):
+        works = read(ROOT/'datasets/books/entities.json')
+        snapshot = read(ROOT/'datasets/books/subjects.json')
+        self.assertTrue(snapshot['works'].keys() <= works.keys())
+        for e in works.values():
+            tags = e['tags']
+            self.assertFalse({'publisher','publishers','P123'} & tags.keys())
+            evidence = e.get('content_evidence',{})
+            self.assertEqual(sorted(evidence),tags.get('content',[]))
+            for tag,refs in evidence.items():
+                self.assertTrue(refs)
+                for ref in refs:
+                    if ref['property']=='P921':
+                        self.assertIn(ref['id'],snapshot['works'][e['id']])
+                        self.assertEqual(tag,snapshot['subject_tags'][ref['id']])
+                    else:
+                        self.assertEqual(ref['property'],'P136')
+                        self.assertIn(ref['genre'],tags['genres'])
+                        self.assertEqual(tag,snapshot['genre_tags'][ref['genre']])
+        novel = next(e for e in works.values() if e['name']=='The Time Machine')
+        self.assertIn('time travel',novel['tags']['content'])
+        self.assertNotIn('romance',novel['tags']['content'])
+        self.assertEqual(works['Q104881034']['tags']['content'],['crime'])
