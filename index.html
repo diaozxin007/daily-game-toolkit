@@ -9,17 +9,17 @@
 <main><div><small>JAVASCRIPT + TYPESCRIPT / v0.1.0</small>
 <h1>Build a daily<br>trivia game.</h1><p>Give everyone the same seven questions each day. Match typed answers, suggest spelling fixes and award more points for less familiar picks.</p>
 <div class="row" id="install"><code>npm install daily-game-toolkit</code><button id="copy">Copy</button></div><p>ES modules · Node.js 22.18+ · Zero runtime dependencies</p></div>
-<article><small>LIVE PLAYGROUND / SOCCER</small><h3><label for="guess">Name a soccer player born in 1987.</label></h3>
-<div>Try one of 23 players in the sample. Each guess starts a fresh round.</div>
+<article><small>LIVE PLAYGROUND / BOOKS</small><h3><label for="guess">Name a character from Harry Potter and the Philosopher’s Stone.</label></h3>
+<div>This sample accepts 48 characters, including named creatures. Each guess starts a fresh round.</div>
 <form><input id="guess" placeholder="Type a full name" autocomplete="off" maxlength="100" required><button>Check</button></form>
-Try <button class="sample">Luis Suarez</button> <button class="sample">Edinson Cavani</button> <button class="sample">Lionel Mesi</button>
+Try <button class="sample">Harry Potter</button> <button class="sample">Oliver Wood</button> <button class="sample">Hermione Granger</button>
 <output aria-live="polite" id="result">Choose a sample or enter your own answer.</output>
-<details><summary>Explore all 23 answers and scores</summary><table><thead><tr><th>Player &amp; source</th><th>Points</th></tr></thead><tbody></tbody></table></details></article></main>
-<section id="start"><div><small>01 / QUICK START</small><h2>Run your first round</h2><p>Install the package above. Save this example as <code>game.mjs</code> and run <code>node game.mjs</code>. The example prints the first prompt and starts its timer.</p><p>Replace the log with your UI. Pass the prompt ID and input to <code>game.submit(id, input)</code>. Ask for the next question after each final result. A null question ends the round.</p></div>
+<details><summary>Explore all 48 answers and scores</summary><table><thead><tr><th>Character &amp; source</th><th>Points</th></tr></thead><tbody></tbody></table></details></article></main>
+<section id="start"><div><small>01 / QUICK START</small><h2>Run your first round</h2><p>The playground uses a separate character sample. For a daily round of book titles, install the package above. Save this example as <code>game.mjs</code> and run <code>node game.mjs</code>. The example prints the first prompt and starts its timer.</p><p>Replace the log with your UI. Pass the prompt ID and input to <code>game.submit(id, input)</code>. Ask for the next question after each final result. A null question ends the round.</p></div>
 <pre>import { createDailyGame } from 'daily-game-toolkit'
 import { loadPack } from 'daily-game-toolkit/packs'
 
-const pack = await loadPack('soccer')
+const pack = await loadPack('books')
 const game = createDailyGame({
   pack, questions: 7,
   timeLimit: 25, typos: true
