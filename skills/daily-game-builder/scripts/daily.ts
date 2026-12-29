@@ -52,16 +52,18 @@ export interface GameOptions {
   mode?: 'rare-answer'|'classic'
   questions?:number
   timeLimit?:number
+  ordered?:boolean
   day?:Date
   typos?:boolean
   now?:()=>number
 }
 
 export function createDailyGame({pack,mode='rare-answer',questions=7,timeLimit=25,day=new Date(),
-  typos=false,now=Date.now}:GameOptions) {
+  ordered=false,typos=false,now=Date.now}:GameOptions) {
   if (!Number.isFinite(timeLimit) || timeLimit <= 0) throw RangeError('Invalid time limit')
   const rare = mode === 'rare-answer'
-  const round = selectDailyQuestions(rare ? pack.filter(supportsRarity) : pack,questions,day)
+  if (ordered && (pack.length!==questions || !Number.isSafeInteger(questions) || questions<1 || new Set(pack.map(q=>q.id)).size!==questions || (rare && !pack.every(supportsRarity)))) throw Error("Invalid ordered round")
+  const round = ordered ? pack : selectDailyQuestions(rare ? pack.filter(supportsRarity) : pack,questions,day)
   let index=0, total=0, deadline:number|null=null
   const remainingMs = () => deadline === null ? null : Math.max(0,deadline-now())
   function currentQuestion() {

@@ -1,5 +1,11 @@
 # Daily Game Toolkit changelog
 
+## Unreleased · Editorial calendars
+
+- Explore 26 casts and links between 225 films and 205 literary works in the book calendar. Title clues now carry short eligibility rules.
+
+- Plan and replay ordered seven-question rounds with a four-day cooldown in the [30-day book experiment](docs/question-design.md). Default packs and date-based selection stay unchanged.
+
 ## Unreleased · Book relationships
 
 - Query books by character, location, series or object and retrieve linked entities by work or series volume. See the [runnable examples](examples/book-relations.mjs) and [coverage limits](datasets/books/credits.md#typed-relationships). The graph adds candidate answers without changing daily packs.
