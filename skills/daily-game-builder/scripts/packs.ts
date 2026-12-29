@@ -1,6 +1,6 @@
 import {build, type Prepared} from './matching.ts'
 import lock from './packs.lock.json' with {type:'json'}
-export const topics = ['movies','books','history','soccer','basketball','baseball','american-football','geography'] as const
+export const topics = ['movies','books','books-classic','history','soccer','basketball','baseball','american-football','geography'] as const
 export type Topic = typeof topics[number]
 export const repository = `https://raw.githubusercontent.com/diaozxin007/daily-game-toolkit/${lock.commit}`
 

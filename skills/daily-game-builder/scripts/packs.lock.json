@@ -1,13 +1,17 @@
 {
-  "commit": "10b6935643ac469237454d38537e1a68ed4032cd",
+  "commit": "6f079c2edcbdfe9f9eeb7a3aae18836f06e180f6",
   "packs": {
     "movies": {
       "questions": 6794,
       "sha256": "03d5c648ec883abc6b87aee64a21b964ffee614e1f8b9a2b23e4ae480405ada9"
     },
     "books": {
-      "questions": 3553,
-      "sha256": "3547d6c5c3a57e9910937de752320c9df07b6481bce4515953c26ed6a0a66f52"
+      "questions": 365,
+      "sha256": "c6d1bcdf23dda6131e83f61b55d828a037f8dc1d7c92576b331b20739cc7a233"
+    },
+    "books-classic": {
+      "questions": 1520,
+      "sha256": "9ca684d36af36f9208cca03e9880c608a7a194f0685cc25d04813d66d8562858"
     },
     "history": {
       "questions": 62,

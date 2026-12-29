@@ -140,3 +140,27 @@ test('Bookillion author prompts accept title variants and reject contributor cre
   check('Stephen King', 'Road Rage', 'unknown')
   check('Stephen King', 'Throttle', 'matched', 'Throttle')
 })
+
+test('books separates author recall from title choices and uses years only as context', () => {
+  const books = build(read('bank/books.json'))
+  const classic = build(read('bank/books-classic.json'))
+  const source = read('datasets/books/records.json').records
+  assert.equal(classic.length, source.length)
+  const {corrections} = read('datasets/reviewed.json')
+  const years = new Map(source.map(r => {
+    const fix = corrections[r.id]
+    return [r.id, fix?.field === 'year' ? fix.value : r.year]
+  }))
+  for (const q of classic) {
+    assert.match(q.id, /^books-author-/)
+    assert.ok(q.answers.every(a => a.facts.year === years.get(a.facts.record_id)))
+  }
+  assert.ok(books.every(q => q.answers.length >= 3 && !/publication year|what year/i.test(q.question)))
+  const scifi = books.find(q => q.question.includes('science fiction book') && q.question.includes('20th century'))
+  assert.ok(scifi.answers.every(a => a.facts.genre === 'science fiction' && a.facts.year >= 1901 && a.facts.year <= 2000))
+  const animals = books.find(q => q.question.includes('animal name'))
+  assert.equal(matchAnswer(animals,'Of Mice and Men').status,'matched')
+  assert.ok(animals.answers.every(a => a.facts.title_words.some(w => a.name.toLowerCase().split(/[^a-z]+/).includes(w))))
+  assert.ok(createDailyGame({pack:classic,mode:'classic'}).currentQuestion())
+  assert.ok(createDailyGame({pack:books}).currentQuestion())
+})

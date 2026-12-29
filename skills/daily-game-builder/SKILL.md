@@ -14,13 +14,19 @@ node "$SKILL_DIR/scripts/cli.ts" download soccer
 node "$SKILL_DIR/scripts/cli.ts" play bank/soccer.json
 ```
 
-Choose one or more of `geography`, `history`, `books`, `movies`, `soccer`, `basketball`, `baseball`, `american-football`. Pass names separated by spaces. Downloads go to bank/ in the current project. Never overwrite a modified pack. Report download errors to the user. Never present the sample as a full pack. For a full checkout see SOURCES.md and run `python3 -B verify.py` from its root after rebuilding.
+Choose one or more of `geography`, `history`, `books`, `books-classic`, `movies`, `soccer`, `basketball`, `baseball`, `american-football`. Pass names separated by spaces. Downloads go to bank/ in the current project. Never overwrite a modified pack. Report download errors to the user. Never present the sample as a full pack. For a full checkout see SOURCES.md and run `python3 -B verify.py` from its root after rebuilding.
+
+## Picking playable questions
+
+Use books for multi-answer title prompts and books-classic for author recall. Treat dates and quantities as filtering facts. Prefer a genre and a broad period over recalling an exact publication year. Keep estimation separate until the game provides numeric scoring.
+
+Review prompts with the intended audience. Check comprehension within three seconds, recall of one answer within ten, meaningful choice, incentive to search memory for rarer answers, and evidence for each answer. Report untested timing as unknown. Record difficulty separately from audience fit and enjoyment.
 
 ## Connecting the SDK
 
 Copy index.ts, packs.ts, daily.ts, matching.ts and packs.lock.json from scripts/ into a source directory in the app. Keep the imports together. Use a bundler supporting .ts imports or TypeScript 5.7+ with rewriteRelativeImportExtensions and resolveJsonModule. No Python or runtime dependencies are needed for gameplay.
 
-Use `createDailyGame({pack: build(rows), typos: true})` once per player session. Send only `currentQuestion()` to the UI. Display `remainingMs()` and submit with `submit(id, input)` on answer or expiry. Keep the original deadline on suggestion or ambiguity. Confirm a suggestion by submitting its canonical name. Unknown means unrecognized, never proof of a wrong answer. Show the returned points, total and source. Stop when finished. Keep answers server-side for competitive play. Geography and all four sports support rare-answer play. Use `mode: "classic"` for history. Treat an observed visibility of zero as a valid count. Never impute missing counts as zero.
+Use `createDailyGame({pack: build(rows), typos: true})` once per player session. Send only `currentQuestion()` to the UI. Display `remainingMs()` and submit with `submit(id, input)` on answer or expiry. Keep the original deadline on suggestion or ambiguity. Confirm a suggestion by submitting its canonical name. Unknown means unrecognized, never proof of a wrong answer. Show the returned points, total and source. Stop when finished. Keep answers server-side for competitive play. Geography and all four sports support rare-answer play. Use `mode: "classic"` for history and books-classic. Treat an observed visibility of zero as a valid count. Never impute missing counts as zero.
 
 ## Krillion-like games
 
